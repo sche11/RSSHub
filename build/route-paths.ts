@@ -208,6 +208,8 @@ export type RoutePath =
   | `/amazon/kindle/software-updates`
   | `/amd/newsroom/:category?/:language?`
   | `/amd/press-releases/:language?`
+  | `/amis-outlook/market-monitor`
+  | `/amis-outlook/market-news-summary`
   | `/amz123/kx`
   | `/android/pixel-update-bulletin`
   | `/android/platform-tools-releases`
@@ -1186,6 +1188,7 @@ export type RoutePath =
   | `/fcbayern/news/:language?`
   | `/fda/cdrh/:titleOnly?`
   | `/fediverse/timeline/:account`
+  | `/feedtrade/weekly`
   | `/feng/forum/:id/:type?`
   | `/ff14/global/:lang/:type?`
   | `/ff14/zh/:type?`
@@ -1223,6 +1226,7 @@ export type RoutePath =
   | `/foresightnews/article`
   | `/foresightnews/column/:id`
   | `/foresightnews/news`
+  | `/foreverblog/feeds`
   | `/forklog/news`
   | `/fortnite/news/:options?`
   | `/fortunechina/:category?`
@@ -2424,6 +2428,7 @@ export type RoutePath =
   | `/mymusicsheet/user/sheets/:username/:iso?/:freeOnly?`
   | `/mysql/release/:version?`
   | `/naceweb/blog/:sort?`
+  | `/nahs/jcyj/:category?`
   | `/namoc/zhanlan`
   | `/nanhua/index-research/:category?`
   | `/nanhua/report/:type1/:type2`
@@ -4063,6 +4068,8 @@ export type RoutePath =
   | `/zju/math/:type`
   | `/zju/physics/:type`
   | `/zju/sis/:type`
+  | `/zju/zjumaa/exhibition/:type`
+  | `/zju/zjumaa/notice`
   | `/zjut/:type?`
   | `/zjut/cs/:type`
   | `/zjut/da/:type`
