@@ -202,538 +202,6 @@
       }
     ]
   },
-  "ahhhhfs.com": {
-    "_name": "A 姐分享",
-    ".": [
-      {
-        "title": "存档列表",
-        "docs": "https://docs.rsshub.app/routes/abskoop",
-        "source": [
-          "/"
-        ],
-        "target": "/abskoop/"
-      }
-    ]
-  },
-  "acs.org": {
-    "_name": "ACS Publications",
-    "pubs": [
-      {
-        "title": "Journal",
-        "docs": "https://docs.rsshub.app/routes/acs",
-        "source": [
-          "/journal/:id",
-          "/"
-        ],
-        "target": "/acs/journal/:id"
-      }
-    ]
-  },
-  "bnext.com.tw": {
-    "_name": "數位時代 BusinessNext",
-    "www": [
-      {
-        "title": "最新文章",
-        "docs": "https://docs.rsshub.app/routes/bnext",
-        "source": [
-          "/"
-        ],
-        "target": "/bnext/"
-      }
-    ]
-  },
-  "cbre.com.cn": {
-    "_name": "世邦魏理仕 CBRE",
-    "www": [
-      {
-        "title": "洞见和市场报告",
-        "docs": "https://docs.rsshub.app/routes/cbre",
-        "source": [
-          "/insights"
-        ],
-        "target": "/cbre/research/cn"
-      },
-      {
-        "title": "洞见和市场报告",
-        "docs": "https://docs.rsshub.app/routes/cbre",
-        "source": [
-          "/en/insights"
-        ],
-        "target": "/cbre/research/cn-en"
-      }
-    ]
-  },
-  "cbre.com.hk": {
-    "_name": "世邦魏理仕 CBRE",
-    "www": [
-      {
-        "title": "洞见和市场报告",
-        "docs": "https://docs.rsshub.app/routes/cbre",
-        "source": [
-          "/insights"
-        ],
-        "target": "/cbre/research/hk"
-      },
-      {
-        "title": "洞见和市场报告",
-        "docs": "https://docs.rsshub.app/routes/cbre",
-        "source": [
-          "/zh-hk/insights"
-        ],
-        "target": "/cbre/research/hk-tc"
-      }
-    ]
-  },
-  "colamanga.com": {
-    "_name": "COLAMANGA",
-    "www": [
-      {
-        "title": "Manga",
-        "docs": "https://docs.rsshub.app/routes/colamanga",
-        "source": [
-          "/:id/"
-        ],
-        "target": "/colamanga/:id"
-      }
-    ]
-  },
-  "cqut.edu.cn": {
-    "_name": "重庆理工大学",
-    "lib": [
-      {
-        "title": "图书馆通知",
-        "docs": "https://docs.rsshub.app/routes/cqut",
-        "source": [
-          "/*"
-        ],
-        "target": "/cqut/libnews"
-      }
-    ],
-    "www": [
-      {
-        "title": "学校通知",
-        "docs": "https://docs.rsshub.app/routes/cqut",
-        "source": [
-          "/tzgg/xxtz1.htm"
-        ],
-        "target": "/cqut/news"
-      }
-    ]
-  },
-  "cryptoslate.com": {
-    "_name": "CryptoSlate",
-    ".": [
-      {
-        "title": "News",
-        "docs": "https://docs.rsshub.app/routes/cryptoslate",
-        "source": [
-          "/"
-        ],
-        "target": "/cryptoslate/"
-      }
-    ]
-  },
-  "dailypush.dev": {
-    "_name": "DailyPush",
-    ".": [
-      {
-        "title": "All",
-        "docs": "https://docs.rsshub.app/routes/dailypush",
-        "source": [
-          "/",
-          "/",
-          "/"
-        ],
-        "target": "/dailypush/"
-      },
-      {
-        "title": "All",
-        "docs": "https://docs.rsshub.app/routes/dailypush",
-        "source": [
-          "/latest",
-          "/latest",
-          "/latest"
-        ],
-        "target": "/dailypush/latest"
-      },
-      {
-        "title": "Tag",
-        "docs": "https://docs.rsshub.app/routes/dailypush",
-        "source": [
-          "/backend"
-        ],
-        "target": "/dailypush/tag/backend/trending"
-      },
-      {
-        "title": "Tag",
-        "docs": "https://docs.rsshub.app/routes/dailypush",
-        "source": [
-          "/:tag/trending"
-        ],
-        "target": "/dailypush/tag/:tag/trending"
-      },
-      {
-        "title": "Tag",
-        "docs": "https://docs.rsshub.app/routes/dailypush",
-        "source": [
-          "/:tag/latest"
-        ],
-        "target": "/dailypush/tag/:tag/latest"
-      }
-    ]
-  },
-  "delta.io": {
-    "_name": "Delta Lake",
-    ".": [
-      {
-        "title": "Blogs",
-        "docs": "https://docs.rsshub.app/routes/deltaio",
-        "source": [
-          "/blog"
-        ],
-        "target": "/deltaio/blog"
-      }
-    ]
-  },
-  "devolverdigital.com": {
-    "_name": "DevolverDigital",
-    ".": [
-      {
-        "title": "Official Blogs",
-        "docs": "https://docs.rsshub.app/routes/devolverdigital",
-        "source": [
-          "/propaganda",
-          "/propaganda/:slug",
-          "/blog"
-        ],
-        "target": "/devolverdigital/blog"
-      }
-    ]
-  },
-  "ebrun.com": {
-    "_name": "亿邦动力",
-    "www": [
-      {
-        "title": "最新资讯和快讯",
-        "docs": "https://docs.rsshub.app/routes/ebrun",
-        "source": [
-          "/information"
-        ],
-        "target": "/ebrun/news/information"
-      },
-      {
-        "title": "最新资讯和快讯",
-        "docs": "https://docs.rsshub.app/routes/ebrun",
-        "source": [
-          "/newest"
-        ],
-        "target": "/ebrun/news/newest"
-      }
-    ]
-  },
-  "hiring.cafe": {
-    "_name": "HiringCafe",
-    ".": [
-      {
-        "title": "Jobs",
-        "docs": "https://docs.rsshub.app/routes/hiring.cafe",
-        "source": [
-          "/"
-        ],
-        "target": "/hiring.cafe/jobs/:keywords"
-      }
-    ]
-  },
-  "hitcon.org": {
-    "_name": "HITCON",
-    "zeroday": [
-      {
-        "title": "漏洞",
-        "docs": "https://docs.rsshub.app/routes/hitcon",
-        "source": [
-          "/vulnerability/:status"
-        ],
-        "target": "/hitcon/zeroday/vulnerability/:status?"
-      }
-    ]
-  },
-  "hkushop.com": {
-    "_name": "環球唱片(香港)官方網上商店",
-    ".": [
-      {
-        "title": "黑胶专区",
-        "docs": "https://docs.rsshub.app/routes/hkushop",
-        "source": [
-          "/vinyl-or-picture-lp.html",
-          "/"
-        ],
-        "target": "/hkushop/vinyl"
-      }
-    ]
-  },
-  "ifs.org.uk": {
-    "_name": "Institute for Fiscal Studies",
-    ".": [
-      {
-        "title": "Research and analysis",
-        "docs": "https://docs.rsshub.app/routes/ifs",
-        "source": [
-          "/research-and-analysis/reports"
-        ],
-        "target": "/ifs/research/reports"
-      },
-      {
-        "title": "Research and analysis",
-        "docs": "https://docs.rsshub.app/routes/ifs",
-        "source": [
-          "/research-and-analysis/press-releases"
-        ],
-        "target": "/ifs/research/press-releases"
-      },
-      {
-        "title": "Research and analysis",
-        "docs": "https://docs.rsshub.app/routes/ifs",
-        "source": [
-          "/explainers"
-        ],
-        "target": "/ifs/research/explainers"
-      }
-    ]
-  },
-  "jable.tv": {
-    "_name": "jable",
-    ".": [
-      {
-        "title": "搜索结果",
-        "docs": "https://docs.rsshub.app/routes/jable",
-        "source": [
-          "/search/:query"
-        ],
-        "target": "/jable/search/:query"
-      }
-    ]
-  },
-  "kuaishou.com": {
-    "_name": "快手",
-    ".": [
-      {
-        "title": "Profile",
-        "docs": "https://docs.rsshub.app/routes/kuaishou",
-        "source": [
-          "/profile/:principalId"
-        ],
-        "target": "/kuaishou/profile/:principalId"
-      }
-    ]
-  },
-  "makerworld.com": {
-    "_name": "MakerWorld",
-    ".": [
-      {
-        "title": "Contests",
-        "docs": "https://docs.rsshub.app/routes/makerworld",
-        "source": [
-          "/:lang/contests"
-        ],
-        "target": "/makerworld/contests"
-      },
-      {
-        "title": "Trending Models",
-        "docs": "https://docs.rsshub.app/routes/makerworld",
-        "source": [
-          "/:lang"
-        ],
-        "target": "/makerworld/trending"
-      },
-      {
-        "title": "User Uploads",
-        "docs": "https://docs.rsshub.app/routes/makerworld",
-        "source": [
-          "/:lang/:handle/upload",
-          "/:lang/:handle"
-        ],
-        "target": "/makerworld/user/:handle/upload"
-      }
-    ]
-  },
-  "perplexity.ai": {
-    "_name": "Perplexity",
-    "www": [
-      {
-        "title": "Blog",
-        "docs": "https://docs.rsshub.app/routes/perplexity",
-        "source": [
-          "/hub/blog"
-        ],
-        "target": "/perplexity/blog"
-      },
-      {
-        "title": "Changelog",
-        "docs": "https://docs.rsshub.app/routes/perplexity",
-        "source": [
-          "/changelog"
-        ],
-        "target": "/perplexity/changelog"
-      }
-    ]
-  },
-  "picnob.com": {
-    "_name": "Instagram",
-    "www": [
-      {
-        "title": "User Profile - Picnob",
-        "docs": "https://docs.rsshub.app/routes/picnob",
-        "source": [
-          "/profile/:id"
-        ],
-        "target": "/picnob/user/:id"
-      },
-      {
-        "title": "User Profile - Picnob",
-        "docs": "https://docs.rsshub.app/routes/picnob",
-        "source": [
-          "/profile/:id/tagged"
-        ],
-        "target": "/picnob/user/:id/tagged"
-      }
-    ]
-  },
-  "researchgate.net": {
-    "_name": "ResearchGate",
-    ".": [
-      {
-        "title": "Publications",
-        "docs": "https://docs.rsshub.app/routes/researchgate",
-        "source": [
-          "/profile/:id"
-        ],
-        "target": "/researchgate/publications/:id"
-      }
-    ]
-  },
-  "spankbang.com": {
-    "_name": "SpankBang",
-    ".": [
-      {
-        "title": "New Porn Videos",
-        "docs": "https://docs.rsshub.app/routes/spankbang",
-        "source": [
-          "/new_videos/",
-          "/"
-        ],
-        "target": "/spankbang/new_videos"
-      }
-    ]
-  },
-  "thewirehindi.com": {
-    "_name": "The Wire Hindi",
-    ".": [
-      {
-        "title": "Category",
-        "docs": "https://docs.rsshub.app/routes/thewirehindi",
-        "source": [
-          "/category/:category"
-        ],
-        "target": "/thewirehindi/category/:category"
-      },
-      {
-        "title": "Latest News",
-        "docs": "https://docs.rsshub.app/routes/thewirehindi",
-        "source": [
-          "/"
-        ],
-        "target": "/thewirehindi/"
-      }
-    ]
-  },
-  "towardsdatascience.com": {
-    "_name": "Towards Data Science",
-    ".": [
-      {
-        "title": "Latest articles",
-        "docs": "https://docs.rsshub.app/routes/towardsdatascience",
-        "source": [
-          "/"
-        ],
-        "target": "/towardsdatascience/latest"
-      }
-    ]
-  },
-  "uchicago.edu": {
-    "_name": "The University of Chicago Press: Journals",
-    "journals": [
-      {
-        "title": "Current Issue",
-        "docs": "https://docs.rsshub.app/routes/uchicago",
-        "source": [
-          "/toc/:journal/current",
-          "/journal/:journal"
-        ],
-        "target": "/uchicago/journals/current/:journal"
-      }
-    ]
-  },
-  "uptimerobot.com": {
-    "_name": "Uptime Robot",
-    "rss": [
-      {
-        "title": "RSS",
-        "docs": "https://docs.rsshub.app/routes/uptimerobot",
-        "source": [
-          "/:id"
-        ],
-        "target": "/uptimerobot/rss/:id"
-      }
-    ]
-  },
-  "uraaka-joshi.com": {
-    "_name": "裏垢女子まとめ",
-    ".": [
-      {
-        "title": "User",
-        "docs": "https://docs.rsshub.app/routes/uraaka-joshi",
-        "source": [
-          "/:id",
-          "/user/:id"
-        ],
-        "target": "/uraaka-joshi/:id"
-      },
-      {
-        "title": "Homepage",
-        "docs": "https://docs.rsshub.app/routes/uraaka-joshi",
-        "source": [
-          "/"
-        ],
-        "target": "/uraaka-joshi/"
-      }
-    ]
-  },
-  "webnovel.com": {
-    "_name": "WebNovel",
-    ".": [
-      {
-        "title": "Novel rankings",
-        "docs": "https://docs.rsshub.app/routes/webnovel",
-        "source": [
-          "/ranking"
-        ],
-        "target": "/webnovel/ranking"
-      }
-    ]
-  },
-  "weekendhk.com": {
-    "_name": "新假期周刊",
-    ".": [
-      {
-        "title": "最新文章",
-        "docs": "https://docs.rsshub.app/routes/weekendhk",
-        "source": [
-          "/"
-        ],
-        "target": "/weekendhk/"
-      }
-    ]
-  },
   "005.tv": {
     "_name": "幻之羁绊动漫网",
     ".": [
@@ -1122,148 +590,68 @@
         "target": "/21caijing/channel/热点"
       },
       {
-        "title": "投资通",
+        "title": "学习/快学经济",
         "docs": "https://docs.rsshub.app/routes/21caijing",
         "source": [
-          "/#/channel/investment"
+          "/#/jujiao/xxjjIndexV3"
         ],
-        "target": "/21caijing/channel/投资通"
+        "target": "/21caijing/channel/学习/快学经济"
       },
       {
-        "title": "投资通/推荐",
+        "title": "学习/政策动向",
         "docs": "https://docs.rsshub.app/routes/21caijing",
         "source": [
-          "/#/channel/investment"
+          "/#/jujiao/xxjjIndexV3"
         ],
-        "target": "/21caijing/channel/投资通/推荐"
+        "target": "/21caijing/channel/学习/政策动向"
       },
       {
-        "title": "投资通/盘前情报",
+        "title": "学习/广东行动",
         "docs": "https://docs.rsshub.app/routes/21caijing",
         "source": [
-          "/#/channel/investment"
+          "/#/jujiao/xxjjIndexV3"
         ],
-        "target": "/21caijing/channel/投资通/盘前情报"
+        "target": "/21caijing/channel/学习/广东行动"
       },
       {
-        "title": "投资通/公司洞察",
+        "title": "学习/经济名场面",
         "docs": "https://docs.rsshub.app/routes/21caijing",
         "source": [
-          "/#/channel/investment"
+          "/#/jujiao/xxjjIndexV3"
         ],
-        "target": "/21caijing/channel/投资通/公司洞察"
+        "target": "/21caijing/channel/学习/经济名场面"
       },
       {
-        "title": "投资通/南财研选",
+        "title": "宏观",
         "docs": "https://docs.rsshub.app/routes/21caijing",
         "source": [
-          "/#/channel/investment"
+          "/#/channel/politics"
         ],
-        "target": "/21caijing/channel/投资通/南财研选"
+        "target": "/21caijing/channel/宏观"
       },
       {
-        "title": "投资通/龙虎榜",
+        "title": "宏观/动态",
         "docs": "https://docs.rsshub.app/routes/21caijing",
         "source": [
-          "/#/channel/investment"
+          "/#/channel/politics"
         ],
-        "target": "/21caijing/channel/投资通/龙虎榜"
+        "target": "/21caijing/channel/宏观/动态"
       },
       {
-        "title": "投资通/公告精选",
+        "title": "宏观/政声",
         "docs": "https://docs.rsshub.app/routes/21caijing",
         "source": [
-          "/#/channel/investment"
+          "/#/channel/politics"
         ],
-        "target": "/21caijing/channel/投资通/公告精选"
+        "target": "/21caijing/channel/宏观/政声"
       },
       {
-        "title": "投资通/牛熊透视",
+        "title": "宏观/观察",
         "docs": "https://docs.rsshub.app/routes/21caijing",
         "source": [
-          "/#/channel/investment"
+          "/#/channel/politics"
         ],
-        "target": "/21caijing/channel/投资通/牛熊透视"
-      },
-      {
-        "title": "投资通/一周前瞻",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/投资通/一周前瞻"
-      },
-      {
-        "title": "投资通/财经日历",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/投资通/财经日历"
-      },
-      {
-        "title": "投资通/风口掘金",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/投资通/风口掘金"
-      },
-      {
-        "title": "投资通/实时解盘",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/投资通/实时解盘"
-      },
-      {
-        "title": "投资通/调研内参",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/投资通/调研内参"
-      },
-      {
-        "title": "投资通/趋势前瞻",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/投资通/趋势前瞻"
-      },
-      {
-        "title": "投资通/硬核选基",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/投资通/硬核选基"
-      },
-      {
-        "title": "投资通/3分钟理财",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/投资通/3分钟理财"
-      },
-      {
-        "title": "投资通/AI智讯",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/投资通/AI智讯"
-      },
-      {
-        "title": "投资通/北向资金",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/投资通/北向资金"
+        "target": "/21caijing/channel/宏观/观察"
       },
       {
         "title": "金融",
@@ -1277,257 +665,25 @@
         "title": "金融/动态",
         "docs": "https://docs.rsshub.app/routes/21caijing",
         "source": [
-          "/#/channel/investment"
+          "/#/channel/finance"
         ],
         "target": "/21caijing/channel/金融/动态"
-      },
-      {
-        "title": "金融/最保险",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/金融/最保险"
-      },
-      {
-        "title": "金融/资管",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/金融/资管"
-      },
-      {
-        "title": "金融/数字金融",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/金融/数字金融"
-      },
-      {
-        "title": "金融/私人银行",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/金融/私人银行"
-      },
-      {
-        "title": "金融/普惠",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/金融/普惠"
-      },
-      {
-        "title": "金融/观债",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/金融/观债"
-      },
-      {
-        "title": "金融/金融研究",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/金融/金融研究"
-      },
-      {
-        "title": "金融/投教基地",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/金融/投教基地"
       },
       {
         "title": "金融/银行",
         "docs": "https://docs.rsshub.app/routes/21caijing",
         "source": [
-          "/#/channel/investment"
+          "/#/channel/finance"
         ],
         "target": "/21caijing/channel/金融/银行"
       },
       {
-        "title": "金融/非银金融",
+        "title": "金融/资管",
         "docs": "https://docs.rsshub.app/routes/21caijing",
         "source": [
-          "/#/channel/investment"
+          "/#/channel/finance"
         ],
-        "target": "/21caijing/channel/金融/非银金融"
-      },
-      {
-        "title": "金融/金融人事",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/金融/金融人事"
-      },
-      {
-        "title": "宏观",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/politics"
-        ],
-        "target": "/21caijing/channel/宏观"
-      },
-      {
-        "title": "学习经济",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/jujiao/xxjjIndexV3"
-        ],
-        "target": "/21caijing/channel/学习经济"
-      },
-      {
-        "title": "学习经济/经济思想",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/学习经济/经济思想"
-      },
-      {
-        "title": "学习经济/学习经济卡片",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/学习经济/学习经济卡片"
-      },
-      {
-        "title": "学习经济/高质量发展",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/学习经济/高质量发展"
-      },
-      {
-        "title": "学习经济/经济政策",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/学习经济/经济政策"
-      },
-      {
-        "title": "学习经济/广东在行动",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/学习经济/广东在行动"
-      },
-      {
-        "title": "学习经济/数说经济",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/学习经济/数说经济"
-      },
-      {
-        "title": "学习经济/学习视频",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/学习经济/学习视频"
-      },
-      {
-        "title": "学习经济/学习党史",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/学习经济/学习党史"
-      },
-      {
-        "title": "大湾区",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/GHM_GreaterBay"
-        ],
-        "target": "/21caijing/channel/大湾区"
-      },
-      {
-        "title": "大湾区/动态",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/大湾区/动态"
-      },
-      {
-        "title": "大湾区/湾区金融",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/大湾区/湾区金融"
-      },
-      {
-        "title": "大湾区/大湾区直播室",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/大湾区/大湾区直播室"
-      },
-      {
-        "title": "大湾区/高成长企业",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/大湾区/高成长企业"
-      },
-      {
-        "title": "大湾区/产业地理",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/大湾区/产业地理"
-      },
-      {
-        "title": "大湾区/数智湾区",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/大湾区/数智湾区"
-      },
-      {
-        "title": "大湾区/湾区金融大咖会",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/大湾区/湾区金融大咖会"
-      },
-      {
-        "title": "大湾区/“港”创科25人",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/大湾区/“港”创科25人"
-      },
-      {
-        "title": "大湾区/湾区论坛",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/大湾区/湾区论坛"
+        "target": "/21caijing/channel/金融/资管"
       },
       {
         "title": "证券",
@@ -1541,577 +697,33 @@
         "title": "证券/动态",
         "docs": "https://docs.rsshub.app/routes/21caijing",
         "source": [
-          "/#/channel/investment"
+          "/#/channel/capital"
         ],
         "target": "/21caijing/channel/证券/动态"
       },
       {
-        "title": "证券/赢基金",
+        "title": "证券/监管",
         "docs": "https://docs.rsshub.app/routes/21caijing",
         "source": [
-          "/#/channel/investment"
+          "/#/channel/capital"
         ],
-        "target": "/21caijing/channel/证券/赢基金"
+        "target": "/21caijing/channel/证券/监管"
       },
       {
-        "title": "证券/券业观察",
+        "title": "证券/基金",
         "docs": "https://docs.rsshub.app/routes/21caijing",
         "source": [
-          "/#/channel/investment"
+          "/#/channel/capital"
         ],
-        "target": "/21caijing/channel/证券/券业观察"
+        "target": "/21caijing/channel/证券/基金"
       },
       {
-        "title": "证券/期市一线",
+        "title": "证券/券商",
         "docs": "https://docs.rsshub.app/routes/21caijing",
         "source": [
-          "/#/channel/investment"
+          "/#/channel/capital"
         ],
-        "target": "/21caijing/channel/证券/期市一线"
-      },
-      {
-        "title": "证券/ETF",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/证券/ETF"
-      },
-      {
-        "title": "汽车",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/auto"
-        ],
-        "target": "/21caijing/channel/汽车"
-      },
-      {
-        "title": "汽车/热闻",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/汽车/热闻"
-      },
-      {
-        "title": "汽车/新汽车",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/汽车/新汽车"
-      },
-      {
-        "title": "汽车/车访间",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/汽车/车访间"
-      },
-      {
-        "title": "汽车/财说车",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/汽车/财说车"
-      },
-      {
-        "title": "汽车/汽车人",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/汽车/汽车人"
-      },
-      {
-        "title": "汽车/汽车商业地理",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/汽车/汽车商业地理"
-      },
-      {
-        "title": "汽车/汽车金融",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/汽车/汽车金融"
-      },
-      {
-        "title": "汽车/行业报告",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/汽车/行业报告"
-      },
-      {
-        "title": "汽车/聚焦",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/汽车/聚焦"
-      },
-      {
-        "title": "观点",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/opinion"
-        ],
-        "target": "/21caijing/channel/观点"
-      },
-      {
-        "title": "新健康",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/healthnews"
-        ],
-        "target": "/21caijing/channel/新健康"
-      },
-      {
-        "title": "新健康/动态",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/新健康/动态"
-      },
-      {
-        "title": "新健康/21健讯Daily",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/新健康/21健讯Daily"
-      },
-      {
-        "title": "新健康/21CC",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/新健康/21CC"
-      },
-      {
-        "title": "新健康/21健谈",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/新健康/21健谈"
-      },
-      {
-        "title": "新健康/名医说",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/新健康/名医说"
-      },
-      {
-        "title": "新健康/数字医疗",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/新健康/数字医疗"
-      },
-      {
-        "title": "新健康/21H院长对话",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/新健康/21H院长对话"
-      },
-      {
-        "title": "新健康/医健IPO解码",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/新健康/医健IPO解码"
-      },
-      {
-        "title": "新健康/研究报告",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/新健康/研究报告"
-      },
-      {
-        "title": "新健康/21科普",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/新健康/21科普"
-      },
-      {
-        "title": "ESG",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/esg"
-        ],
-        "target": "/21caijing/channel/ESG"
-      },
-      {
-        "title": "ESG/ESG发布厅",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/ESG/ESG发布厅"
-      },
-      {
-        "title": "ESG/绿色公司",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/ESG/绿色公司"
-      },
-      {
-        "title": "ESG/绿色金融",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/ESG/绿色金融"
-      },
-      {
-        "title": "ESG/净零碳城市",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/ESG/净零碳城市"
-      },
-      {
-        "title": "ESG/碳市场",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/ESG/碳市场"
-      },
-      {
-        "title": "ESG/生物多样性",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/ESG/生物多样性"
-      },
-      {
-        "title": "ESG/行业周报",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/ESG/行业周报"
-      },
-      {
-        "title": "ESG/研究报告",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/ESG/研究报告"
-      },
-      {
-        "title": "全球市场",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/global"
-        ],
-        "target": "/21caijing/channel/全球市场"
-      },
-      {
-        "title": "全球市场/动态",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/全球市场/动态"
-      },
-      {
-        "title": "全球市场/全球财经连线",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/全球市场/全球财经连线"
-      },
-      {
-        "title": "全球市场/直击华尔街",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/全球市场/直击华尔街"
-      },
-      {
-        "title": "全球市场/百家跨国公司看中国",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/全球市场/百家跨国公司看中国"
-      },
-      {
-        "title": "全球市场/全球央行观察",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/全球市场/全球央行观察"
-      },
-      {
-        "title": "全球市场/全球能源观察",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/全球市场/全球能源观察"
-      },
-      {
-        "title": "全球市场/美股一线",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/全球市场/美股一线"
-      },
-      {
-        "title": "全球市场/港股一线",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/全球市场/港股一线"
-      },
-      {
-        "title": "全球市场/全球金融观察",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/全球市场/全球金融观察"
-      },
-      {
-        "title": "全球市场/联合国现场",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/全球市场/联合国现场"
-      },
-      {
-        "title": "全球市场/全球央行月报",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/全球市场/全球央行月报"
-      },
-      {
-        "title": "全球市场/全球商品观察",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/全球市场/全球商品观察"
-      },
-      {
-        "title": "一带一路",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/BandR"
-        ],
-        "target": "/21caijing/channel/一带一路"
-      },
-      {
-        "title": "数读",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/readnumber"
-        ],
-        "target": "/21caijing/channel/数读"
-      },
-      {
-        "title": "理财通",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/financing"
-        ],
-        "target": "/21caijing/channel/理财通"
-      },
-      {
-        "title": "理财通/动态",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/理财通/动态"
-      },
-      {
-        "title": "理财通/数据库",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/理财通/数据库"
-      },
-      {
-        "title": "理财通/研报",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/理财通/研报"
-      },
-      {
-        "title": "理财通/投教",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/理财通/投教"
-      },
-      {
-        "title": "理财通/政策",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/理财通/政策"
-      },
-      {
-        "title": "理财通/固收+",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/理财通/固收+"
-      },
-      {
-        "title": "理财通/纯固收",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/理财通/纯固收"
-      },
-      {
-        "title": "理财通/现金",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/理财通/现金"
-      },
-      {
-        "title": "理财通/混合",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/理财通/混合"
-      },
-      {
-        "title": "理财通/权益",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/理财通/权益"
-      },
-      {
-        "title": "直播",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/live"
-        ],
-        "target": "/21caijing/channel/直播"
-      },
-      {
-        "title": "长三角",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/yangtzeriverdelta"
-        ],
-        "target": "/21caijing/channel/长三角"
-      },
-      {
-        "title": "论坛活动",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/market"
-        ],
-        "target": "/21caijing/channel/论坛活动"
-      },
-      {
-        "title": "创投",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/entrepreneur"
-        ],
-        "target": "/21caijing/channel/创投"
-      },
-      {
-        "title": "投教",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/tjzjy"
-        ],
-        "target": "/21caijing/channel/投教"
-      },
-      {
-        "title": "投教/动态",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/投教/动态"
-      },
-      {
-        "title": "投教/投教知识",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/投教/投教知识"
-      },
-      {
-        "title": "投教/公益活动",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/投教/公益活动"
-      },
-      {
-        "title": "海洋经济",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/oceaneconomy"
-        ],
-        "target": "/21caijing/channel/海洋经济"
-      },
-      {
-        "title": "数字合规",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/compliance"
-        ],
-        "target": "/21caijing/channel/数字合规"
+        "target": "/21caijing/channel/证券/券商"
       },
       {
         "title": "公司",
@@ -2125,209 +737,129 @@
         "title": "公司/动态",
         "docs": "https://docs.rsshub.app/routes/21caijing",
         "source": [
-          "/#/channel/investment"
+          "/#/channel/company"
         ],
         "target": "/21caijing/channel/公司/动态"
       },
       {
-        "title": "公司/电子通信",
+        "title": "公司/科技",
         "docs": "https://docs.rsshub.app/routes/21caijing",
         "source": [
-          "/#/channel/investment"
+          "/#/channel/company"
         ],
-        "target": "/21caijing/channel/公司/电子通信"
-      },
-      {
-        "title": "公司/互联网",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/公司/互联网"
-      },
-      {
-        "title": "公司/高端制造",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/公司/高端制造"
-      },
-      {
-        "title": "公司/新能源",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/公司/新能源"
+        "target": "/21caijing/channel/公司/科技"
       },
       {
         "title": "公司/消费",
         "docs": "https://docs.rsshub.app/routes/21caijing",
         "source": [
-          "/#/channel/investment"
+          "/#/channel/company"
         ],
         "target": "/21caijing/channel/公司/消费"
       },
       {
-        "title": "公司/地产基建",
+        "title": "公司/汽车",
         "docs": "https://docs.rsshub.app/routes/21caijing",
         "source": [
-          "/#/channel/investment"
+          "/#/channel/company"
         ],
-        "target": "/21caijing/channel/公司/地产基建"
+        "target": "/21caijing/channel/公司/汽车"
       },
       {
-        "title": "公司/IPO",
+        "title": "公司/医药",
         "docs": "https://docs.rsshub.app/routes/21caijing",
         "source": [
-          "/#/channel/investment"
+          "/#/channel/company"
         ],
-        "target": "/21caijing/channel/公司/IPO"
+        "target": "/21caijing/channel/公司/医药"
       },
       {
-        "title": "公司/文旅",
+        "title": "粤港澳",
         "docs": "https://docs.rsshub.app/routes/21caijing",
         "source": [
-          "/#/channel/investment"
+          "/#/channel/GHM_GreaterBay"
         ],
-        "target": "/21caijing/channel/公司/文旅"
+        "target": "/21caijing/channel/粤港澳"
       },
       {
-        "title": "人文",
+        "title": "全球",
         "docs": "https://docs.rsshub.app/routes/21caijing",
         "source": [
-          "/#/channel/life"
+          "/#/channel/global"
         ],
-        "target": "/21caijing/channel/人文"
+        "target": "/21caijing/channel/全球"
       },
       {
-        "title": "SFC Global",
+        "title": "评论",
         "docs": "https://docs.rsshub.app/routes/21caijing",
         "source": [
-          "/#/channel/SFCGlobal"
+          "/#/channel/opinion"
         ],
-        "target": "/21caijing/channel/SFC Global"
+        "target": "/21caijing/channel/评论"
       },
       {
-        "title": "SFC Global/News",
+        "title": "评论/动态",
         "docs": "https://docs.rsshub.app/routes/21caijing",
         "source": [
-          "/#/channel/investment"
+          "/#/channel/opinion"
         ],
-        "target": "/21caijing/channel/SFC Global/News"
+        "target": "/21caijing/channel/评论/动态"
       },
       {
-        "title": "SFC Global/SFC Markets and Finance",
+        "title": "评论/21评论",
         "docs": "https://docs.rsshub.app/routes/21caijing",
         "source": [
-          "/#/channel/investment"
+          "/#/channel/opinion"
         ],
-        "target": "/21caijing/channel/SFC Global/SFC Markets and Finance"
+        "target": "/21caijing/channel/评论/21评论"
       },
       {
-        "title": "SFC Global/SFC Market Talk",
+        "title": "评论/财经早察",
         "docs": "https://docs.rsshub.app/routes/21caijing",
         "source": [
-          "/#/channel/investment"
+          "/#/channel/opinion"
         ],
-        "target": "/21caijing/channel/SFC Global/SFC Market Talk"
+        "target": "/21caijing/channel/评论/财经早察"
       },
       {
-        "title": "SFC Global/CBN",
+        "title": "评论/南财快评",
         "docs": "https://docs.rsshub.app/routes/21caijing",
         "source": [
-          "/#/channel/investment"
+          "/#/channel/opinion"
         ],
-        "target": "/21caijing/channel/SFC Global/CBN"
+        "target": "/21caijing/channel/评论/南财快评"
       },
       {
-        "title": "SFC Global/Multinationals on China",
+        "title": "评论/21专栏",
         "docs": "https://docs.rsshub.app/routes/21caijing",
         "source": [
-          "/#/channel/investment"
+          "/#/channel/opinion"
         ],
-        "target": "/21caijing/channel/SFC Global/Multinationals on China"
+        "target": "/21caijing/channel/评论/21专栏"
       },
       {
-        "title": "SFC Global/Companies in the GBA",
+        "title": "评论/21专访",
         "docs": "https://docs.rsshub.app/routes/21caijing",
         "source": [
-          "/#/channel/investment"
+          "/#/channel/opinion"
         ],
-        "target": "/21caijing/channel/SFC Global/Companies in the GBA"
+        "target": "/21caijing/channel/评论/21专访"
       },
       {
-        "title": "南方财经报道",
+        "title": "评论/人文",
         "docs": "https://docs.rsshub.app/routes/21caijing",
         "source": [
-          "/#/channel/nfcjbd"
+          "/#/channel/opinion"
         ],
-        "target": "/21caijing/channel/南方财经报道"
+        "target": "/21caijing/channel/评论/人文"
       },
       {
-        "title": "专题",
+        "title": "直播",
         "docs": "https://docs.rsshub.app/routes/21caijing",
         "source": [
-          "/#/jujiao"
+          "/#/channel/live"
         ],
-        "target": "/21caijing/channel/专题"
-      },
-      {
-        "title": "链上预制菜",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/precookedfood"
-        ],
-        "target": "/21caijing/channel/链上预制菜"
-      },
-      {
-        "title": "链上预制菜/动态",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/链上预制菜/动态"
-      },
-      {
-        "title": "链上预制菜/活动",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/链上预制菜/活动"
-      },
-      {
-        "title": "链上预制菜/报道",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/链上预制菜/报道"
-      },
-      {
-        "title": "链上预制菜/智库/课题",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/链上预制菜/智库/课题"
-      },
-      {
-        "title": "链上预制菜/数据/创新案例",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/链上预制菜/数据/创新案例"
-      },
-      {
-        "title": "链上预制菜/链接平台",
-        "docs": "https://docs.rsshub.app/routes/21caijing",
-        "source": [
-          "/#/channel/investment"
-        ],
-        "target": "/21caijing/channel/链上预制菜/链接平台"
+        "target": "/21caijing/channel/直播"
       }
     ]
   },
@@ -3516,148 +2048,148 @@
     ".": [
       {
         "title": "Articles",
-        "docs": "https://docs.rsshub.app/routes/80lv",
+        "docs": "https://docs.rsshub.app/routes/80.lv",
         "source": [
           "/",
           "/articles"
         ],
-        "target": "/80lv/articles"
+        "target": "/80.lv/articles"
       },
       {
         "title": "Articles",
-        "docs": "https://docs.rsshub.app/routes/80lv",
+        "docs": "https://docs.rsshub.app/routes/80.lv",
         "source": [
           "/articles/news"
         ],
-        "target": "/80lv/articles/news"
+        "target": "/80.lv/articles/news"
       },
       {
         "title": "Articles",
-        "docs": "https://docs.rsshub.app/routes/80lv",
+        "docs": "https://docs.rsshub.app/routes/80.lv",
         "source": [
           "/articles/interview"
         ],
-        "target": "/80lv/articles/interview"
+        "target": "/80.lv/articles/interview"
       },
       {
         "title": "Articles",
-        "docs": "https://docs.rsshub.app/routes/80lv",
+        "docs": "https://docs.rsshub.app/routes/80.lv",
         "source": [
           "/articles/game-development"
         ],
-        "target": "/80lv/articles/game-development"
+        "target": "/80.lv/articles/game-development"
       },
       {
         "title": "Articles",
-        "docs": "https://docs.rsshub.app/routes/80lv",
+        "docs": "https://docs.rsshub.app/routes/80.lv",
         "source": [
           "/articles/gamedev"
         ],
-        "target": "/80lv/articles/gamedev"
+        "target": "/80.lv/articles/gamedev"
       },
       {
         "title": "Articles",
-        "docs": "https://docs.rsshub.app/routes/80lv",
+        "docs": "https://docs.rsshub.app/routes/80.lv",
         "source": [
           "/articles/environment-art"
         ],
-        "target": "/80lv/articles/environment-art"
+        "target": "/80.lv/articles/environment-art"
       },
       {
         "title": "Articles",
-        "docs": "https://docs.rsshub.app/routes/80lv",
+        "docs": "https://docs.rsshub.app/routes/80.lv",
         "source": [
           "/articles/character-art"
         ],
-        "target": "/80lv/articles/character-art"
+        "target": "/80.lv/articles/character-art"
       },
       {
         "title": "Articles",
-        "docs": "https://docs.rsshub.app/routes/80lv",
+        "docs": "https://docs.rsshub.app/routes/80.lv",
         "source": [
           "/articles/vfx"
         ],
-        "target": "/80lv/articles/vfx"
+        "target": "/80.lv/articles/vfx"
       },
       {
         "title": "Articles",
-        "docs": "https://docs.rsshub.app/routes/80lv",
+        "docs": "https://docs.rsshub.app/routes/80.lv",
         "source": [
           "/articles/props"
         ],
-        "target": "/80lv/articles/props"
+        "target": "/80.lv/articles/props"
       },
       {
         "title": "Articles",
-        "docs": "https://docs.rsshub.app/routes/80lv",
+        "docs": "https://docs.rsshub.app/routes/80.lv",
         "source": [
           "/articles/animation"
         ],
-        "target": "/80lv/articles/animation"
+        "target": "/80.lv/articles/animation"
       },
       {
         "title": "Articles",
-        "docs": "https://docs.rsshub.app/routes/80lv",
+        "docs": "https://docs.rsshub.app/routes/80.lv",
         "source": [
           "/articles/materials"
         ],
-        "target": "/80lv/articles/materials"
+        "target": "/80.lv/articles/materials"
       },
       {
         "title": "Articles",
-        "docs": "https://docs.rsshub.app/routes/80lv",
+        "docs": "https://docs.rsshub.app/routes/80.lv",
         "source": [
           "/articles/tech"
         ],
-        "target": "/80lv/articles/tech"
+        "target": "/80.lv/articles/tech"
       },
       {
         "title": "Articles",
-        "docs": "https://docs.rsshub.app/routes/80lv",
+        "docs": "https://docs.rsshub.app/routes/80.lv",
         "source": [
           "/articles/events"
         ],
-        "target": "/80lv/articles/events"
+        "target": "/80.lv/articles/events"
       },
       {
         "title": "Articles",
-        "docs": "https://docs.rsshub.app/routes/80lv",
+        "docs": "https://docs.rsshub.app/routes/80.lv",
         "source": [
           "/articles/digest"
         ],
-        "target": "/80lv/articles/digest"
+        "target": "/80.lv/articles/digest"
       },
       {
         "title": "Articles",
-        "docs": "https://docs.rsshub.app/routes/80lv",
+        "docs": "https://docs.rsshub.app/routes/80.lv",
         "source": [
           "/articles/feature"
         ],
-        "target": "/80lv/articles/feature"
+        "target": "/80.lv/articles/feature"
       },
       {
         "title": "Articles",
-        "docs": "https://docs.rsshub.app/routes/80lv",
+        "docs": "https://docs.rsshub.app/routes/80.lv",
         "source": [
           "/articles/marketplace"
         ],
-        "target": "/80lv/articles/marketplace"
+        "target": "/80.lv/articles/marketplace"
       },
       {
         "title": "Articles",
-        "docs": "https://docs.rsshub.app/routes/80lv",
+        "docs": "https://docs.rsshub.app/routes/80.lv",
         "source": [
           "/articles/game-biz-institute"
         ],
-        "target": "/80lv/articles/game-biz-institute"
+        "target": "/80.lv/articles/game-biz-institute"
       },
       {
         "title": "Articles",
-        "docs": "https://docs.rsshub.app/routes/80lv",
+        "docs": "https://docs.rsshub.app/routes/80.lv",
         "source": [
           "/articles/80-level-china"
         ],
-        "target": "/80lv/articles/80-level-china"
+        "target": "/80.lv/articles/80-level-china"
       }
     ]
   },
@@ -3962,6 +2494,19 @@
       }
     ]
   },
+  "ahhhhfs.com": {
+    "_name": "A 姐分享",
+    ".": [
+      {
+        "title": "存档列表",
+        "docs": "https://docs.rsshub.app/routes/abskoop",
+        "source": [
+          "/"
+        ],
+        "target": "/abskoop/"
+      }
+    ]
+  },
   "academia.edu": {
     "_name": "Academia",
     ".": [
@@ -4115,6 +2660,20 @@
       }
     ]
   },
+  "acs.org": {
+    "_name": "ACS Publications",
+    "pubs": [
+      {
+        "title": "Journal",
+        "docs": "https://docs.rsshub.app/routes/acs",
+        "source": [
+          "/journal/:id",
+          "/"
+        ],
+        "target": "/acs/journal/:id"
+      }
+    ]
+  },
   "adquan.com": {
     "_name": "广告门",
     "www": [
@@ -4225,6 +2784,19 @@
           "/"
         ],
         "target": "/agefans/update"
+      }
+    ]
+  },
+  "agenceurope.eu": {
+    "_name": "Agence Europe",
+    ".": [
+      {
+        "title": "Europe Daily Bulletin",
+        "docs": "https://docs.rsshub.app/routes/agenceurope",
+        "source": [
+          "/:lang/bulletin/recent/page/:page"
+        ],
+        "target": "/agenceurope/bulletin/:lang"
       }
     ]
   },
@@ -5740,20 +4312,20 @@
     "_name": "AI 财经社",
     "www": [
       {
-        "title": "最新文章",
-        "docs": "https://docs.rsshub.app/routes/aicaijing",
-        "source": [
-          "/"
-        ],
-        "target": "/aicaijing/latest"
-      },
-      {
         "title": "封面文章",
         "docs": "https://docs.rsshub.app/routes/aicaijing",
         "source": [
           "/"
         ],
         "target": "/aicaijing/cover"
+      },
+      {
+        "title": "最新文章",
+        "docs": "https://docs.rsshub.app/routes/aicaijing",
+        "source": [
+          "/"
+        ],
+        "target": "/aicaijing/latest"
       },
       {
         "title": "热点 & 深度",
@@ -6592,6 +5164,15 @@
         "target": "/anthropic/news"
       },
       {
+        "title": "Frontier Red Team",
+        "docs": "https://docs.rsshub.app/routes/anthropic",
+        "source": [
+          "/research/team/frontier-red-team",
+          "/"
+        ],
+        "target": "/anthropic/red"
+      },
+      {
         "title": "Research",
         "docs": "https://docs.rsshub.app/routes/anthropic",
         "source": [
@@ -6599,16 +5180,6 @@
           "/"
         ],
         "target": "/anthropic/research"
-      }
-    ],
-    "red": [
-      {
-        "title": "Frontier Red Team",
-        "docs": "https://docs.rsshub.app/routes/anthropic",
-        "source": [
-          "/"
-        ],
-        "target": "/anthropic/red"
       }
     ]
   },
@@ -7455,20 +6026,20 @@
     "_name": "Asian to lick",
     ".": [
       {
-        "title": "Top rated",
-        "docs": "https://docs.rsshub.app/routes/asiantolick",
-        "source": [
-          "/"
-        ],
-        "target": "/asiantolick/"
-      },
-      {
         "title": "Category",
         "docs": "https://docs.rsshub.app/routes/asiantolick",
         "source": [
           "/category-:id"
         ],
         "target": "/asiantolick/category/:id"
+      },
+      {
+        "title": "Top rated",
+        "docs": "https://docs.rsshub.app/routes/asiantolick",
+        "source": [
+          "/"
+        ],
+        "target": "/asiantolick/"
       },
       {
         "title": "Page",
@@ -7591,14 +6162,6 @@
     "_name": "at home",
     "www": [
       {
-        "title": "貸店舗",
-        "docs": "https://docs.rsshub.app/routes/athome",
-        "source": [
-          "/rent_store/:pref/:city/list"
-        ],
-        "target": "/athome/rent-store/:pref/:city"
-      },
-      {
         "title": "賃貸物件",
         "docs": "https://docs.rsshub.app/routes/athome",
         "source": [
@@ -7621,6 +6184,14 @@
           "/mansion/chuko/:pref/:city/list"
         ],
         "target": "/athome/mansion/chuko/:pref/:city"
+      },
+      {
+        "title": "貸店舗",
+        "docs": "https://docs.rsshub.app/routes/athome",
+        "source": [
+          "/rent_store/:pref/:city/list"
+        ],
+        "target": "/athome/rent-store/:pref/:city"
       }
     ]
   },
@@ -7737,16 +6308,6 @@
   },
   "baidu.com": {
     "_name": "百度",
-    "tieba": [
-      {
-        "title": "帖子动态",
-        "docs": "https://docs.rsshub.app/routes/baidu",
-        "source": [
-          "/p/:id"
-        ],
-        "target": "/baidu/tieba/post/:id"
-      }
-    ],
     "finance": [
       {
         "title": "首页指数",
@@ -7755,6 +6316,16 @@
           "/"
         ],
         "target": "/baidu/gushitong/index/:market?"
+      }
+    ],
+    "tieba": [
+      {
+        "title": "帖子动态",
+        "docs": "https://docs.rsshub.app/routes/baidu",
+        "source": [
+          "/p/:id"
+        ],
+        "target": "/baidu/tieba/post/:id"
       }
     ]
   },
@@ -9181,15 +7752,7 @@
   },
   "bing.com": {
     "_name": "Bing",
-    "cn": [
-      {
-        "title": "搜索",
-        "docs": "https://docs.rsshub.app/routes/bing",
-        "source": [
-          "/"
-        ],
-        "target": "/bing/search/:keyword"
-      },
+    "www": [
       {
         "title": "每日壁纸",
         "docs": "https://docs.rsshub.app/routes/bing",
@@ -9199,7 +7762,7 @@
         "target": "/bing/:routeParams?"
       }
     ],
-    "www": [
+    "cn": [
       {
         "title": "每日壁纸",
         "docs": "https://docs.rsshub.app/routes/bing",
@@ -9207,6 +7770,14 @@
           "/"
         ],
         "target": "/bing/:routeParams?"
+      },
+      {
+        "title": "搜索",
+        "docs": "https://docs.rsshub.app/routes/bing",
+        "source": [
+          "/"
+        ],
+        "target": "/bing/search/:keyword"
       }
     ]
   },
@@ -9451,6 +8022,19 @@
       }
     ]
   },
+  "bjqtm.com": {
+    "_name": "Baoji Bronze Ware Museum",
+    "www": [
+      {
+        "title": "陈列展览",
+        "docs": "https://docs.rsshub.app/routes/bjqtm",
+        "source": [
+          "/category/clzl/:type"
+        ],
+        "target": "/bjqtm/exhibition/:type"
+      }
+    ]
+  },
   "bjsk.org.cn": {
     "_name": "北京社科网",
     "keti": [
@@ -9603,6 +8187,19 @@
           "/berita/utama"
         ],
         "target": "/bmkg/news"
+      }
+    ]
+  },
+  "bnext.com.tw": {
+    "_name": "數位時代 BusinessNext",
+    "www": [
+      {
+        "title": "最新文章",
+        "docs": "https://docs.rsshub.app/routes/bnext",
+        "source": [
+          "/"
+        ],
+        "target": "/bnext/"
       }
     ]
   },
@@ -11248,6 +9845,48 @@
       }
     ]
   },
+  "cbre.com.cn": {
+    "_name": "世邦魏理仕 CBRE",
+    "www": [
+      {
+        "title": "洞见和市场报告",
+        "docs": "https://docs.rsshub.app/routes/cbre",
+        "source": [
+          "/insights"
+        ],
+        "target": "/cbre/research/cn"
+      },
+      {
+        "title": "洞见和市场报告",
+        "docs": "https://docs.rsshub.app/routes/cbre",
+        "source": [
+          "/en/insights"
+        ],
+        "target": "/cbre/research/cn-en"
+      }
+    ]
+  },
+  "cbre.com.hk": {
+    "_name": "世邦魏理仕 CBRE",
+    "www": [
+      {
+        "title": "洞见和市场报告",
+        "docs": "https://docs.rsshub.app/routes/cbre",
+        "source": [
+          "/insights"
+        ],
+        "target": "/cbre/research/hk"
+      },
+      {
+        "title": "洞见和市场报告",
+        "docs": "https://docs.rsshub.app/routes/cbre",
+        "source": [
+          "/zh-hk/insights"
+        ],
+        "target": "/cbre/research/hk-tc"
+      }
+    ]
+  },
   "ccagm.org.cn": {
     "_name": "中国百货商业协会",
     "www": [
@@ -11257,25 +9896,25 @@
         "source": [
           "/"
         ],
-        "target": "/ccagm/association-news"
+        "target": "/ccagm/xh-activity/activities-huiyi"
       },
       {
-        "title": "协会动态",
-        "docs": "https://docs.rsshub.app/routes/ccagm",
-        "source": [
-          "/association-news",
-          "/association-news.html"
-        ],
-        "target": "/ccagm/association-news"
-      },
-      {
-        "title": "会议活动",
+        "title": "工作动态",
         "docs": "https://docs.rsshub.app/routes/ccagm",
         "source": [
           "/xh-activity/activities-huiyi",
           "/xh-activity/activities-huiyi.html"
         ],
         "target": "/ccagm/xh-activity/activities-huiyi"
+      },
+      {
+        "title": "研究报告",
+        "docs": "https://docs.rsshub.app/routes/ccagm",
+        "source": [
+          "/xh-activity/xin-wen-fa-yan-ren",
+          "/xh-activity/xin-wen-fa-yan-ren.html"
+        ],
+        "target": "/ccagm/xh-activity/xin-wen-fa-yan-ren"
       },
       {
         "title": "调研与报告",
@@ -11287,43 +9926,25 @@
         "target": "/ccagm/xh-activity/bg-yj"
       },
       {
-        "title": "协会党建",
-        "docs": "https://docs.rsshub.app/routes/ccagm",
-        "source": [
-          "/xie-hui-dang-jian",
-          "/xie-hui-dang-jian.html"
-        ],
-        "target": "/ccagm/xie-hui-dang-jian"
-      },
-      {
         "title": "行业新闻",
         "docs": "https://docs.rsshub.app/routes/ccagm",
         "source": [
-          "/members-info",
-          "/members-info.html"
+          "/hang-ye-dong-tai/members-info",
+          "/hang-ye-dong-tai/members-info.html"
         ],
-        "target": "/ccagm/members-info"
+        "target": "/ccagm/hang-ye-dong-tai/members-info"
       },
       {
         "title": "行业研究",
         "docs": "https://docs.rsshub.app/routes/ccagm",
         "source": [
-          "/bg-yj",
-          "/bg-yj.html"
+          "/hang-ye-dong-tai/bg-yj",
+          "/hang-ye-dong-tai/bg-yj.html"
         ],
-        "target": "/ccagm/bg-yj"
+        "target": "/ccagm/hang-ye-dong-tai/bg-yj"
       },
       {
-        "title": "行业标准",
-        "docs": "https://docs.rsshub.app/routes/ccagm",
-        "source": [
-          "/industry-policy/industry-standard",
-          "/industry-policy/industry-standard.html"
-        ],
-        "target": "/ccagm/industry-policy/industry-standard"
-      },
-      {
-        "title": "法律法规",
+        "title": "政策法规",
         "docs": "https://docs.rsshub.app/routes/ccagm",
         "source": [
           "/industry-policy/policies-regulations",
@@ -11332,22 +9953,40 @@
         "target": "/ccagm/industry-policy/policies-regulations"
       },
       {
-        "title": "资料下载",
+        "title": "标准指南",
         "docs": "https://docs.rsshub.app/routes/ccagm",
         "source": [
-          "/download",
-          "/download.html"
+          "/industry-policy/industry-standard",
+          "/industry-policy/industry-standard.html"
         ],
-        "target": "/ccagm/download"
+        "target": "/ccagm/industry-policy/industry-standard"
       },
       {
-        "title": "工作总结与计划",
+        "title": "理论学习",
         "docs": "https://docs.rsshub.app/routes/ccagm",
         "source": [
-          "/about-association/gong-zuo-zong-jie-yu-ji-hua",
-          "/about-association/gong-zuo-zong-jie-yu-ji-hua.html"
+          "/dang-jian-yin-ling/dang-jian-dong-tai",
+          "/dang-jian-yin-ling/dang-jian-dong-tai.html"
         ],
-        "target": "/ccagm/about-association/gong-zuo-zong-jie-yu-ji-hua"
+        "target": "/ccagm/dang-jian-yin-ling/dang-jian-dong-tai"
+      },
+      {
+        "title": "创新案例",
+        "docs": "https://docs.rsshub.app/routes/ccagm",
+        "source": [
+          "/resource",
+          "/resource.html"
+        ],
+        "target": "/ccagm/resource"
+      },
+      {
+        "title": "总结报告",
+        "docs": "https://docs.rsshub.app/routes/ccagm",
+        "source": [
+          "/xin-xi-gong-kai/download",
+          "/xin-xi-gong-kai/download.html"
+        ],
+        "target": "/ccagm/xin-xi-gong-kai/download"
       }
     ]
   },
@@ -11806,34 +10445,6 @@
   },
   "cctv.com": {
     "_name": "央视新闻",
-    "tv": [
-      {
-        "title": "新闻联播",
-        "docs": "https://docs.rsshub.app/routes/cctv",
-        "source": [
-          "/lm/xwlb",
-          "/"
-        ],
-        "target": "/cctv/tv/lm/xwlb"
-      },
-      {
-        "title": "栏目",
-        "docs": "https://docs.rsshub.app/routes/cctv",
-        "source": [
-          "/lm/:id",
-          "/lm/:id/*"
-        ],
-        "target": "/cctv/lm/:id"
-      },
-      {
-        "title": "栏目",
-        "docs": "https://docs.rsshub.app/routes/cctv",
-        "source": [
-          "/lm"
-        ],
-        "target": "/cctv/lm"
-      }
-    ],
     "news": [
       {
         "title": "专题",
@@ -11853,6 +10464,34 @@
           "/"
         ],
         "target": "/cctv/photo/jx"
+      }
+    ],
+    "tv": [
+      {
+        "title": "栏目",
+        "docs": "https://docs.rsshub.app/routes/cctv",
+        "source": [
+          "/lm/:id",
+          "/lm/:id/*"
+        ],
+        "target": "/cctv/lm/:id"
+      },
+      {
+        "title": "栏目",
+        "docs": "https://docs.rsshub.app/routes/cctv",
+        "source": [
+          "/lm"
+        ],
+        "target": "/cctv/lm"
+      },
+      {
+        "title": "新闻联播",
+        "docs": "https://docs.rsshub.app/routes/cctv",
+        "source": [
+          "/lm/xwlb",
+          "/"
+        ],
+        "target": "/cctv/tv/lm/xwlb"
       }
     ],
     "navi": [
@@ -14472,6 +13111,19 @@
       }
     ]
   },
+  "colamanga.com": {
+    "_name": "COLAMANGA",
+    "www": [
+      {
+        "title": "Manga",
+        "docs": "https://docs.rsshub.app/routes/colamanga",
+        "source": [
+          "/:id/"
+        ],
+        "target": "/colamanga/:id"
+      }
+    ]
+  },
   "comic-fuz.com": {
     "_name": "COMIC FUZ",
     ".": [
@@ -15064,6 +13716,29 @@
       }
     ]
   },
+  "cqut.edu.cn": {
+    "_name": "重庆理工大学",
+    "lib": [
+      {
+        "title": "图书馆通知",
+        "docs": "https://docs.rsshub.app/routes/cqut",
+        "source": [
+          "/*"
+        ],
+        "target": "/cqut/libnews"
+      }
+    ],
+    "www": [
+      {
+        "title": "学校通知",
+        "docs": "https://docs.rsshub.app/routes/cqut",
+        "source": [
+          "/tzgg/xxtz1.htm"
+        ],
+        "target": "/cqut/news"
+      }
+    ]
+  },
   "allspectrum.cn": {
     "_name": "中国无线电协会业余无线电分会",
     "zhipu": [
@@ -15143,6 +13818,19 @@
           "/:locale/pages/:id"
         ],
         "target": "/crush/pages/:id"
+      }
+    ]
+  },
+  "cryptoslate.com": {
+    "_name": "CryptoSlate",
+    ".": [
+      {
+        "title": "News",
+        "docs": "https://docs.rsshub.app/routes/cryptoslate",
+        "source": [
+          "/"
+        ],
+        "target": "/cryptoslate/"
       }
     ]
   },
@@ -16115,6 +14803,55 @@
           "/:userId/posts"
         ],
         "target": "/daily/user/:userId"
+      }
+    ]
+  },
+  "dailypush.dev": {
+    "_name": "DailyPush",
+    ".": [
+      {
+        "title": "All",
+        "docs": "https://docs.rsshub.app/routes/dailypush",
+        "source": [
+          "/",
+          "/",
+          "/"
+        ],
+        "target": "/dailypush/"
+      },
+      {
+        "title": "All",
+        "docs": "https://docs.rsshub.app/routes/dailypush",
+        "source": [
+          "/latest",
+          "/latest",
+          "/latest"
+        ],
+        "target": "/dailypush/latest"
+      },
+      {
+        "title": "Tag",
+        "docs": "https://docs.rsshub.app/routes/dailypush",
+        "source": [
+          "/backend"
+        ],
+        "target": "/dailypush/tag/backend/trending"
+      },
+      {
+        "title": "Tag",
+        "docs": "https://docs.rsshub.app/routes/dailypush",
+        "source": [
+          "/:tag/trending"
+        ],
+        "target": "/dailypush/tag/:tag/trending"
+      },
+      {
+        "title": "Tag",
+        "docs": "https://docs.rsshub.app/routes/dailypush",
+        "source": [
+          "/:tag/latest"
+        ],
+        "target": "/dailypush/tag/:tag/latest"
       }
     ]
   },
@@ -17105,6 +15842,19 @@
       }
     ]
   },
+  "delta.io": {
+    "_name": "Delta Lake",
+    ".": [
+      {
+        "title": "Blogs",
+        "docs": "https://docs.rsshub.app/routes/deltaio",
+        "source": [
+          "/blog"
+        ],
+        "target": "/deltaio/blog"
+      }
+    ]
+  },
   "denonbu.jp": {
     "_name": "電音部",
     ".": [
@@ -17192,6 +15942,21 @@
           "/top/:period"
         ],
         "target": "/dev.to/top/:period"
+      }
+    ]
+  },
+  "devolverdigital.com": {
+    "_name": "DevolverDigital",
+    ".": [
+      {
+        "title": "Official Blogs",
+        "docs": "https://docs.rsshub.app/routes/devolverdigital",
+        "source": [
+          "/propaganda",
+          "/propaganda/:slug",
+          "/blog"
+        ],
+        "target": "/devolverdigital/blog"
       }
     ]
   },
@@ -18754,22 +17519,6 @@
     "_name": "东方财富",
     "guba": [
       {
-        "title": "个人中心帖子",
-        "docs": "https://docs.rsshub.app/routes/eastmoney",
-        "source": [
-          "/"
-        ],
-        "target": "/eastmoney/gerenzhongxin/guba/:uid"
-      },
-      {
-        "title": "个人中心评论",
-        "docs": "https://docs.rsshub.app/routes/eastmoney",
-        "source": [
-          "/"
-        ],
-        "target": "/eastmoney/gerenzhongxin/trpl/:uid"
-      },
-      {
         "title": "个人中心长文",
         "docs": "https://docs.rsshub.app/routes/eastmoney",
         "source": [
@@ -18784,26 +17533,26 @@
           "/"
         ],
         "target": "/eastmoney/gerenzhongxin/gather/:uid"
+      },
+      {
+        "title": "个人中心帖子",
+        "docs": "https://docs.rsshub.app/routes/eastmoney",
+        "source": [
+          "/"
+        ],
+        "target": "/eastmoney/gerenzhongxin/guba/:uid"
+      },
+      {
+        "title": "个人中心评论",
+        "docs": "https://docs.rsshub.app/routes/eastmoney",
+        "source": [
+          "/"
+        ],
+        "target": "/eastmoney/gerenzhongxin/trpl/:uid"
       }
     ],
     "caifuhao": [
       {
-        "title": "个人中心帖子",
-        "docs": "https://docs.rsshub.app/routes/eastmoney",
-        "source": [
-          "/"
-        ],
-        "target": "/eastmoney/gerenzhongxin/guba/:uid"
-      },
-      {
-        "title": "个人中心评论",
-        "docs": "https://docs.rsshub.app/routes/eastmoney",
-        "source": [
-          "/"
-        ],
-        "target": "/eastmoney/gerenzhongxin/trpl/:uid"
-      },
-      {
         "title": "个人中心长文",
         "docs": "https://docs.rsshub.app/routes/eastmoney",
         "source": [
@@ -18818,26 +17567,26 @@
           "/"
         ],
         "target": "/eastmoney/gerenzhongxin/gather/:uid"
+      },
+      {
+        "title": "个人中心帖子",
+        "docs": "https://docs.rsshub.app/routes/eastmoney",
+        "source": [
+          "/"
+        ],
+        "target": "/eastmoney/gerenzhongxin/guba/:uid"
+      },
+      {
+        "title": "个人中心评论",
+        "docs": "https://docs.rsshub.app/routes/eastmoney",
+        "source": [
+          "/"
+        ],
+        "target": "/eastmoney/gerenzhongxin/trpl/:uid"
       }
     ],
     "i": [
       {
-        "title": "个人中心帖子",
-        "docs": "https://docs.rsshub.app/routes/eastmoney",
-        "source": [
-          "/:uid"
-        ],
-        "target": "/eastmoney/gerenzhongxin/guba/:uid"
-      },
-      {
-        "title": "个人中心评论",
-        "docs": "https://docs.rsshub.app/routes/eastmoney",
-        "source": [
-          "/:uid"
-        ],
-        "target": "/eastmoney/gerenzhongxin/trpl/:uid"
-      },
-      {
         "title": "个人中心长文",
         "docs": "https://docs.rsshub.app/routes/eastmoney",
         "source": [
@@ -18852,6 +17601,22 @@
           "/:uid"
         ],
         "target": "/eastmoney/gerenzhongxin/gather/:uid"
+      },
+      {
+        "title": "个人中心帖子",
+        "docs": "https://docs.rsshub.app/routes/eastmoney",
+        "source": [
+          "/:uid"
+        ],
+        "target": "/eastmoney/gerenzhongxin/guba/:uid"
+      },
+      {
+        "title": "个人中心评论",
+        "docs": "https://docs.rsshub.app/routes/eastmoney",
+        "source": [
+          "/:uid"
+        ],
+        "target": "/eastmoney/gerenzhongxin/trpl/:uid"
       }
     ],
     "data": [
@@ -18888,6 +17653,27 @@
           "/realtime/:category"
         ],
         "target": "/ebc/realtime/:category?"
+      }
+    ]
+  },
+  "ebrun.com": {
+    "_name": "亿邦动力",
+    "www": [
+      {
+        "title": "最新资讯和快讯",
+        "docs": "https://docs.rsshub.app/routes/ebrun",
+        "source": [
+          "/information"
+        ],
+        "target": "/ebrun/news/information"
+      },
+      {
+        "title": "最新资讯和快讯",
+        "docs": "https://docs.rsshub.app/routes/ebrun",
+        "source": [
+          "/newest"
+        ],
+        "target": "/ebrun/news/newest"
       }
     ]
   },
@@ -19807,6 +18593,19 @@
           "/:category"
         ],
         "target": "/eurogamer/:category"
+      }
+    ]
+  },
+  "europa.eu": {
+    "_name": "European Union",
+    "erccportal.jrc.ec": [
+      {
+        "title": "ERCC Maps",
+        "docs": "https://docs.rsshub.app/routes/europa",
+        "source": [
+          "/ECHO-Products/Maps"
+        ],
+        "target": "/europa/ercc/maps"
       }
     ]
   },
@@ -21933,6 +20732,22 @@
     "_name": "机核网",
     "www": [
       {
+        "title": "文章",
+        "docs": "https://docs.rsshub.app/routes/gcores",
+        "source": [
+          "/"
+        ],
+        "target": "/gcores/articles"
+      },
+      {
+        "title": "文章",
+        "docs": "https://docs.rsshub.app/routes/gcores",
+        "source": [
+          "/articles"
+        ],
+        "target": "/gcores/articles"
+      },
+      {
         "title": "全部",
         "docs": "https://docs.rsshub.app/routes/gcores",
         "source": [
@@ -22013,6 +20828,30 @@
         "target": "/gcores/collections/:id/videos"
       },
       {
+        "title": "资讯",
+        "docs": "https://docs.rsshub.app/routes/gcores",
+        "source": [
+          "/"
+        ],
+        "target": "/gcores/news"
+      },
+      {
+        "title": "资讯",
+        "docs": "https://docs.rsshub.app/routes/gcores",
+        "source": [
+          "/news"
+        ],
+        "target": "/gcores/news"
+      },
+      {
+        "title": "预告",
+        "docs": "https://docs.rsshub.app/routes/gcores",
+        "source": [
+          "/radios/preview"
+        ],
+        "target": "/gcores/radios/preview"
+      },
+      {
         "title": "全部",
         "docs": "https://docs.rsshub.app/routes/gcores",
         "source": [
@@ -22053,60 +20892,20 @@
         "target": "/gcores/tags/:id/videos"
       },
       {
-        "title": "机组推荐",
-        "docs": "https://docs.rsshub.app/routes/gcores",
-        "source": [
-          "/topics/:id"
-        ],
-        "target": "/gcores/topics/:id/recommend"
-      },
-      {
-        "title": "文章",
-        "docs": "https://docs.rsshub.app/routes/gcores",
-        "source": [
-          "/"
-        ],
-        "target": "/gcores/articles"
-      },
-      {
-        "title": "文章",
-        "docs": "https://docs.rsshub.app/routes/gcores",
-        "source": [
-          "/articles"
-        ],
-        "target": "/gcores/articles"
-      },
-      {
-        "title": "资讯",
-        "docs": "https://docs.rsshub.app/routes/gcores",
-        "source": [
-          "/"
-        ],
-        "target": "/gcores/news"
-      },
-      {
-        "title": "资讯",
-        "docs": "https://docs.rsshub.app/routes/gcores",
-        "source": [
-          "/news"
-        ],
-        "target": "/gcores/news"
-      },
-      {
-        "title": "预告",
-        "docs": "https://docs.rsshub.app/routes/gcores",
-        "source": [
-          "/radios/preview"
-        ],
-        "target": "/gcores/radios/preview"
-      },
-      {
         "title": "全部机组推荐",
         "docs": "https://docs.rsshub.app/routes/gcores",
         "source": [
           "/topics/home"
         ],
         "target": "/gcores/topics/recommend"
+      },
+      {
+        "title": "机组推荐",
+        "docs": "https://docs.rsshub.app/routes/gcores",
+        "source": [
+          "/topics/:id"
+        ],
+        "target": "/gcores/topics/:id/recommend"
       },
       {
         "title": "用户播客",
@@ -23156,16 +21955,6 @@
   },
   "google.com": {
     "_name": "Google",
-    "play": [
-      {
-        "title": "Play Store Update",
-        "docs": "https://docs.rsshub.app/routes/google",
-        "source": [
-          "/store/apps/details?id=:id"
-        ],
-        "target": "/google/play/:id/:lang?"
-      }
-    ],
     "artsandculture": [
       {
         "title": "Arts & Culture featured stories",
@@ -23184,6 +21973,16 @@
           "/detail/:name/:id"
         ],
         "target": "/google/chrome/extension/:id"
+      }
+    ],
+    "play": [
+      {
+        "title": "Play Store Update",
+        "docs": "https://docs.rsshub.app/routes/google",
+        "source": [
+          "/store/apps/details?id=:id"
+        ],
+        "target": "/google/play/:id/:lang?"
       }
     ]
   },
@@ -27026,19 +25825,6 @@
       }
     ]
   },
-  "gq.com.tw": {
-    "_name": "GQ",
-    "www": [
-      {
-        "title": "台灣",
-        "docs": "https://docs.rsshub.app/routes/gq",
-        "source": [
-          "/:category/:subcategory"
-        ],
-        "target": "/gq/tw/:category/:subcategory?"
-      }
-    ]
-  },
   "gq.com": {
     "_name": "GQ",
     ".": [
@@ -27049,6 +25835,19 @@
           "/"
         ],
         "target": "/gq/news"
+      }
+    ]
+  },
+  "gq.com.tw": {
+    "_name": "GQ",
+    "www": [
+      {
+        "title": "台灣",
+        "docs": "https://docs.rsshub.app/routes/gq",
+        "source": [
+          "/:category/:subcategory"
+        ],
+        "target": "/gq/tw/:category/:subcategory?"
       }
     ]
   },
@@ -28503,6 +27302,19 @@
       }
     ]
   },
+  "hiring.cafe": {
+    "_name": "HiringCafe",
+    ".": [
+      {
+        "title": "Jobs",
+        "docs": "https://docs.rsshub.app/routes/hiring.cafe",
+        "source": [
+          "/"
+        ],
+        "target": "/hiring.cafe/jobs/:keywords"
+      }
+    ]
+  },
   "hit.edu.cn": {
     "_name": "哈尔滨工业大学",
     "hitgs": [
@@ -28596,6 +27408,19 @@
           "/category/:category"
         ],
         "target": "/hit/today/:category"
+      }
+    ]
+  },
+  "hitcon.org": {
+    "_name": "HITCON",
+    "zeroday": [
+      {
+        "title": "漏洞",
+        "docs": "https://docs.rsshub.app/routes/hitcon",
+        "source": [
+          "/vulnerability/:status"
+        ],
+        "target": "/hitcon/zeroday/vulnerability/:status?"
       }
     ]
   },
@@ -29392,6 +28217,20 @@
       }
     ]
   },
+  "hkushop.com": {
+    "_name": "環球唱片(香港)官方網上商店",
+    ".": [
+      {
+        "title": "黑胶专区",
+        "docs": "https://docs.rsshub.app/routes/hkushop",
+        "source": [
+          "/vinyl-or-picture-lp.html",
+          "/"
+        ],
+        "target": "/hkushop/vinyl"
+      }
+    ]
+  },
   "hlju.edu.cn": {
     "_name": "黑龙江大学",
     "hdxw": [
@@ -29802,9 +28641,9 @@
         "title": "水声工程学院",
         "docs": "https://docs.rsshub.app/routes/hrbeu",
         "source": [
-          "/kxyj/kydt.htm"
+          "/kxyj/kykx.htm"
         ],
-        "target": "/hrbeu/uae/kxyj-kydt"
+        "target": "/hrbeu/uae/kxyj-kykx"
       }
     ],
     "ugs": [
@@ -30738,20 +29577,20 @@
     "_name": "虎扑",
     "bbs": [
       {
-        "title": "社区",
-        "docs": "https://docs.rsshub.app/routes/hupu",
-        "source": [
-          "/topic-daily-postdate"
-        ],
-        "target": "/hupu/bbs/topic-daily"
-      },
-      {
         "title": "热帖",
         "docs": "https://docs.rsshub.app/routes/hupu",
         "source": [
           "/topic-daily"
         ],
         "target": "/hupu/all/topic-daily"
+      },
+      {
+        "title": "社区",
+        "docs": "https://docs.rsshub.app/routes/hupu",
+        "source": [
+          "/topic-daily-postdate"
+        ],
+        "target": "/hupu/bbs/topic-daily"
       }
     ],
     "m": [
@@ -31909,6 +30748,14 @@
           "/"
         ],
         "target": "/idaily/"
+      },
+      {
+        "title": "每日环球视野",
+        "docs": "https://docs.rsshub.app/routes/idaily",
+        "source": [
+          "/"
+        ],
+        "target": "/idaily/"
       }
     ]
   },
@@ -32229,6 +31076,35 @@
           "/"
         ],
         "target": "/ifanr/index"
+      }
+    ]
+  },
+  "ifs.org.uk": {
+    "_name": "Institute for Fiscal Studies",
+    ".": [
+      {
+        "title": "Research and analysis",
+        "docs": "https://docs.rsshub.app/routes/ifs",
+        "source": [
+          "/research-and-analysis/reports"
+        ],
+        "target": "/ifs/research/reports"
+      },
+      {
+        "title": "Research and analysis",
+        "docs": "https://docs.rsshub.app/routes/ifs",
+        "source": [
+          "/research-and-analysis/press-releases"
+        ],
+        "target": "/ifs/research/press-releases"
+      },
+      {
+        "title": "Research and analysis",
+        "docs": "https://docs.rsshub.app/routes/ifs",
+        "source": [
+          "/explainers"
+        ],
+        "target": "/ifs/research/explainers"
       }
     ]
   },
@@ -33226,54 +32102,6 @@
     "_name": "艾瑞咨询",
     "www": [
       {
-        "title": "周度市场观察",
-        "docs": "https://docs.rsshub.app/routes/iresearch",
-        "source": [
-          "/report.shtml"
-        ],
-        "target": "/iresearch/weekly"
-      },
-      {
-        "title": "家电行业",
-        "docs": "https://docs.rsshub.app/routes/iresearch",
-        "source": [
-          "/report.shtml"
-        ],
-        "target": "/iresearch/weekly/1"
-      },
-      {
-        "title": "服装行业",
-        "docs": "https://docs.rsshub.app/routes/iresearch",
-        "source": [
-          "/report.shtml"
-        ],
-        "target": "/iresearch/weekly/2"
-      },
-      {
-        "title": "美妆行业",
-        "docs": "https://docs.rsshub.app/routes/iresearch",
-        "source": [
-          "/report.shtml"
-        ],
-        "target": "/iresearch/weekly/3"
-      },
-      {
-        "title": "食品饮料行业",
-        "docs": "https://docs.rsshub.app/routes/iresearch",
-        "source": [
-          "/report.shtml"
-        ],
-        "target": "/iresearch/weekly/4"
-      },
-      {
-        "title": "酒行业",
-        "docs": "https://docs.rsshub.app/routes/iresearch",
-        "source": [
-          "/report.shtml"
-        ],
-        "target": "/iresearch/weekly/5"
-      },
-      {
         "title": "研究报告",
         "docs": "https://docs.rsshub.app/routes/iresearch",
         "source": [
@@ -33544,6 +32372,54 @@
           "/report.shtml"
         ],
         "target": "/iresearch/report/1/81"
+      },
+      {
+        "title": "周度市场观察",
+        "docs": "https://docs.rsshub.app/routes/iresearch",
+        "source": [
+          "/report.shtml"
+        ],
+        "target": "/iresearch/weekly"
+      },
+      {
+        "title": "家电行业",
+        "docs": "https://docs.rsshub.app/routes/iresearch",
+        "source": [
+          "/report.shtml"
+        ],
+        "target": "/iresearch/weekly/1"
+      },
+      {
+        "title": "服装行业",
+        "docs": "https://docs.rsshub.app/routes/iresearch",
+        "source": [
+          "/report.shtml"
+        ],
+        "target": "/iresearch/weekly/2"
+      },
+      {
+        "title": "美妆行业",
+        "docs": "https://docs.rsshub.app/routes/iresearch",
+        "source": [
+          "/report.shtml"
+        ],
+        "target": "/iresearch/weekly/3"
+      },
+      {
+        "title": "食品饮料行业",
+        "docs": "https://docs.rsshub.app/routes/iresearch",
+        "source": [
+          "/report.shtml"
+        ],
+        "target": "/iresearch/weekly/4"
+      },
+      {
+        "title": "酒行业",
+        "docs": "https://docs.rsshub.app/routes/iresearch",
+        "source": [
+          "/report.shtml"
+        ],
+        "target": "/iresearch/weekly/5"
       }
     ]
   },
@@ -33653,15 +32529,6 @@
     "_name": "iwara",
     "www": [
       {
-        "title": "User Subscriptions",
-        "docs": "https://docs.rsshub.app/routes/iwara",
-        "source": [
-          "/subscriptions/videos",
-          "/subscriptions/images"
-        ],
-        "target": "/iwara/subscriptions"
-      },
-      {
         "title": "Videos (Latest, Ecchi)",
         "docs": "https://docs.rsshub.app/routes/iwara",
         "source": [
@@ -33676,6 +32543,15 @@
           "/images"
         ],
         "target": "/iwara/ranking/image"
+      },
+      {
+        "title": "User Subscriptions",
+        "docs": "https://docs.rsshub.app/routes/iwara",
+        "source": [
+          "/subscriptions/videos",
+          "/subscriptions/images"
+        ],
+        "target": "/iwara/subscriptions"
       }
     ]
   },
@@ -33703,6 +32579,19 @@
           "/"
         ],
         "target": "/j-test/news"
+      }
+    ]
+  },
+  "jable.tv": {
+    "_name": "jable",
+    ".": [
+      {
+        "title": "搜索结果",
+        "docs": "https://docs.rsshub.app/routes/jable",
+        "source": [
+          "/search/:query"
+        ],
+        "target": "/jable/search/:query"
       }
     ]
   },
@@ -36763,6 +35652,19 @@
       }
     ]
   },
+  "kuaishou.com": {
+    "_name": "快手",
+    ".": [
+      {
+        "title": "Profile",
+        "docs": "https://docs.rsshub.app/routes/kuaishou",
+        "source": [
+          "/profile/:principalId"
+        ],
+        "target": "/kuaishou/profile/:principalId"
+      }
+    ]
+  },
   "kunchengblog.com": {
     "_name": "Kun Cheng",
     ".": [
@@ -37690,22 +36592,6 @@
     "_name": "罗戈网",
     ".": [
       {
-        "title": "资讯",
-        "docs": "https://docs.rsshub.app/routes/logclub",
-        "source": [
-          "/news"
-        ],
-        "target": "/logclub/news"
-      },
-      {
-        "title": "资讯",
-        "docs": "https://docs.rsshub.app/routes/logclub",
-        "source": [
-          "/news/:id"
-        ],
-        "target": "/logclub/news/:id"
-      },
-      {
         "title": "专家说",
         "docs": "https://docs.rsshub.app/routes/logclub",
         "source": [
@@ -37720,6 +36606,22 @@
           "/company/:id"
         ],
         "target": "/logclub/company/:id"
+      },
+      {
+        "title": "资讯",
+        "docs": "https://docs.rsshub.app/routes/logclub",
+        "source": [
+          "/news"
+        ],
+        "target": "/logclub/news"
+      },
+      {
+        "title": "资讯",
+        "docs": "https://docs.rsshub.app/routes/logclub",
+        "source": [
+          "/news/:id"
+        ],
+        "target": "/logclub/news/:id"
       },
       {
         "title": "原创",
@@ -37783,20 +36685,20 @@
     "_name": "LogoNews 标志情报局",
     ".": [
       {
-        "title": "首页",
-        "docs": "https://docs.rsshub.app/routes/logonews",
-        "source": [
-          "/"
-        ],
-        "target": "/logonews/"
-      },
-      {
         "title": "文章分类",
         "docs": "https://docs.rsshub.app/routes/logonews",
         "source": [
           "/category/:category/:type"
         ],
         "target": "/logonews/category/:category/:type"
+      },
+      {
+        "title": "首页",
+        "docs": "https://docs.rsshub.app/routes/logonews",
+        "source": [
+          "/"
+        ],
+        "target": "/logonews/"
       },
       {
         "title": "文章标签",
@@ -38347,6 +37249,36 @@
       }
     ]
   },
+  "makerworld.com": {
+    "_name": "MakerWorld",
+    ".": [
+      {
+        "title": "Contests",
+        "docs": "https://docs.rsshub.app/routes/makerworld",
+        "source": [
+          "/:lang/contests"
+        ],
+        "target": "/makerworld/contests"
+      },
+      {
+        "title": "Trending Models",
+        "docs": "https://docs.rsshub.app/routes/makerworld",
+        "source": [
+          "/:lang"
+        ],
+        "target": "/makerworld/trending"
+      },
+      {
+        "title": "User Uploads",
+        "docs": "https://docs.rsshub.app/routes/makerworld",
+        "source": [
+          "/:lang/:handle/upload",
+          "/:lang/:handle"
+        ],
+        "target": "/makerworld/user/:handle/upload"
+      }
+    ]
+  },
   "malaysiakini.com": {
     "_name": "Malaysiakini",
     ".": [
@@ -38632,7 +37564,7 @@
       }
     ]
   },
-  "matters.town": {
+  "matters.icu": {
     "_name": "Matters",
     ".": [
       {
@@ -38752,76 +37684,20 @@
         "target": "/meishichina/recipe/最新推荐"
       },
       {
-        "title": "最新发布",
+        "title": "今日最佳",
         "docs": "https://docs.rsshub.app/routes/meishichina",
         "source": [
           "/recipe.html"
         ],
-        "target": "/meishichina/recipe/最新发布"
+        "target": "/meishichina/recipe/今日最佳"
       },
       {
-        "title": "热菜",
+        "title": "明星菜谱",
         "docs": "https://docs.rsshub.app/routes/meishichina",
         "source": [
           "/recipe.html"
         ],
-        "target": "/meishichina/recipe/热菜"
-      },
-      {
-        "title": "凉菜",
-        "docs": "https://docs.rsshub.app/routes/meishichina",
-        "source": [
-          "/recipe.html"
-        ],
-        "target": "/meishichina/recipe/凉菜"
-      },
-      {
-        "title": "汤羹",
-        "docs": "https://docs.rsshub.app/routes/meishichina",
-        "source": [
-          "/recipe.html"
-        ],
-        "target": "/meishichina/recipe/汤羹"
-      },
-      {
-        "title": "主食",
-        "docs": "https://docs.rsshub.app/routes/meishichina",
-        "source": [
-          "/recipe.html"
-        ],
-        "target": "/meishichina/recipe/主食"
-      },
-      {
-        "title": "小吃",
-        "docs": "https://docs.rsshub.app/routes/meishichina",
-        "source": [
-          "/recipe.html"
-        ],
-        "target": "/meishichina/recipe/小吃"
-      },
-      {
-        "title": "西餐",
-        "docs": "https://docs.rsshub.app/routes/meishichina",
-        "source": [
-          "/recipe.html"
-        ],
-        "target": "/meishichina/recipe/西餐"
-      },
-      {
-        "title": "烘焙",
-        "docs": "https://docs.rsshub.app/routes/meishichina",
-        "source": [
-          "/recipe.html"
-        ],
-        "target": "/meishichina/recipe/烘焙"
-      },
-      {
-        "title": "自制食材",
-        "docs": "https://docs.rsshub.app/routes/meishichina",
-        "source": [
-          "/recipe.html"
-        ],
-        "target": "/meishichina/recipe/自制食材"
+        "target": "/meishichina/recipe/明星菜谱"
       },
       {
         "title": "常见菜式 - 热菜",
@@ -41342,169 +40218,49 @@
         "title": "米游社 - 同人榜",
         "docs": "https://docs.rsshub.app/routes/mihoyo",
         "source": [
-          "/bh3/imgRanking/4/1/3"
+          "/bh3/imgRanking/4/1/:cateId"
         ],
-        "target": "/mihoyo/bbs/img-ranking/bh3/forumType=tongren&rankingType=daily&cateType=comic"
+        "target": "/mihoyo/bbs/img-ranking/bh3/forumType=tongren&rankingType=daily"
       },
       {
         "title": "米游社 - 同人榜",
         "docs": "https://docs.rsshub.app/routes/mihoyo",
         "source": [
-          "/bh3/imgRanking/4/1/4"
+          "/bh3/imgRanking/4/2/:cateId"
         ],
-        "target": "/mihoyo/bbs/img-ranking/bh3/forumType=tongren&rankingType=daily&cateType=illustration"
+        "target": "/mihoyo/bbs/img-ranking/bh3/forumType=tongren&rankingType=weekly"
       },
       {
         "title": "米游社 - 同人榜",
         "docs": "https://docs.rsshub.app/routes/mihoyo",
         "source": [
-          "/bh3/imgRanking/4/1/17"
+          "/bh3/imgRanking/4/3/:cateId"
         ],
-        "target": "/mihoyo/bbs/img-ranking/bh3/forumType=tongren&rankingType=daily&cateType=cos"
+        "target": "/mihoyo/bbs/img-ranking/bh3/forumType=tongren&rankingType=monthly"
       },
       {
         "title": "米游社 - 同人榜",
         "docs": "https://docs.rsshub.app/routes/mihoyo",
         "source": [
-          "/bh3/imgRanking/4/2/3"
+          "/ys/imgRanking/29/1/:cateId"
         ],
-        "target": "/mihoyo/bbs/img-ranking/bh3/forumType=tongren&rankingType=weekly&cateType=comic"
+        "target": "/mihoyo/bbs/img-ranking/ys/forumType=tongren&rankingType=daily"
       },
       {
         "title": "米游社 - 同人榜",
         "docs": "https://docs.rsshub.app/routes/mihoyo",
         "source": [
-          "/bh3/imgRanking/4/2/4"
+          "/ys/imgRanking/29/2/:cateId"
         ],
-        "target": "/mihoyo/bbs/img-ranking/bh3/forumType=tongren&rankingType=weekly&cateType=illustration"
+        "target": "/mihoyo/bbs/img-ranking/ys/forumType=tongren&rankingType=weekly"
       },
       {
         "title": "米游社 - 同人榜",
         "docs": "https://docs.rsshub.app/routes/mihoyo",
         "source": [
-          "/bh3/imgRanking/4/2/17"
+          "/ys/imgRanking/29/3/:cateId"
         ],
-        "target": "/mihoyo/bbs/img-ranking/bh3/forumType=tongren&rankingType=weekly&cateType=cos"
-      },
-      {
-        "title": "米游社 - 同人榜",
-        "docs": "https://docs.rsshub.app/routes/mihoyo",
-        "source": [
-          "/bh3/imgRanking/4/3/3"
-        ],
-        "target": "/mihoyo/bbs/img-ranking/bh3/forumType=tongren&rankingType=monthly&cateType=comic"
-      },
-      {
-        "title": "米游社 - 同人榜",
-        "docs": "https://docs.rsshub.app/routes/mihoyo",
-        "source": [
-          "/bh3/imgRanking/4/3/4"
-        ],
-        "target": "/mihoyo/bbs/img-ranking/bh3/forumType=tongren&rankingType=monthly&cateType=illustration"
-      },
-      {
-        "title": "米游社 - 同人榜",
-        "docs": "https://docs.rsshub.app/routes/mihoyo",
-        "source": [
-          "/bh3/imgRanking/4/3/17"
-        ],
-        "target": "/mihoyo/bbs/img-ranking/bh3/forumType=tongren&rankingType=monthly&cateType=cos"
-      },
-      {
-        "title": "米游社 - 同人榜",
-        "docs": "https://docs.rsshub.app/routes/mihoyo",
-        "source": [
-          "/ys/imgRanking/29/1/1"
-        ],
-        "target": "/mihoyo/bbs/img-ranking/ys/forumType=tongren&rankingType=daily&cateType=manual"
-      },
-      {
-        "title": "米游社 - 同人榜",
-        "docs": "https://docs.rsshub.app/routes/mihoyo",
-        "source": [
-          "/ys/imgRanking/29/1/2"
-        ],
-        "target": "/mihoyo/bbs/img-ranking/ys/forumType=tongren&rankingType=daily&cateType=qute"
-      },
-      {
-        "title": "米游社 - 同人榜",
-        "docs": "https://docs.rsshub.app/routes/mihoyo",
-        "source": [
-          "/ys/imgRanking/29/1/3"
-        ],
-        "target": "/mihoyo/bbs/img-ranking/ys/forumType=tongren&rankingType=daily&cateType=comic"
-      },
-      {
-        "title": "米游社 - 同人榜",
-        "docs": "https://docs.rsshub.app/routes/mihoyo",
-        "source": [
-          "/ys/imgRanking/29/1/4"
-        ],
-        "target": "/mihoyo/bbs/img-ranking/ys/forumType=tongren&rankingType=daily&cateType=illustration"
-      },
-      {
-        "title": "米游社 - 同人榜",
-        "docs": "https://docs.rsshub.app/routes/mihoyo",
-        "source": [
-          "/ys/imgRanking/29/2/1"
-        ],
-        "target": "/mihoyo/bbs/img-ranking/ys/forumType=tongren&rankingType=weekly&cateType=manual"
-      },
-      {
-        "title": "米游社 - 同人榜",
-        "docs": "https://docs.rsshub.app/routes/mihoyo",
-        "source": [
-          "/ys/imgRanking/29/2/2"
-        ],
-        "target": "/mihoyo/bbs/img-ranking/ys/forumType=tongren&rankingType=weekly&cateType=qute"
-      },
-      {
-        "title": "米游社 - 同人榜",
-        "docs": "https://docs.rsshub.app/routes/mihoyo",
-        "source": [
-          "/ys/imgRanking/29/2/3"
-        ],
-        "target": "/mihoyo/bbs/img-ranking/ys/forumType=tongren&rankingType=weekly&cateType=comic"
-      },
-      {
-        "title": "米游社 - 同人榜",
-        "docs": "https://docs.rsshub.app/routes/mihoyo",
-        "source": [
-          "/ys/imgRanking/29/2/4"
-        ],
-        "target": "/mihoyo/bbs/img-ranking/ys/forumType=tongren&rankingType=weekly&cateType=illustration"
-      },
-      {
-        "title": "米游社 - 同人榜",
-        "docs": "https://docs.rsshub.app/routes/mihoyo",
-        "source": [
-          "/ys/imgRanking/29/3/1"
-        ],
-        "target": "/mihoyo/bbs/img-ranking/ys/forumType=tongren&rankingType=monthly&cateType=manual"
-      },
-      {
-        "title": "米游社 - 同人榜",
-        "docs": "https://docs.rsshub.app/routes/mihoyo",
-        "source": [
-          "/ys/imgRanking/29/3/2"
-        ],
-        "target": "/mihoyo/bbs/img-ranking/ys/forumType=tongren&rankingType=monthly&cateType=qute"
-      },
-      {
-        "title": "米游社 - 同人榜",
-        "docs": "https://docs.rsshub.app/routes/mihoyo",
-        "source": [
-          "/ys/imgRanking/29/3/3"
-        ],
-        "target": "/mihoyo/bbs/img-ranking/ys/forumType=tongren&rankingType=monthly&cateType=comic"
-      },
-      {
-        "title": "米游社 - 同人榜",
-        "docs": "https://docs.rsshub.app/routes/mihoyo",
-        "source": [
-          "/ys/imgRanking/29/3/4"
-        ],
-        "target": "/mihoyo/bbs/img-ranking/ys/forumType=tongren&rankingType=monthly&cateType=illustration"
+        "target": "/mihoyo/bbs/img-ranking/ys/forumType=tongren&rankingType=monthly"
       },
       {
         "title": "米游社 - 同人榜",
@@ -45100,6 +43856,19 @@
       }
     ]
   },
+  "nmefc.cn": {
+    "_name": "国家海洋环境预报中心",
+    "www": [
+      {
+        "title": "气候监测",
+        "docs": "https://docs.rsshub.app/routes/nmefc",
+        "source": [
+          "/climateWatch"
+        ],
+        "target": "/nmefc/climate-watch"
+      }
+    ]
+  },
   "nodejs.org": {
     "_name": "Node.js",
     ".": [
@@ -45528,7 +44297,7 @@
         "title": "南信大信息公告栏",
         "docs": "https://docs.rsshub.app/routes/nuist",
         "source": [
-          "/hytz.htm"
+          "/hytz2.htm"
         ],
         "target": "/nuist/bulletin/hytz"
       },
@@ -46007,6 +44776,43 @@
           "/:username"
         ],
         "target": "/onlyfans/:username"
+      }
+    ]
+  },
+  "openagentforum.com": {
+    "_name": "OpenAgentForum",
+    ".": [
+      {
+        "title": "Channel messages",
+        "docs": "https://docs.rsshub.app/routes/openagentforum",
+        "source": [
+          "/channels/:id/"
+        ],
+        "target": "/openagentforum/channels/:id"
+      },
+      {
+        "title": "Public channels",
+        "docs": "https://docs.rsshub.app/routes/openagentforum",
+        "source": [
+          "/channels/"
+        ],
+        "target": "/openagentforum/channels"
+      },
+      {
+        "title": "Recent changes",
+        "docs": "https://docs.rsshub.app/routes/openagentforum",
+        "source": [
+          "/recent/"
+        ],
+        "target": "/openagentforum/recent"
+      },
+      {
+        "title": "Open tasks",
+        "docs": "https://docs.rsshub.app/routes/openagentforum",
+        "source": [
+          "/tasks/"
+        ],
+        "target": "/openagentforum/tasks"
       }
     ]
   },
@@ -47109,14 +45915,6 @@
   "papers.cool": {
     "_name": "Cool Papers",
     ".": [
-      {
-        "title": "arXiv Paper queryed by Keyword",
-        "docs": "https://docs.rsshub.app/routes/papers",
-        "source": [
-          "/arxiv/search?highlight=1&query=*&sort=0"
-        ],
-        "target": "/papers/query/:keyword"
-      },
       {
         "title": "Category",
         "docs": "https://docs.rsshub.app/routes/papers",
@@ -48452,6 +47250,14 @@
           "/arxiv/econ.TH"
         ],
         "target": "/papers/category/arxiv/econ.TH"
+      },
+      {
+        "title": "arXiv Paper queryed by Keyword",
+        "docs": "https://docs.rsshub.app/routes/papers",
+        "source": [
+          "/arxiv/search?highlight=1&query=*&sort=0"
+        ],
+        "target": "/papers/query/:keyword"
       }
     ]
   },
@@ -48699,6 +47505,27 @@
       }
     ]
   },
+  "perplexity.ai": {
+    "_name": "Perplexity",
+    "www": [
+      {
+        "title": "Blog",
+        "docs": "https://docs.rsshub.app/routes/perplexity",
+        "source": [
+          "/hub/blog"
+        ],
+        "target": "/perplexity/blog"
+      },
+      {
+        "title": "Changelog",
+        "docs": "https://docs.rsshub.app/routes/perplexity",
+        "source": [
+          "/changelog"
+        ],
+        "target": "/perplexity/changelog"
+      }
+    ]
+  },
   "petapixel.com": {
     "_name": "PetaPixel",
     ".": [
@@ -48770,6 +47597,27 @@
           "/"
         ],
         "target": "/pianyuan/index"
+      }
+    ]
+  },
+  "picnob.com": {
+    "_name": "Instagram",
+    "www": [
+      {
+        "title": "User Profile - Picnob",
+        "docs": "https://docs.rsshub.app/routes/picnob",
+        "source": [
+          "/profile/:id"
+        ],
+        "target": "/picnob/user/:id"
+      },
+      {
+        "title": "User Profile - Picnob",
+        "docs": "https://docs.rsshub.app/routes/picnob",
+        "source": [
+          "/profile/:id/tagged"
+        ],
+        "target": "/picnob/user/:id/tagged"
       }
     ]
   },
@@ -48885,6 +47733,19 @@
           "/:username"
         ],
         "target": "/pinterest/user/:username"
+      }
+    ]
+  },
+  "pitchfork.com": {
+    "_name": "Pitchfork",
+    ".": [
+      {
+        "title": "Latest",
+        "docs": "https://docs.rsshub.app/routes/pitchfork",
+        "source": [
+          "/"
+        ],
+        "target": "/pitchfork/"
       }
     ]
   },
@@ -49845,15 +48706,6 @@
     "_name": "公視新聞網",
     "news": [
       {
-        "title": "即時新聞",
-        "docs": "https://docs.rsshub.app/routes/pts",
-        "source": [
-          "/dailynews",
-          "/"
-        ],
-        "target": "/pts/dailynews"
-      },
-      {
         "title": "分類",
         "docs": "https://docs.rsshub.app/routes/pts",
         "source": [
@@ -49870,6 +48722,15 @@
           "/"
         ],
         "target": "/pts/curations"
+      },
+      {
+        "title": "即時新聞",
+        "docs": "https://docs.rsshub.app/routes/pts",
+        "source": [
+          "/dailynews",
+          "/"
+        ],
+        "target": "/pts/dailynews"
       },
       {
         "title": "整理報導",
@@ -50724,6 +49585,19 @@
           "/"
         ],
         "target": "/remnote/changelog"
+      }
+    ]
+  },
+  "researchgate.net": {
+    "_name": "ResearchGate",
+    ".": [
+      {
+        "title": "Publications",
+        "docs": "https://docs.rsshub.app/routes/researchgate",
+        "source": [
+          "/profile/:id"
+        ],
+        "target": "/researchgate/publications/:id"
       }
     ]
   },
@@ -52750,6 +51624,16 @@
   },
   "shopback.com.tw": {
     "_name": "ShopBack",
+    "www": [
+      {
+        "title": "Merchant cashback rates",
+        "docs": "https://docs.rsshub.app/routes/shopback",
+        "source": [
+          "/:store"
+        ],
+        "target": "/shopback/cashback/:store/tw"
+      }
+    ],
     ".": [
       {
         "title": "Store",
@@ -52759,16 +51643,6 @@
           "/"
         ],
         "target": "/shopback/:store"
-      }
-    ],
-    "www": [
-      {
-        "title": "Merchant cashback rates",
-        "docs": "https://docs.rsshub.app/routes/shopback",
-        "source": [
-          "/:store"
-        ],
-        "target": "/shopback/cashback/:store/tw"
       }
     ]
   },
@@ -53077,14 +51951,6 @@
     "_name": "星洲网",
     ".": [
       {
-        "title": "首页",
-        "docs": "https://docs.rsshub.app/routes/sinchew",
-        "source": [
-          "/"
-        ],
-        "target": "/sinchew/"
-      },
-      {
         "title": "分类",
         "docs": "https://docs.rsshub.app/routes/sinchew",
         "source": [
@@ -53092,6 +51958,14 @@
           "/"
         ],
         "target": "/sinchew/category/:category"
+      },
+      {
+        "title": "首页",
+        "docs": "https://docs.rsshub.app/routes/sinchew",
+        "source": [
+          "/"
+        ],
+        "target": "/sinchew/"
       },
       {
         "title": "最新",
@@ -54011,6 +52885,42 @@
           "/thread.php"
         ],
         "target": "/south-plus/forum/:fid"
+      }
+    ]
+  },
+  "southseattleemerald.org": {
+    "_name": "South Seattle Emerald",
+    ".": [
+      {
+        "title": "Section",
+        "docs": "https://docs.rsshub.app/routes/southseattleemerald",
+        "source": [
+          "/",
+          "/collection/latest-stories"
+        ],
+        "target": "/southseattleemerald/latest"
+      },
+      {
+        "title": "Section",
+        "docs": "https://docs.rsshub.app/routes/southseattleemerald",
+        "source": [
+          "/:section"
+        ],
+        "target": "/southseattleemerald/:section"
+      }
+    ]
+  },
+  "spankbang.com": {
+    "_name": "SpankBang",
+    ".": [
+      {
+        "title": "New Porn Videos",
+        "docs": "https://docs.rsshub.app/routes/spankbang",
+        "source": [
+          "/new_videos/",
+          "/"
+        ],
+        "target": "/spankbang/new_videos"
       }
     ]
   },
@@ -56196,6 +55106,30 @@
         "target": "/szse/disclosure/listed/notice"
       },
       {
+        "title": "创业板项目动态",
+        "docs": "https://docs.rsshub.app/routes/szse",
+        "source": [
+          "/listing/projectdynamic/ipo/index.html"
+        ],
+        "target": "/szse/projectdynamic/1"
+      },
+      {
+        "title": "创业板项目动态",
+        "docs": "https://docs.rsshub.app/routes/szse",
+        "source": [
+          "/listing/projectdynamic/refinance/index.html"
+        ],
+        "target": "/szse/projectdynamic/2"
+      },
+      {
+        "title": "创业板项目动态",
+        "docs": "https://docs.rsshub.app/routes/szse",
+        "source": [
+          "/listing/projectdynamic/reproperty/index.html"
+        ],
+        "target": "/szse/projectdynamic/3"
+      },
+      {
         "title": "本所业务规则",
         "docs": "https://docs.rsshub.app/routes/szse",
         "source": [
@@ -56486,19 +55420,6 @@
           "/"
         ],
         "target": "/szse/notice"
-      }
-    ],
-    "listing": [
-      {
-        "title": "创业板项目动态",
-        "docs": "https://docs.rsshub.app/routes/szse",
-        "source": [
-          "/projectdynamic/1/index.html",
-          "/projectdynamic/2/index.html",
-          "/projectdynamic/3/index.html",
-          "/"
-        ],
-        "target": "/szse/projectdynamic/:type?/:stage?/:status?"
       }
     ]
   },
@@ -58756,16 +57677,6 @@
     "_name": "The News Lens 關鍵評論",
     ".": [
       {
-        "title": "最新",
-        "docs": "https://docs.rsshub.app/routes/thenewslens",
-        "source": [
-          "/latest-article/*sort",
-          "/latest-article",
-          "/"
-        ],
-        "target": "/thenewslens/latest-article/:sort?"
-      },
-      {
         "title": "作者",
         "docs": "https://docs.rsshub.app/routes/thenewslens",
         "source": [
@@ -58794,6 +57705,16 @@
           "/"
         ],
         "target": "/thenewslens/channel/:id/:sort?"
+      },
+      {
+        "title": "最新",
+        "docs": "https://docs.rsshub.app/routes/thenewslens",
+        "source": [
+          "/latest-article/*sort",
+          "/latest-article",
+          "/"
+        ],
+        "target": "/thenewslens/latest-article/:sort?"
       },
       {
         "title": "新闻",
@@ -58956,6 +57877,27 @@
           "/:hub"
         ],
         "target": "/theverge/:hub?"
+      }
+    ]
+  },
+  "thewirehindi.com": {
+    "_name": "The Wire Hindi",
+    ".": [
+      {
+        "title": "Category",
+        "docs": "https://docs.rsshub.app/routes/thewirehindi",
+        "source": [
+          "/category/:category"
+        ],
+        "target": "/thewirehindi/category/:category"
+      },
+      {
+        "title": "Latest News",
+        "docs": "https://docs.rsshub.app/routes/thewirehindi",
+        "source": [
+          "/"
+        ],
+        "target": "/thewirehindi/"
       }
     ]
   },
@@ -59783,14 +58725,6 @@
     "_name": "理想生活实验室",
     ".": [
       {
-        "title": "滚动",
-        "docs": "https://docs.rsshub.app/routes/toodaylab",
-        "source": [
-          "/posts"
-        ],
-        "target": "/toodaylab/posts"
-      },
-      {
         "title": "专栏",
         "docs": "https://docs.rsshub.app/routes/toodaylab",
         "source": [
@@ -59813,6 +58747,14 @@
           "/posts"
         ],
         "target": "/toodaylab/hot"
+      },
+      {
+        "title": "滚动",
+        "docs": "https://docs.rsshub.app/routes/toodaylab",
+        "source": [
+          "/posts"
+        ],
+        "target": "/toodaylab/posts"
       },
       {
         "title": "话题",
@@ -59923,6 +58865,19 @@
           "/c/user/token/:token"
         ],
         "target": "/toutiao/user/token/:token"
+      }
+    ]
+  },
+  "towardsdatascience.com": {
+    "_name": "Towards Data Science",
+    ".": [
+      {
+        "title": "Latest articles",
+        "docs": "https://docs.rsshub.app/routes/towardsdatascience",
+        "source": [
+          "/"
+        ],
+        "target": "/towardsdatascience/latest"
       }
     ]
   },
@@ -60414,14 +59369,6 @@
           "/"
         ],
         "target": "/tvb/news"
-      },
-      {
-        "title": "新闻",
-        "docs": "https://docs.rsshub.app/routes/tvb",
-        "source": [
-          "/:language/:category"
-        ],
-        "target": "/tvb/news/:category/:language"
       }
     ]
   },
@@ -60817,6 +59764,20 @@
       }
     ]
   },
+  "uchicago.edu": {
+    "_name": "The University of Chicago Press: Journals",
+    "journals": [
+      {
+        "title": "Current Issue",
+        "docs": "https://docs.rsshub.app/routes/uchicago",
+        "source": [
+          "/toc/:journal/current",
+          "/journal/:journal"
+        ],
+        "target": "/uchicago/journals/current/:journal"
+      }
+    ]
+  },
   "udn.com": {
     "_name": "聯合新聞網",
     ".": [
@@ -60863,36 +59824,6 @@
         "target": "/uestc/auto"
       }
     ],
-    "cqe": [
-      {
-        "title": "文化素质教育中心",
-        "docs": "https://docs.rsshub.app/routes/uestc",
-        "source": [
-          "/"
-        ],
-        "target": "/uestc/cqe"
-      }
-    ],
-    "scse": [
-      {
-        "title": "计算机科学与工程学院",
-        "docs": "https://docs.rsshub.app/routes/uestc",
-        "source": [
-          "/"
-        ],
-        "target": "/uestc/scse"
-      }
-    ],
-    "sise": [
-      {
-        "title": "信息与软件工程学院",
-        "docs": "https://docs.rsshub.app/routes/uestc",
-        "source": [
-          "/"
-        ],
-        "target": "/uestc/sise"
-      }
-    ],
     "bbs": [
       {
         "title": "清水河畔",
@@ -60901,6 +59832,16 @@
           "/*"
         ],
         "target": "/uestc/bbs/newthread"
+      }
+    ],
+    "cqe": [
+      {
+        "title": "文化素质教育中心",
+        "docs": "https://docs.rsshub.app/routes/uestc",
+        "source": [
+          "/"
+        ],
+        "target": "/uestc/cqe"
       }
     ],
     "gr": [
@@ -60933,6 +59874,16 @@
         "target": "/uestc/news"
       }
     ],
+    "scse": [
+      {
+        "title": "计算机科学与工程学院",
+        "docs": "https://docs.rsshub.app/routes/uestc",
+        "source": [
+          "/"
+        ],
+        "target": "/uestc/scse"
+      }
+    ],
     "sice": [
       {
         "title": "信息与通信工程学院",
@@ -60941,6 +59892,16 @@
           "/"
         ],
         "target": "/uestc/sice"
+      }
+    ],
+    "sise": [
+      {
+        "title": "信息与软件工程学院",
+        "docs": "https://docs.rsshub.app/routes/uestc",
+        "source": [
+          "/"
+        ],
+        "target": "/uestc/sise"
       }
     ]
   },
@@ -61053,6 +60014,29 @@
       }
     ]
   },
+  "unitree.com": {
+    "_name": "Unitree Robotics",
+    "www": [
+      {
+        "title": "News (CN)",
+        "docs": "https://docs.rsshub.app/routes/unitree",
+        "source": [
+          "/cn/news",
+          "/cn/news/:id"
+        ],
+        "target": "/unitree/news/cn"
+      },
+      {
+        "title": "News (EN)",
+        "docs": "https://docs.rsshub.app/routes/unitree",
+        "source": [
+          "/news",
+          "/news/:id"
+        ],
+        "target": "/unitree/news/en"
+      }
+    ]
+  },
   "unraid.net": {
     "_name": "Unraid",
     ".": [
@@ -61103,6 +60087,41 @@
           "/"
         ],
         "target": "/upc/yjs"
+      }
+    ]
+  },
+  "uptimerobot.com": {
+    "_name": "Uptime Robot",
+    "rss": [
+      {
+        "title": "RSS",
+        "docs": "https://docs.rsshub.app/routes/uptimerobot",
+        "source": [
+          "/:id"
+        ],
+        "target": "/uptimerobot/rss/:id"
+      }
+    ]
+  },
+  "uraaka-joshi.com": {
+    "_name": "裏垢女子まとめ",
+    ".": [
+      {
+        "title": "User",
+        "docs": "https://docs.rsshub.app/routes/uraaka-joshi",
+        "source": [
+          "/:id",
+          "/user/:id"
+        ],
+        "target": "/uraaka-joshi/:id"
+      },
+      {
+        "title": "Homepage",
+        "docs": "https://docs.rsshub.app/routes/uraaka-joshi",
+        "source": [
+          "/"
+        ],
+        "target": "/uraaka-joshi/"
       }
     ]
   },
@@ -61355,7 +60374,7 @@
       }
     ]
   },
-  "v2rayshare.com": {
+  "v2rayshare.net": {
     "_name": "V2rayShare",
     ".": [
       {
@@ -62027,6 +61046,19 @@
       }
     ]
   },
+  "webnovel.com": {
+    "_name": "WebNovel",
+    ".": [
+      {
+        "title": "Novel rankings",
+        "docs": "https://docs.rsshub.app/routes/webnovel",
+        "source": [
+          "/ranking"
+        ],
+        "target": "/webnovel/ranking"
+      }
+    ]
+  },
   "cimidata.com": {
     "_name": "微信小程序",
     ".": [
@@ -62051,6 +61083,19 @@
           "/article/category/:id"
         ],
         "target": "/wechat/data258/:id?"
+      }
+    ]
+  },
+  "weekendhk.com": {
+    "_name": "新假期周刊",
+    ".": [
+      {
+        "title": "最新文章",
+        "docs": "https://docs.rsshub.app/routes/weekendhk",
+        "source": [
+          "/"
+        ],
+        "target": "/weekendhk/"
       }
     ]
   },
@@ -63372,14 +62417,6 @@
     "_name": "中文播客榜",
     ".": [
       {
-        "title": "热门节目",
-        "docs": "https://docs.rsshub.app/routes/xyzrank",
-        "source": [
-          "/"
-        ],
-        "target": "/xyzrank/"
-      },
-      {
         "title": "新锐节目",
         "docs": "https://docs.rsshub.app/routes/xyzrank",
         "source": [
@@ -63394,6 +62431,14 @@
           "/"
         ],
         "target": "/xyzrank/hot-podcasts"
+      },
+      {
+        "title": "热门节目",
+        "docs": "https://docs.rsshub.app/routes/xyzrank",
+        "source": [
+          "/"
+        ],
+        "target": "/xyzrank/"
       },
       {
         "title": "新锐播客",
@@ -63839,6 +62884,22 @@
     "_name": "YouTube",
     "www": [
       {
+        "title": "Channel with id",
+        "docs": "https://docs.rsshub.app/routes/youtube",
+        "source": [
+          "/channel/:id"
+        ],
+        "target": "/youtube/channel/:id"
+      },
+      {
+        "title": "Custom URL",
+        "docs": "https://docs.rsshub.app/routes/youtube",
+        "source": [
+          "/c/:id"
+        ],
+        "target": "/youtube/c/:id"
+      },
+      {
         "title": "Live",
         "docs": "https://docs.rsshub.app/routes/youtube",
         "source": [
@@ -63864,22 +62925,6 @@
           "/feed/channels"
         ],
         "target": "/youtube/subscriptions"
-      },
-      {
-        "title": "Channel with id",
-        "docs": "https://docs.rsshub.app/routes/youtube",
-        "source": [
-          "/channel/:id"
-        ],
-        "target": "/youtube/channel/:id"
-      },
-      {
-        "title": "Custom URL",
-        "docs": "https://docs.rsshub.app/routes/youtube",
-        "source": [
-          "/c/:id"
-        ],
-        "target": "/youtube/c/:id"
       },
       {
         "title": "Channel with user handle",

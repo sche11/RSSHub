@@ -933,2122 +933,6 @@ export default {
     ],
     "lang": "zh-CN"
   },
-  "abskoop": {
-    "routes": {
-      "/": {
-        "path": "/",
-        "categories": [
-          "multimedia"
-        ],
-        "example": "/abskoop",
-        "radar": [
-          {
-            "source": [
-              "ahhhhfs.com/"
-            ],
-            "target": ""
-          }
-        ],
-        "name": "存档列表",
-        "maintainers": [
-          "zhenhappy"
-        ],
-        "url": "ahhhhfs.com/",
-        "features": {
-          "nsfw": true
-        },
-        "location": "index.ts",
-        "module": () => import('@/routes/abskoop/index.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "A 姐分享",
-    "url": "www.ahhhhfs.com",
-    "lang": "zh-TW"
-  },
-  "acs": {
-    "routes": {
-      "/journal/:id": {
-        "path": "/journal/:id",
-        "categories": [
-          "journal"
-        ],
-        "example": "/acs/journal/jacsat",
-        "parameters": {
-          "id": "Journal id, can be found in URL"
-        },
-        "features": {
-          "requirePuppeteer": true,
-          "supportScihub": true
-        },
-        "radar": [
-          {
-            "source": [
-              "pubs.acs.org/journal/:id",
-              "pubs.acs.org/"
-            ]
-          }
-        ],
-        "name": "Journal",
-        "maintainers": [
-          "nczitzk"
-        ],
-        "description": "::: tip\nSee [Browse Content](https://pubs.acs.org)\n:::",
-        "location": "journal.tsx",
-        "module": () => import('@/routes/acs/journal.tsx')
-      }
-    },
-    "apiRoutes": {},
-    "name": "ACS Publications",
-    "url": "pubs.acs.org",
-    "lang": "en"
-  },
-  "autocentre": {
-    "routes": {
-      "/": {
-        "path": "/",
-        "name": "Автомобільний сайт N1 в Україні",
-        "categories": [
-          "new-media"
-        ],
-        "maintainers": [
-          "driversti"
-        ],
-        "example": "/autocentre",
-        "location": "index.ts",
-        "module": () => import('@/routes/autocentre/index.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "Автоцентр.ua",
-    "url": "autocentre.ua",
-    "description": "Автоцентр.ua: автоновини - Автомобільний сайт N1 в Україні",
-    "lang": "uk"
-  },
-  "bnext": {
-    "routes": {
-      "/": {
-        "path": "/",
-        "categories": [
-          "traditional-media"
-        ],
-        "example": "/bnext",
-        "parameters": {},
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "www.bnext.com.tw"
-            ],
-            "target": "/"
-          }
-        ],
-        "name": "最新文章",
-        "maintainers": [
-          "johan456789"
-        ],
-        "url": "www.bnext.com.tw",
-        "location": "index.ts",
-        "module": () => import('@/routes/bnext/index.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "數位時代 BusinessNext",
-    "url": "bnext.com.tw",
-    "lang": "zh-TW"
-  },
-  "cbre": {
-    "routes": {
-      "/research/:site?/:section?": {
-        "path": "/research/:site?/:section?",
-        "example": "/cbre/research/cn/insights",
-        "name": "洞见和市场报告",
-        "categories": [
-          "finance"
-        ],
-        "maintainers": [
-          "DIYgod"
-        ],
-        "features": {
-          "requirePuppeteer": true
-        },
-        "parameters": {
-          "site": "cn：中国简体（默认）；cn-en：中国英文；hk：香港英文；hk-tc：香港繁体。",
-          "section": "insights：洞见（默认）；markets：市场报告。"
-        },
-        "description": "按官网发布时间返回最新报告摘要及公开 PDF 附件。香港繁体站的市场报告栏目目前提供英文报告，保留官网实际内容。",
-        "radar": [
-          {
-            "source": [
-              "www.cbre.com.cn/insights"
-            ],
-            "target": "/research/cn"
-          },
-          {
-            "source": [
-              "www.cbre.com.cn/en/insights"
-            ],
-            "target": "/research/cn-en"
-          },
-          {
-            "source": [
-              "www.cbre.com.hk/insights"
-            ],
-            "target": "/research/hk"
-          },
-          {
-            "source": [
-              "www.cbre.com.hk/zh-hk/insights"
-            ],
-            "target": "/research/hk-tc"
-          }
-        ],
-        "location": "research.ts",
-        "module": () => import('@/routes/cbre/research.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "世邦魏理仕 CBRE",
-    "url": "www.cbre.com.cn"
-  },
-  "chinadegrees": {
-    "routes": {
-      "/:province?": {
-        "path": "/:province?",
-        "categories": [
-          "study"
-        ],
-        "example": "/chinadegrees/11",
-        "parameters": {
-          "province": "省市代号，见下表，亦可在 [这里](http://www.chinadegrees.com.cn/help/provinceSwqk.html) 找到，默认为 `11`"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": true,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "name": "各学位授予单位学位证书上网进度",
-        "description": "| 省市             | 代号 |\n| ---------------- | ---- |\n| 北京市           | 11   |\n| 天津市           | 12   |\n| 河北省           | 13   |\n| 山西省           | 14   |\n| 内蒙古自治区     | 15   |\n| 辽宁省           | 21   |\n| 吉林省           | 22   |\n| 黑龙江省         | 23   |\n| 上海市           | 31   |\n| 江苏省           | 32   |\n| 浙江省           | 33   |\n| 安徽省           | 34   |\n| 福建省           | 35   |\n| 江西省           | 36   |\n| 山东省           | 37   |\n| 河南省           | 41   |\n| 湖北省           | 42   |\n| 湖南省           | 43   |\n| 广东省           | 44   |\n| 广西壮族自治区   | 45   |\n| 海南省           | 46   |\n| 重庆市           | 50   |\n| 四川省           | 51   |\n| 贵州省           | 52   |\n| 云南省           | 53   |\n| 西藏自治区       | 54   |\n| 陕西省           | 61   |\n| 甘肃省           | 62   |\n| 青海省           | 63   |\n| 宁夏回族自治区   | 64   |\n| 新疆维吾尔自治区 | 65   |\n| 台湾             | 71   |",
-        "maintainers": [
-          "TonyRL"
-        ],
-        "location": "province.tsx",
-        "module": () => import('@/routes/chinadegrees/province.tsx')
-      }
-    },
-    "apiRoutes": {},
-    "name": "中华人民共和国学位证书查询",
-    "url": "chinadegrees.com.cn",
-    "lang": "zh-CN"
-  },
-  "cmde": {
-    "routes": {
-      "/:cate{.+}?": {
-        "path": "/:cate{.+}?",
-        "categories": [
-          "government"
-        ],
-        "example": "/cmde/xwdt/zxyw",
-        "parameters": {
-          "cate": "路径，默认为最新要闻"
-        },
-        "name": "通用",
-        "maintainers": [
-          "run-ze"
-        ],
-        "features": {
-          "requirePuppeteer": true
-        },
-        "description": "路径处填写对应页面 URL 中 `https://www.cmde.org.cn/` 与 `/index.html` 之间的字段，下面是一个例子。\n\n若订阅 [最新要闻](https://www.cmde.org.cn/xwdt/zxyw/index.html) 则将对应页面 URL <https://www.cmde.org.cn/xwdt/zxyw/index.html> 中 `https://www.cmde.org.cn/` 和 `/index.html` 之间的字段 `xwdt/zxyw` 作为路径填入。此时路由为 [`/cmde/xwdt/zxyw`](https://rsshub.app/cmde/xwdt/zxyw)",
-        "location": "index.ts",
-        "module": () => import('@/routes/cmde/index.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "国家药品监督管理局医疗器械技术审评中心",
-    "url": "www.cmde.org.cn",
-    "lang": "zh-CN"
-  },
-  "colamanga": {
-    "routes": {
-      "/:id": {
-        "path": "/:id",
-        "parameters": {
-          "id": "漫画id"
-        },
-        "name": "Manga",
-        "maintainers": [
-          "machsix"
-        ],
-        "example": "/colamanga/manga-qq978758",
-        "categories": [
-          "anime"
-        ],
-        "radar": [
-          {
-            "source": [
-              "www.colamanga.com/:id/"
-            ],
-            "target": "/:id"
-          }
-        ],
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": true,
-          "antiCrawler": true,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "location": "manga.ts",
-        "module": () => import('@/routes/colamanga/manga.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "COLAMANGA",
-    "url": "www.colamanga.com",
-    "zh": {
-      "name": "可乐漫画"
-    },
-    "lang": "zh-CN"
-  },
-  "cqut": {
-    "routes": {
-      "/libnews": {
-        "path": "/libnews",
-        "categories": [
-          "university"
-        ],
-        "example": "/cqut/libnews",
-        "features": {
-          "requirePuppeteer": true,
-          "antiCrawler": true
-        },
-        "radar": [
-          {
-            "source": [
-              "lib.cqut.edu.cn/*"
-            ]
-          }
-        ],
-        "name": "图书馆通知",
-        "maintainers": [
-          "Colin-XKL"
-        ],
-        "location": "cqut-libnews.ts",
-        "module": () => import('@/routes/cqut/cqut-libnews.ts')
-      },
-      "/news": {
-        "path": "/news",
-        "categories": [
-          "university"
-        ],
-        "example": "/cqut/news",
-        "features": {
-          "requirePuppeteer": true,
-          "antiCrawler": true
-        },
-        "radar": [
-          {
-            "source": [
-              "www.cqut.edu.cn/tzgg/xxtz1.htm"
-            ]
-          }
-        ],
-        "name": "学校通知",
-        "maintainers": [
-          "Colin-XKL"
-        ],
-        "location": "cqut-news.ts",
-        "module": () => import('@/routes/cqut/cqut-news.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "重庆理工大学",
-    "url": "www.cqut.edu.cn",
-    "categories": [
-      "university"
-    ],
-    "lang": "zh-CN"
-  },
-  "cryptoslate": {
-    "routes": {
-      "/": {
-        "path": "/",
-        "categories": [
-          "finance"
-        ],
-        "example": "/cryptoslate",
-        "parameters": {},
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "name": "News",
-        "maintainers": [
-          "pseudoyu"
-        ],
-        "radar": [
-          {
-            "source": [
-              "cryptoslate.com/"
-            ],
-            "target": "/"
-          }
-        ],
-        "description": "Get latest news from CryptoSlate.",
-        "location": "index.ts",
-        "module": () => import('@/routes/cryptoslate/index.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "CryptoSlate",
-    "url": "cryptoslate.com",
-    "lang": "en"
-  },
-  "dailypush": {
-    "routes": {
-      "/:sort?": {
-        "path": "/:sort?",
-        "categories": [
-          "programming"
-        ],
-        "example": "/dailypush/latest",
-        "parameters": {
-          "sort": {
-            "description": "Sort order: `` (trending, default) or `latest`",
-            "default": "",
-            "options": [
-              {
-                "value": "",
-                "label": "Trending"
-              },
-              {
-                "value": "latest",
-                "label": "Latest"
-              }
-            ]
-          }
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": true,
-          "antiCrawler": true,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "dailypush.dev/",
-              "dailypush.dev/",
-              "dailypush.dev/"
-            ],
-            "target": "/"
-          },
-          {
-            "source": [
-              "dailypush.dev/latest",
-              "dailypush.dev/latest",
-              "dailypush.dev/latest"
-            ],
-            "target": "/latest"
-          }
-        ],
-        "name": "All",
-        "maintainers": [
-          "TheGeeKing"
-        ],
-        "location": "all.ts",
-        "module": () => import('@/routes/dailypush/all.ts')
-      },
-      "/tag/:tag/:sort?": {
-        "path": "/tag/:tag/:sort?",
-        "categories": [
-          "programming"
-        ],
-        "example": "/dailypush/tag/backend/trending",
-        "parameters": {
-          "tag": {
-            "description": "Tag name"
-          },
-          "sort": {
-            "description": "Sort order: `trending` (default) or `latest`",
-            "default": "trending",
-            "options": [
-              {
-                "value": "trending",
-                "label": "Trending"
-              },
-              {
-                "value": "latest",
-                "label": "Latest"
-              }
-            ]
-          }
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": true,
-          "antiCrawler": true,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "dailypush.dev/backend"
-            ],
-            "target": "/tag/backend/trending"
-          },
-          {
-            "source": [
-              "dailypush.dev/:tag/trending"
-            ],
-            "target": "/tag/:tag/trending"
-          },
-          {
-            "source": [
-              "dailypush.dev/:tag/latest"
-            ],
-            "target": "/tag/:tag/latest"
-          }
-        ],
-        "name": "Tag",
-        "maintainers": [
-          "TheGeeKing"
-        ],
-        "location": "tags.ts",
-        "module": () => import('@/routes/dailypush/tags.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "DailyPush",
-    "url": "dailypush.dev",
-    "description": "DailyPush aggregates trending dev articles from 200+ blogs, ranked by community signals from Hacker News, Reddit, X & more.",
-    "lang": "en",
-    "categories": [
-      "programming"
-    ]
-  },
-  "dcard": {
-    "routes": {
-      "/:section/:type?": {
-        "path": "/:section/:type?",
-        "categories": [
-          "bbs"
-        ],
-        "example": "/dcard/funny/popular",
-        "parameters": {
-          "section": "板塊名稱，URL 中獲得",
-          "type": "排序，popular 熱門；latest 最新，默認為 latest"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": true,
-          "antiCrawler": true,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "name": "板塊帖子",
-        "maintainers": [
-          "HenryQW"
-        ],
-        "location": "section.ts",
-        "module": () => import('@/routes/dcard/section.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "Dcard",
-    "url": "www.dcard.tw",
-    "description": "::: warning\n僅能透過台灣 IP 抓取。\n:::",
-    "lang": "zh-TW"
-  },
-  "deltaio": {
-    "routes": {
-      "/blog": {
-        "path": "/blog",
-        "categories": [
-          "blog"
-        ],
-        "example": "/deltaio/blog",
-        "parameters": {},
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "delta.io/blog"
-            ]
-          }
-        ],
-        "name": "Blogs",
-        "maintainers": [
-          "RengarLee"
-        ],
-        "url": "delta.io/blog",
-        "location": "blog.ts",
-        "module": () => import('@/routes/deltaio/blog.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "Delta Lake",
-    "url": "delta.io",
-    "lang": "en"
-  },
-  "devolverdigital": {
-    "routes": {
-      "/blog": {
-        "path": "/blog",
-        "categories": [
-          "game"
-        ],
-        "example": "/devolverdigital/blog",
-        "parameters": {},
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": true,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "devolverdigital.com/propaganda",
-              "devolverdigital.com/propaganda/:slug",
-              "devolverdigital.com/blog"
-            ]
-          }
-        ],
-        "name": "Official Blogs",
-        "maintainers": [
-          "XXY233"
-        ],
-        "url": "devolverdigital.com/propaganda",
-        "location": "blog.ts",
-        "module": () => import('@/routes/devolverdigital/blog.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "DevolverDigital",
-    "url": "devolverdigital.com",
-    "lang": "en"
-  },
-  "dx2025": {
-    "routes": {
-      "/:type?/:category?": {
-        "path": "/:type?/:category?",
-        "categories": [
-          "new-media"
-        ],
-        "example": "/dx2025",
-        "parameters": {
-          "type": "内容类别，见下表，默认为空",
-          "category": "行业分类，见下表，默认为空"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": true,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "name": "分类",
-        "maintainers": [
-          "nczitzk"
-        ],
-        "description": "内容类别\n\n| 产业观察             | 行业报告         | 政策   | 数据 |\n| -------------------- | ---------------- | ------ | ---- |\n| industry-observation | industry-reports | policy | data |\n\n行业分类\n\n| 行业                 | 行业名称                                                          |\n| -------------------- | ----------------------------------------------------------------- |\n| 新一代信息技术       | next-generation-information-technology-industry-reports           |\n| 高档数控机床和机器人 | high-grade-cnc-machine-tools-and-robots-industry-reports          |\n| 航空航天装备         | aerospace-equipment-industry-reports                              |\n| 海工装备及高技术船舶 | marine-engineering-equipment-and-high-tech-ships-industry-reports |\n| 先进轨道交通装备     | advanced-rail-transportation-equipment-industry-reports           |\n| 节能与新能源汽车     | energy-saving-and-new-energy-vehicles-industry-reports            |\n| 电力装备             | electric-equipment-industry-reports                               |\n| 农机装备             | agricultural-machinery-equipment-industry-reports                 |\n| 新材料               | new-material-industry-reports                                     |\n| 生物医药及医疗器械   | biomedicine-and-medical-devices-industry-reports                  |\n| 现代服务业           | modern-service-industry-industry-reports                          |\n| 制造业人才           | manufacturing-talent-industry-reports                             |",
-        "location": "index.ts",
-        "module": () => import('@/routes/dx2025/index.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "东西智库",
-    "url": "dx2025.com",
-    "lang": "zh-CN"
-  },
-  "ebrun": {
-    "routes": {
-      "/news/:section?": {
-        "path": "/news/:section?",
-        "example": "/ebrun/news/information",
-        "name": "最新资讯和快讯",
-        "categories": [
-          "new-media"
-        ],
-        "maintainers": [
-          "DIYgod"
-        ],
-        "features": {
-          "requirePuppeteer": true
-        },
-        "parameters": {
-          "section": "information：最新资讯（默认）；newest：快讯。"
-        },
-        "radar": [
-          {
-            "source": [
-              "www.ebrun.com/information"
-            ],
-            "target": "/news/information"
-          },
-          {
-            "source": [
-              "www.ebrun.com/newest"
-            ],
-            "target": "/news/newest"
-          }
-        ],
-        "location": "news.ts",
-        "module": () => import('@/routes/ebrun/news.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "亿邦动力",
-    "url": "www.ebrun.com",
-    "lang": "zh-CN"
-  },
-  "fanfou": {
-    "routes": {
-      "/favorites/:uid": {
-        "path": "/favorites/:uid",
-        "categories": [
-          "social-media"
-        ],
-        "example": "/fanfou/favorites/wangxing",
-        "parameters": {
-          "uid": "用户的uid"
-        },
-        "name": "用户收藏",
-        "maintainers": [
-          "junbaor"
-        ],
-        "features": {
-          "requireConfig": [
-            {
-              "name": "FANFOU_CONSUMER_KEY",
-              "description": "饭否 Consumer Key"
-            },
-            {
-              "name": "FANFOU_CONSUMER_SECRET",
-              "description": "饭否 Consumer Secret"
-            },
-            {
-              "name": "FANFOU_USERNAME",
-              "description": "饭否用户名"
-            },
-            {
-              "name": "FANFOU_PASSWORD",
-              "description": "饭否密码"
-            }
-          ]
-        },
-        "location": "favorites.ts",
-        "module": () => import('@/routes/fanfou/favorites.ts')
-      },
-      "/home_timeline": {
-        "path": "/home_timeline",
-        "categories": [
-          "social-media"
-        ],
-        "example": "/fanfou/home_timeline",
-        "name": "当前登录用户的时间线",
-        "maintainers": [
-          "junbaor"
-        ],
-        "features": {
-          "requireConfig": [
-            {
-              "name": "FANFOU_CONSUMER_KEY",
-              "description": "饭否 Consumer Key"
-            },
-            {
-              "name": "FANFOU_CONSUMER_SECRET",
-              "description": "饭否 Consumer Secret"
-            },
-            {
-              "name": "FANFOU_USERNAME",
-              "description": "饭否用户名"
-            },
-            {
-              "name": "FANFOU_PASSWORD",
-              "description": "饭否密码"
-            }
-          ]
-        },
-        "location": "home-timeline.ts",
-        "module": () => import('@/routes/fanfou/home-timeline.ts')
-      },
-      "/public_timeline/:keyword": {
-        "path": "/public_timeline/:keyword",
-        "categories": [
-          "social-media"
-        ],
-        "example": "/fanfou/public_timeline/RSSHub",
-        "parameters": {
-          "keyword": "关键字"
-        },
-        "name": "搜索",
-        "maintainers": [
-          "junbaor"
-        ],
-        "features": {
-          "requireConfig": [
-            {
-              "name": "FANFOU_CONSUMER_KEY",
-              "description": "饭否 Consumer Key"
-            },
-            {
-              "name": "FANFOU_CONSUMER_SECRET",
-              "description": "饭否 Consumer Secret"
-            },
-            {
-              "name": "FANFOU_USERNAME",
-              "description": "饭否用户名"
-            },
-            {
-              "name": "FANFOU_PASSWORD",
-              "description": "饭否密码"
-            }
-          ]
-        },
-        "location": "public-timeline.ts",
-        "module": () => import('@/routes/fanfou/public-timeline.ts')
-      },
-      "/trends": {
-        "path": "/trends",
-        "categories": [
-          "social-media"
-        ],
-        "example": "/fanfou/trends",
-        "name": "热门话题",
-        "maintainers": [
-          "junbaor"
-        ],
-        "features": {
-          "requireConfig": [
-            {
-              "name": "FANFOU_CONSUMER_KEY",
-              "description": "饭否 Consumer Key"
-            },
-            {
-              "name": "FANFOU_CONSUMER_SECRET",
-              "description": "饭否 Consumer Secret"
-            },
-            {
-              "name": "FANFOU_USERNAME",
-              "description": "饭否用户名"
-            },
-            {
-              "name": "FANFOU_PASSWORD",
-              "description": "饭否密码"
-            }
-          ]
-        },
-        "location": "trends.ts",
-        "module": () => import('@/routes/fanfou/trends.ts')
-      },
-      "/user_timeline/:uid": {
-        "path": "/user_timeline/:uid",
-        "categories": [
-          "social-media"
-        ],
-        "example": "/fanfou/user_timeline/wangxing",
-        "parameters": {
-          "uid": "用户的uid"
-        },
-        "name": "用户动态",
-        "maintainers": [
-          "junbaor"
-        ],
-        "features": {
-          "requireConfig": [
-            {
-              "name": "FANFOU_CONSUMER_KEY",
-              "description": "饭否 Consumer Key"
-            },
-            {
-              "name": "FANFOU_CONSUMER_SECRET",
-              "description": "饭否 Consumer Secret"
-            },
-            {
-              "name": "FANFOU_USERNAME",
-              "description": "饭否用户名"
-            },
-            {
-              "name": "FANFOU_PASSWORD",
-              "description": "饭否密码"
-            }
-          ]
-        },
-        "location": "user-timeline.ts",
-        "module": () => import('@/routes/fanfou/user-timeline.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "饭否",
-    "url": "fanfou.com",
-    "categories": [
-      "social-media"
-    ],
-    "description": "部署时需要申请并配置饭否 Consumer Key、Consumer Secret、用户名和密码，具体见部署文档",
-    "lang": "zh-CN"
-  },
-  "hiring.cafe": {
-    "routes": {
-      "/jobs/:keywords": {
-        "path": "/jobs/:keywords",
-        "categories": [
-          "other"
-        ],
-        "example": "/hiring.cafe/jobs/sustainability",
-        "parameters": {
-          "keywords": "Keywords to search for"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": true,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "hiring.cafe"
-            ]
-          }
-        ],
-        "description": "Search uses the current public website’s default region, which HiringCafe selects from the visitor’s location. Public job summaries are included when full descriptions are unavailable.",
-        "name": "Jobs",
-        "maintainers": [
-          "mintyfrankie"
-        ],
-        "location": "jobs.tsx",
-        "module": () => import('@/routes/hiring.cafe/jobs.tsx')
-      }
-    },
-    "apiRoutes": {},
-    "name": "HiringCafe",
-    "url": "hiringcafe.com",
-    "description": "HiringCafe is a platform for job seekers to find job opportunities and for employers to post job listings.",
-    "zh": {
-      "name": "HiringCafe"
-    }
-  },
-  "hitcon": {
-    "routes": {
-      "/zeroday/vulnerability/:status?": {
-        "name": "漏洞",
-        "categories": [
-          "programming"
-        ],
-        "path": "/zeroday/vulnerability/:status?",
-        "example": "/hitcon/zeroday/vulnerability",
-        "parameters": {
-          "status": "漏洞状态，见下表"
-        },
-        "maintainers": [
-          "KarasuShin"
-        ],
-        "radar": [
-          {
-            "source": [
-              "zeroday.hitcon.org/vulnerability/:status?"
-            ]
-          }
-        ],
-        "features": {
-          "requirePuppeteer": true
-        },
-        "description": "| 缺省   | all  | closed | disclosed | patching |\n| ------ | ---- | ------ | --------- | -------- |\n| 活動中 | 全部 | 關閉   | 公開      | 修補中   |",
-        "location": "zeroday.tsx",
-        "module": () => import('@/routes/hitcon/zeroday.tsx')
-      }
-    },
-    "apiRoutes": {},
-    "name": "HITCON",
-    "url": "hitcon.org",
-    "lang": "zh-TW"
-  },
-  "hkushop": {
-    "routes": {
-      "/vinyl/:cat?": {
-        "path": "/vinyl/:cat?",
-        "categories": [
-          "shopping"
-        ],
-        "example": "/hkushop/vinyl",
-        "parameters": {
-          "cat": "分类，见下表，默认不分类"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": true,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false,
-          "supportRadar": true
-        },
-        "radar": [
-          {
-            "source": [
-              "hkushop.com/vinyl-or-picture-lp.html",
-              "hkushop.com/"
-            ],
-            "target": "/vinyl"
-          }
-        ],
-        "name": "黑胶专区",
-        "maintainers": [
-          "gideonsenku"
-        ],
-        "description": "常见分类:\n\n| 華語音樂 | 經典復刻 | 古典跨界 | 爵士音樂 | 國際音樂 | 電影原聲帶 | 黑膠日本音樂 |\n| -------- | -------- | -------- | -------- | -------- | ---------- | ------------ |\n| 37       | 38       | 40       | 41       | 39       | 170        | 224          |",
-        "url": "hkushop.com/vinyl-or-picture-lp.html",
-        "location": "vinyl-or-picture-lp.ts",
-        "module": () => import('@/routes/hkushop/vinyl-or-picture-lp.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "環球唱片(香港)官方網上商店",
-    "url": "hkushop.com",
-    "lang": "zh-HK",
-    "categories": [
-      "shopping"
-    ],
-    "description": "環球唱片 (香港) 官方網上商店"
-  },
-  "ifs": {
-    "routes": {
-      "/research/:section?": {
-        "path": "/research/:section?",
-        "example": "/ifs/research/reports",
-        "name": "Research and analysis",
-        "categories": [
-          "finance"
-        ],
-        "maintainers": [
-          "DIYgod"
-        ],
-        "features": {
-          "requirePuppeteer": true
-        },
-        "parameters": {
-          "section": "reports (default), press-releases or explainers."
-        },
-        "description": "Includes the article content available on the website and a PDF attachment when provided. Some reports publish an executive summary online and the complete report as a PDF.",
-        "radar": [
-          {
-            "source": [
-              "ifs.org.uk/research-and-analysis/reports"
-            ],
-            "target": "/research/reports"
-          },
-          {
-            "source": [
-              "ifs.org.uk/research-and-analysis/press-releases"
-            ],
-            "target": "/research/press-releases"
-          },
-          {
-            "source": [
-              "ifs.org.uk/explainers"
-            ],
-            "target": "/research/explainers"
-          }
-        ],
-        "location": "research.ts",
-        "module": () => import('@/routes/ifs/research.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "Institute for Fiscal Studies",
-    "url": "ifs.org.uk",
-    "lang": "en"
-  },
-  "im2maker": {
-    "routes": {
-      "/:channel?": {
-        "path": "/:channel?",
-        "categories": [
-          "new-media"
-        ],
-        "example": "/im2maker",
-        "parameters": {
-          "channel": "默认不填为 最新文章 ，频道如下"
-        },
-        "description": "| 最新文章 | 行业快讯 | 行业观察 | 镁客请讲 | 硬科技 100 人 | 投融界   | 万象       |\n| -------- | -------- | -------- | -------- | ------------- | -------- | ---------- |\n|          | fresh    | industry | talk     | intech        | investor | everything |",
-        "name": "频道",
-        "maintainers": [
-          "jin1218scu"
-        ],
-        "features": {
-          "requirePuppeteer": true
-        },
-        "location": "index.ts",
-        "module": () => import('@/routes/im2maker/index.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "镁客网",
-    "url": "www.im2maker.com",
-    "lang": "zh-CN"
-  },
-  "jable": {
-    "routes": {
-      "/search/:query": {
-        "path": "/search/:query",
-        "categories": [
-          "multimedia"
-        ],
-        "example": "/jable/search/みなみ羽琉",
-        "parameters": {
-          "query": "Search keyword"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": true,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false,
-          "nsfw": true
-        },
-        "radar": [
-          {
-            "source": [
-              "jable.tv/search/:query"
-            ],
-            "target": "/search/:query"
-          }
-        ],
-        "name": "搜索结果",
-        "maintainers": [
-          "eve2ptp"
-        ],
-        "location": "index.ts",
-        "module": () => import('@/routes/jable/index.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "jable",
-    "url": "jable.tv",
-    "lang": "zh"
-  },
-  "kuaishou": {
-    "routes": {
-      "/profile/:principalId": {
-        "name": "Profile",
-        "path": "/profile/:principalId",
-        "radar": [
-          {
-            "source": [
-              "kuaishou.com/profile/:principalId"
-            ],
-            "target": "/profile/:principalId"
-          }
-        ],
-        "parameters": {
-          "principalId": "用户 id, 可在主页中找到"
-        },
-        "example": "/kuaishou/profile/3xk46q9cdnvgife",
-        "maintainers": [
-          "GuoChen-thlg"
-        ],
-        "url": "kuaishou.com/profile/:principalId",
-        "description": "::: tip\nThe profile page of the user, which contains the user's information, videos, and other information.\n:::",
-        "features": {
-          "requirePuppeteer": true
-        },
-        "location": "profile.ts",
-        "module": () => import('@/routes/kuaishou/profile.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "快手",
-    "url": "kuaishou.com",
-    "categories": [
-      "social-media"
-    ],
-    "lang": "zh-CN"
-  },
-  "mail": {
-    "routes": {
-      "/imap/:email/subaddress/:subaddress/:folder{.+}?": {
-        "path": [
-          "/imap/:email/subaddress/:subaddress/:folder{.+}?",
-          "/imap/:email/:folder{.+}?"
-        ],
-        "categories": [
-          "other"
-        ],
-        "example": "/mail/imap/rss@rsshub.app",
-        "parameters": {
-          "email": "Email account",
-          "subaddress": "Optional plus-address tag. For user@example.com and newsletter, select mail addressed to user+newsletter@example.com.",
-          "folder": "Inbox name, `INBOX` by default"
-        },
-        "description": "Only support IMAP protocol, email password and other settings refer to [Route-specific Configurations](https://docs.rsshub.app/deploy/config#route-specific-configurations)",
-        "name": "Inbox",
-        "maintainers": [
-          "kt286"
-        ],
-        "features": {
-          "requireConfig": [
-            {
-              "name": "EMAIL_CONFIG_*",
-              "description": "IMAP account settings, see [Route-specific Configurations](https://docs.rsshub.app/deploy/config#route-specific-configurations)"
-            }
-          ],
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "location": "imap.ts",
-        "module": () => import('@/routes/mail/imap.ts')
-      },
-      "/imap/:email/:folder{.+}?": {
-        "path": [
-          "/imap/:email/subaddress/:subaddress/:folder{.+}?",
-          "/imap/:email/:folder{.+}?"
-        ],
-        "categories": [
-          "other"
-        ],
-        "example": "/mail/imap/rss@rsshub.app",
-        "parameters": {
-          "email": "Email account",
-          "subaddress": "Optional plus-address tag. For user@example.com and newsletter, select mail addressed to user+newsletter@example.com.",
-          "folder": "Inbox name, `INBOX` by default"
-        },
-        "description": "Only support IMAP protocol, email password and other settings refer to [Route-specific Configurations](https://docs.rsshub.app/deploy/config#route-specific-configurations)",
-        "name": "Inbox",
-        "maintainers": [
-          "kt286"
-        ],
-        "features": {
-          "requireConfig": [
-            {
-              "name": "EMAIL_CONFIG_*",
-              "description": "IMAP account settings, see [Route-specific Configurations](https://docs.rsshub.app/deploy/config#route-specific-configurations)"
-            }
-          ],
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "location": "imap.ts",
-        "module": () => import('@/routes/mail/imap.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "Email",
-    "lang": "en"
-  },
-  "makerworld": {
-    "routes": {
-      "/contests": {
-        "path": "/contests",
-        "categories": [
-          "design"
-        ],
-        "example": "/makerworld/contests",
-        "name": "Contests",
-        "maintainers": [
-          "TonyRL"
-        ],
-        "features": {
-          "requirePuppeteer": true
-        },
-        "radar": [
-          {
-            "source": [
-              "makerworld.com/:lang/contests"
-            ]
-          }
-        ],
-        "location": "contest.ts",
-        "module": () => import('@/routes/makerworld/contest.ts')
-      },
-      "/trending": {
-        "path": "/trending",
-        "categories": [
-          "design"
-        ],
-        "example": "/makerworld/trending",
-        "name": "Trending Models",
-        "maintainers": [
-          "TonyRL"
-        ],
-        "features": {
-          "requirePuppeteer": true
-        },
-        "radar": [
-          {
-            "source": [
-              "makerworld.com/:lang"
-            ]
-          }
-        ],
-        "location": "trending.ts",
-        "module": () => import('@/routes/makerworld/trending.ts')
-      },
-      "/user/:handle/upload": {
-        "path": "/user/:handle/upload",
-        "categories": [
-          "design"
-        ],
-        "example": "/makerworld/user/@Wcad00/upload",
-        "parameters": {
-          "handle": "User handle"
-        },
-        "name": "User Uploads",
-        "maintainers": [
-          "TonyRL"
-        ],
-        "features": {
-          "requirePuppeteer": true
-        },
-        "radar": [
-          {
-            "source": [
-              "makerworld.com/:lang/:handle/upload",
-              "makerworld.com/:lang/:handle"
-            ]
-          }
-        ],
-        "location": "user-upload.ts",
-        "module": () => import('@/routes/makerworld/user-upload.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "MakerWorld",
-    "url": "makerworld.com",
-    "lang": "en"
-  },
-  "oceanengine": {
-    "routes": {
-      "/index/:keyword/toutiao": {
-        "path": "/index/:keyword/toutiao",
-        "categories": [
-          "other"
-        ],
-        "example": "/oceanengine/index/教材/toutiao",
-        "parameters": {
-          "keyword": "热点关键词"
-        },
-        "description": "爬取巨量算数近 6 个月的头条指数，解密后提取指数波峰当日的热门搜索关键词，生成为 RSS。可用于追踪新闻热点事件。",
-        "features": {
-          "requirePuppeteer": true,
-          "antiCrawler": true
-        },
-        "name": "头条指数波峰",
-        "maintainers": [
-          "Jkker"
-        ],
-        "location": "arithmetic-index-toutiao.ts",
-        "module": () => import('@/routes/oceanengine/arithmetic-index-toutiao.ts')
-      },
-      "/index/:keyword": {
-        "path": "/index/:keyword",
-        "categories": [
-          "other"
-        ],
-        "example": "/oceanengine/index/教材",
-        "parameters": {
-          "keyword": "热点关键词"
-        },
-        "description": "爬取巨量算数近 6 个月的抖音指数，解密后提取指数波峰当日的热门搜索关键词，生成为 RSS。可用于追踪新闻热点事件。",
-        "features": {
-          "requirePuppeteer": true,
-          "antiCrawler": true
-        },
-        "name": "抖音指数波峰",
-        "maintainers": [
-          "Jkker"
-        ],
-        "location": "arithmetic-index.tsx",
-        "module": () => import('@/routes/oceanengine/arithmetic-index.tsx')
-      }
-    },
-    "apiRoutes": {},
-    "name": "巨量算数 - 算数指数",
-    "url": "trendinsight.oceanengine.com",
-    "lang": "zh-CN"
-  },
-  "perplexity": {
-    "routes": {
-      "/blog": {
-        "path": "/blog",
-        "example": "/perplexity/blog",
-        "url": "www.perplexity.ai",
-        "categories": [
-          "blog"
-        ],
-        "parameters": {},
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": true,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "www.perplexity.ai/hub/blog"
-            ],
-            "target": "/blog"
-          }
-        ],
-        "name": "Blog",
-        "maintainers": [
-          "seeyangzhi"
-        ],
-        "description": "Perplexity Blog - Explore Perplexity's blog for articles, announcements, product updates, and tips to optimize your experience. Stay informed and make the most of Perplexity.",
-        "view": 5,
-        "location": "blog.ts",
-        "module": () => import('@/routes/perplexity/blog.ts')
-      },
-      "/changelog": {
-        "path": "/changelog",
-        "name": "Changelog",
-        "url": "www.perplexity.ai",
-        "maintainers": [
-          "xbot"
-        ],
-        "example": "/perplexity/changelog",
-        "description": "Subscribe to Perplexity changelog for latest updates and releases.",
-        "categories": [
-          "program-update"
-        ],
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": true,
-          "antiCrawler": false,
-          "supportRadar": true,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "www.perplexity.ai/changelog"
-            ],
-            "target": "/changelog"
-          }
-        ],
-        "view": 0,
-        "location": "changelog.ts",
-        "module": () => import('@/routes/perplexity/changelog.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "Perplexity",
-    "url": "www.perplexity.ai",
-    "description": "Perplexity - AI-powered search and discovery engine",
-    "lang": "en"
-  },
-  "picnob": {
-    "routes": {
-      "/user/:id/:type?": {
-        "path": "/user/:id/:type?",
-        "categories": [
-          "social-media"
-        ],
-        "example": "/picnob/user/xlisa_olivex",
-        "parameters": {
-          "id": "Instagram id",
-          "type": "Type of profile page (profile or tagged)"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": true,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "www.picnob.com/profile/:id"
-            ],
-            "target": "/user/:id"
-          },
-          {
-            "source": [
-              "www.picnob.com/profile/:id/tagged"
-            ],
-            "target": "/user/:id/tagged"
-          }
-        ],
-        "name": "User Profile - Picnob",
-        "maintainers": [
-          "TonyRL",
-          "micheal-death",
-          "AiraNadih",
-          "DIYgod",
-          "hyoban",
-          "Rongronggg9"
-        ],
-        "view": 2,
-        "location": "user.ts",
-        "module": () => import('@/routes/picnob/user.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "Instagram",
-    "url": "www.instagram.com",
-    "lang": "en"
-  },
-  "picnob.info": {
-    "routes": {
-      "/user/:id/:type?": {
-        "path": "/user/:id/:type?",
-        "categories": [
-          "social-media"
-        ],
-        "example": "/picnob.info/user/xlisa_olivex",
-        "parameters": {
-          "id": "Instagram id",
-          "type": {
-            "description": "Type of profile page",
-            "default": "posts",
-            "options": [
-              {
-                "label": "Posts",
-                "value": "posts"
-              }
-            ]
-          }
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": true,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "name": "User Profile - Picnob.info",
-        "maintainers": [
-          "TonyRL"
-        ],
-        "view": 2,
-        "url": "picnob.info",
-        "location": "user.ts",
-        "module": () => import('@/routes/picnob.info/user.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "Instagram",
-    "url": "www.instagram.com",
-    "lang": "en"
-  },
-  "researchgate": {
-    "routes": {
-      "/publications/:id": {
-        "path": "/publications/:id",
-        "categories": [
-          "study"
-        ],
-        "example": "/researchgate/publications/Somsak-Panha",
-        "parameters": {
-          "id": "Username, can be found in URL"
-        },
-        "features": {
-          "requirePuppeteer": true,
-          "antiCrawler": true
-        },
-        "radar": [
-          {
-            "source": [
-              "researchgate.net/profile/:id"
-            ],
-            "target": "/publications/:id"
-          }
-        ],
-        "name": "Publications",
-        "maintainers": [
-          "nczitzk"
-        ],
-        "location": "publications.ts",
-        "module": () => import('@/routes/researchgate/publications.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "ResearchGate",
-    "url": "researchgate.net",
-    "lang": "en"
-  },
-  "secshi": {
-    "routes": {
-      "/:category?": {
-        "path": "/:category?",
-        "categories": [
-          "multimedia"
-        ],
-        "example": "/secshi",
-        "parameters": {
-          "category": "分类，见下表，默认为 `1`"
-        },
-        "description": "| 电影 | 电视剧 | 动漫 | 综艺 | 短剧 | 网飞 |\n| ---- | ------ | ---- | ---- | ---- | ---- |\n| 1    | 2      | 3    | 4    | 5    | 30   |",
-        "features": {
-          "antiCrawler": true,
-          "requirePuppeteer": true
-        },
-        "name": "分类",
-        "maintainers": [
-          "8430177"
-        ],
-        "url": "www.secshi.com",
-        "location": "index.ts",
-        "module": () => import('@/routes/secshi/index.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "酷客影视",
-    "url": "www.secshi.com",
-    "categories": [
-      "multimedia"
-    ],
-    "lang": "zh-CN"
-  },
-  "spankbang": {
-    "routes": {
-      "/new_videos": {
-        "path": "/new_videos",
-        "categories": [
-          "multimedia"
-        ],
-        "example": "/spankbang/new_videos",
-        "name": "New Porn Videos",
-        "maintainers": [
-          "TonyRL"
-        ],
-        "features": {
-          "antiCrawler": true,
-          "requirePuppeteer": true,
-          "nsfw": true
-        },
-        "radar": [
-          {
-            "source": [
-              "spankbang.com/new_videos/",
-              "spankbang.com/"
-            ]
-          }
-        ],
-        "location": "new-videos.tsx",
-        "module": () => import('@/routes/spankbang/new-videos.tsx')
-      }
-    },
-    "apiRoutes": {},
-    "name": "SpankBang",
-    "url": "spankbang.com",
-    "lang": "en"
-  },
-  "thewirehindi": {
-    "routes": {
-      "/category/:category": {
-        "path": "/category/:category",
-        "categories": [
-          "new-media"
-        ],
-        "example": "/thewirehindi/category/bharat",
-        "parameters": {
-          "category": {
-            "description": "Category name",
-            "options": [
-              {
-                "value": "interview",
-                "label": "इंटरव्यू"
-              },
-              {
-                "value": "audio",
-                "label": "ऑडियो"
-              },
-              {
-                "value": "kala-sahitya",
-                "label": "कला-साहित्य"
-              },
-              {
-                "value": "campus",
-                "label": "कैंपस"
-              },
-              {
-                "value": "covid-19",
-                "label": "कोविड-19"
-              },
-              {
-                "value": "jan-ki-baat",
-                "label": "जन की बात"
-              },
-              {
-                "value": "duniya",
-                "label": "दुनिया"
-              },
-              {
-                "value": "north-east",
-                "label": "नॉर्थ ईस्ट"
-              },
-              {
-                "value": "prasangik",
-                "label": "प्रासंगिक"
-              },
-              {
-                "value": "bharat",
-                "label": "भारत"
-              },
-              {
-                "value": "media",
-                "label": "मीडिया"
-              },
-              {
-                "value": "media-bol",
-                "label": "मीडिया बोल"
-              },
-              {
-                "value": "rajneeti",
-                "label": "राजनीति"
-              },
-              {
-                "value": "vichar",
-                "label": "विचार"
-              },
-              {
-                "value": "vigyan",
-                "label": "विज्ञान"
-              },
-              {
-                "value": "vishesh",
-                "label": "विशेष"
-              },
-              {
-                "value": "video",
-                "label": "वीडियो"
-              },
-              {
-                "value": "samaj",
-                "label": "समाज"
-              },
-              {
-                "value": "ham-bhi-bharat",
-                "label": "हम भी भारत"
-              },
-              {
-                "value": "hamare-bare-mein",
-                "label": "हमारे बारे में"
-              }
-            ]
-          }
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "thewirehindi.com/category/:category"
-            ]
-          }
-        ],
-        "name": "Category",
-        "maintainers": [
-          "Rjnishant530"
-        ],
-        "url": "thewirehindi.com/",
-        "location": "category.ts",
-        "module": () => import('@/routes/thewirehindi/category.ts')
-      },
-      "/": {
-        "path": "/",
-        "categories": [
-          "new-media"
-        ],
-        "example": "/thewirehindi",
-        "parameters": {},
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "thewirehindi.com/"
-            ]
-          }
-        ],
-        "name": "Latest News",
-        "maintainers": [
-          "Rjnishant530"
-        ],
-        "url": "thewirehindi.com/",
-        "location": "index.ts",
-        "module": () => import('@/routes/thewirehindi/index.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "The Wire Hindi",
-    "url": "thewirehindi.com",
-    "lang": "hi"
-  },
-  "towardsdatascience": {
-    "routes": {
-      "/latest": {
-        "path": "/latest",
-        "categories": [
-          "blog"
-        ],
-        "example": "/towardsdatascience/latest",
-        "radar": [
-          {
-            "source": [
-              "towardsdatascience.com/"
-            ]
-          }
-        ],
-        "name": "Latest articles",
-        "maintainers": [
-          "mintyfrankie"
-        ],
-        "url": "towardsdatascience.com/latest",
-        "location": "latest.ts",
-        "module": () => import('@/routes/towardsdatascience/latest.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "Towards Data Science",
-    "url": "towardsdatascience.com",
-    "lang": "en"
-  },
-  "uchicago": {
-    "routes": {
-      "/journals/current/:journal": {
-        "path": "/journals/current/:journal",
-        "categories": [
-          "journal"
-        ],
-        "example": "/uchicago/journals/current/jpe",
-        "parameters": {
-          "journal": "Journal id, can be found in URL. [Browse journals by title](https://www.journals.uchicago.edu/action/showPublications)"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": true,
-          "antiCrawler": true,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "journals.uchicago.edu/toc/:journal/current",
-              "journals.uchicago.edu/journal/:journal"
-            ]
-          }
-        ],
-        "name": "Current Issue",
-        "maintainers": [
-          "TonyRL"
-        ],
-        "location": "current.ts",
-        "module": () => import('@/routes/uchicago/current.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "The University of Chicago Press: Journals",
-    "url": "journals.uchicago.edu",
-    "lang": "en"
-  },
-  "ups": {
-    "routes": {
-      "/track/:trackingNumber": {
-        "path": "/track/:trackingNumber",
-        "categories": [
-          "other"
-        ],
-        "example": "/ups/track/1Z78R6790470567520",
-        "parameters": {
-          "trackingNumber": "The UPS tracking number (e.g., 1Z78R6790470567520)."
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": true,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "name": "Tracking",
-        "maintainers": [
-          "Aquabet"
-        ],
-        "location": "track.ts",
-        "module": () => import('@/routes/ups/track.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "UPS",
-    "url": "ups.com",
-    "description": "United Parcel Service (UPS) updates, news, and tracking RSS feeds.",
-    "zh": {
-      "name": "UPS(联合包裹服务公司)",
-      "description": "联合包裹服务公司（UPS）的更新、新闻和追踪 RSS 源。"
-    }
-  },
-  "uptimerobot": {
-    "routes": {
-      "/rss/:id/:routeParams?": {
-        "path": "/rss/:id/:routeParams?",
-        "categories": [
-          "forecast"
-        ],
-        "example": "/uptimerobot/rss/u358785-e4323652448755805d668f1a66506f2f",
-        "parameters": {
-          "id": "the last part of your RSS URL (e.g. `u358785-e4323652448755805d668f1a66506f2f` for `https://rss.uptimerobot.com/u358785-e4323652448755805d668f1a66506f2f`)",
-          "routeParams": "extra parameters, see the table below"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "rss.uptimerobot.com/:id"
-            ],
-            "target": "/rss/:id"
-          }
-        ],
-        "name": "RSS",
-        "maintainers": [
-          "Rongronggg9"
-        ],
-        "description": "| Key    | Description                                                              | Accepts        | Defaults to |\n| ------ | ------------------------------------------------------------------------ | -------------- | ----------- |\n| showID | Show monitor ID (disabling it will also disable link for each RSS entry) | 0/1/true/false | true        |",
-        "location": "rss.tsx",
-        "module": () => import('@/routes/uptimerobot/rss.tsx')
-      }
-    },
-    "apiRoutes": {},
-    "name": "Uptime Robot",
-    "url": "uptimerobot.com",
-    "lang": "en"
-  },
-  "uraaka-joshi": {
-    "routes": {
-      "/:id": {
-        "path": "/:id",
-        "categories": [
-          "other"
-        ],
-        "example": "/uraaka-joshi/_rrwq",
-        "parameters": {
-          "id": "User ID"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": true,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false,
-          "nsfw": true
-        },
-        "radar": [
-          {
-            "source": [
-              "uraaka-joshi.com/:id",
-              "uraaka-joshi.com/user/:id"
-            ]
-          }
-        ],
-        "name": "User",
-        "maintainers": [
-          "SettingDust",
-          "Halcao"
-        ],
-        "url": "uraaka-joshi.com/",
-        "location": "uraaka-joshi-user.ts",
-        "module": () => import('@/routes/uraaka-joshi/uraaka-joshi-user.ts')
-      },
-      "/": {
-        "path": "/",
-        "categories": [
-          "other"
-        ],
-        "example": "/uraaka-joshi",
-        "radar": [
-          {
-            "source": [
-              "uraaka-joshi.com/"
-            ],
-            "target": ""
-          }
-        ],
-        "name": "Homepage",
-        "maintainers": [
-          "SettingDust",
-          "Halcao"
-        ],
-        "url": "uraaka-joshi.com/",
-        "features": {
-          "requirePuppeteer": true,
-          "nsfw": true
-        },
-        "location": "uraaka-joshi.ts",
-        "module": () => import('@/routes/uraaka-joshi/uraaka-joshi.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "裏垢女子まとめ",
-    "url": "uraaka-joshi.com",
-    "lang": "ja"
-  },
-  "webnovel": {
-    "routes": {
-      "/ranking/:type?": {
-        "path": "/ranking/:type?",
-        "categories": [
-          "reading"
-        ],
-        "example": "/webnovel/ranking",
-        "parameters": {
-          "type": {
-            "description": "Novel ranking type.",
-            "default": "power",
-            "options": [
-              {
-                "value": "power",
-                "label": "power"
-              },
-              {
-                "value": "trending",
-                "label": "trending"
-              },
-              {
-                "value": "collect",
-                "label": "collect"
-              },
-              {
-                "value": "popular",
-                "label": "popular"
-              },
-              {
-                "value": "update",
-                "label": "update"
-              },
-              {
-                "value": "active",
-                "label": "active"
-              },
-              {
-                "value": "fandom",
-                "label": "fandom"
-              }
-            ]
-          }
-        },
-        "name": "Novel rankings",
-        "maintainers": [
-          "DIYgod"
-        ],
-        "radar": [
-          {
-            "source": [
-              "webnovel.com/ranking"
-            ],
-            "target": "/ranking"
-          }
-        ],
-        "features": {
-          "requirePuppeteer": true,
-          "antiCrawler": true
-        },
-        "location": "ranking.tsx",
-        "module": () => import('@/routes/webnovel/ranking.tsx')
-      }
-    },
-    "apiRoutes": {},
-    "name": "WebNovel",
-    "url": "webnovel.com",
-    "lang": "en"
-  },
-  "weekendhk": {
-    "routes": {
-      "/": {
-        "path": "/",
-        "example": "/weekendhk",
-        "radar": [
-          {
-            "source": [
-              "weekendhk.com/"
-            ]
-          }
-        ],
-        "name": "最新文章",
-        "maintainers": [
-          "TonyRL"
-        ],
-        "url": "weekendhk.com/",
-        "location": "posts.ts",
-        "module": () => import('@/routes/weekendhk/posts.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "新假期周刊",
-    "url": "weekendhk.com",
-    "lang": "zh-HK"
-  },
   "005": {
     "routes": {
       "/:category?": {
@@ -3147,7 +1031,7 @@ export default {
         "maintainers": [
           "TonyRL"
         ],
-        "description": "| 最新线报 | 实测活动 | 优惠券 |\n| -------- | -------- | ------ |\n| 1        | 2        | 3      |",
+        "description": "| 最新线报 | 优惠券 |\n| -------- | ------ |\n| 1        | 3      |",
         "location": "index.ts",
         "module": () => import('@/routes/0818tuan/index.ts')
       }
@@ -4292,7 +2176,7 @@ export default {
         "parameters": {
           "name": "频道名称，默认为热点，可在对应分类页 URL 中找到"
         },
-        "description": "::: tip\n若订阅 [热点](https://m.21jingji.com/#/)，请将 `热点` 作为 `name` 参数填入，此时目标路由为 [`/21caijing/channel/热点`](https://rsshub.app/21caijing/channel/热点)。\n\n若订阅 [投资通 - 盘前情报](https://m.21jingji.com/#/channel/investment)，请将 `投资通/盘前情报` 作为 `name` 参数填入，此时目标路由为 [`/21caijing/channel/投资通/盘前情报`](https://rsshub.app/21caijing/channel/投资通/盘前情报)。\n:::\n\n<details>\n<summary>更多分类</summary>\n\n#### [热点](https://m.21jingji.com/#/)\n\n#### [投资通](https://m.21jingji.com/#/channel/investment)\n\n| [推荐](https://m.21jingji.com/#/channel/investment)               | [盘前情报](https://m.21jingji.com/#/channel/premkt)                       | [公司洞察](https://m.21jingji.com/#/channel/gsdc)                         | [南财研选](https://m.21jingji.com/#/channel/ncyx)                         | [龙虎榜](https://m.21jingji.com/#/channel/lhb)                        | [公告精选](https://m.21jingji.com/#/channel/notice)                       | [牛熊透视](https://m.21jingji.com/#/channel/bullbear)                     | [一周前瞻](https://m.21jingji.com/#/channel/dailyfx)                      | [财经日历](https://m.21jingji.com/#/)                                     | [风口掘金](https://m.21jingji.com/#/channel/windgap)                      | [实时解盘](https://m.21jingji.com/#/channel/marketanalysis)               | [调研内参](https://m.21jingji.com/#/channel/research)                     | [趋势前瞻](https://m.21jingji.com/#/channel/tendency)                     | [硬核选基](https://m.21jingji.com/#/channel/yhxj)                         | [3 分钟理财](https://m.21jingji.com/#/channel/sfzlc)                         | [AI 智讯](https://m.21jingji.com/#/channel/aizx)                       | [北向资金](https://m.21jingji.com/#/channel/northmoney)                   |\n| ----------------------------------------------------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------------- | --------------------------------------------------------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------------- | ---------------------------------------------------------------------------- | ---------------------------------------------------------------------- | ------------------------------------------------------------------------- |\n| [投资通 / 推荐](https://rsshub.app/21caijing/channel/投资通/推荐) | [投资通 / 盘前情报](https://rsshub.app/21caijing/channel/投资通/盘前情报) | [投资通 / 公司洞察](https://rsshub.app/21caijing/channel/投资通/公司洞察) | [投资通 / 南财研选](https://rsshub.app/21caijing/channel/投资通/南财研选) | [投资通 / 龙虎榜](https://rsshub.app/21caijing/channel/投资通/龙虎榜) | [投资通 / 公告精选](https://rsshub.app/21caijing/channel/投资通/公告精选) | [投资通 / 牛熊透视](https://rsshub.app/21caijing/channel/投资通/牛熊透视) | [投资通 / 一周前瞻](https://rsshub.app/21caijing/channel/投资通/一周前瞻) | [投资通 / 财经日历](https://rsshub.app/21caijing/channel/投资通/财经日历) | [投资通 / 风口掘金](https://rsshub.app/21caijing/channel/投资通/风口掘金) | [投资通 / 实时解盘](https://rsshub.app/21caijing/channel/投资通/实时解盘) | [投资通 / 调研内参](https://rsshub.app/21caijing/channel/投资通/调研内参) | [投资通 / 趋势前瞻](https://rsshub.app/21caijing/channel/投资通/趋势前瞻) | [投资通 / 硬核选基](https://rsshub.app/21caijing/channel/投资通/硬核选基) | [投资通 / 3 分钟理财](https://rsshub.app/21caijing/channel/投资通/3分钟理财) | [投资通 / AI 智讯](https://rsshub.app/21caijing/channel/投资通/AI智讯) | [投资通 / 北向资金](https://rsshub.app/21caijing/channel/投资通/北向资金) |\n\n#### [金融](https://m.21jingji.com/#/channel/finance)\n\n| [动态](https://m.21jingji.com/#/channel/finance)              | [最保险](https://m.21jingji.com/#/channel/Insurance)              | [资管](https://m.21jingji.com/#/channel/21zg)                 | [数字金融](https://m.21jingji.com/#/channel/szjr)                     | [私人银行](https://m.21jingji.com/#/channel/sryh)                     | [普惠](https://m.21jingji.com/#/channel/puhui)                | [观债](https://m.21jingji.com/#/channel/21gz)                 | [金融研究](https://m.21jingji.com/#/channel/jryj)                     | [投教基地](https://m.21jingji.com/#/channel/tjjd)                     | [银行](https://m.21jingji.com/#/channel/bank)                 | [非银金融](https://m.21jingji.com/#/channel/nonbank)                  | [金融人事](https://m.21jingji.com/#/channel/jrrs)                     |\n| ------------------------------------------------------------- | ----------------------------------------------------------------- | ------------------------------------------------------------- | --------------------------------------------------------------------- | --------------------------------------------------------------------- | ------------------------------------------------------------- | ------------------------------------------------------------- | --------------------------------------------------------------------- | --------------------------------------------------------------------- | ------------------------------------------------------------- | --------------------------------------------------------------------- | --------------------------------------------------------------------- |\n| [金融 / 动态](https://rsshub.app/21caijing/channel/金融/动态) | [金融 / 最保险](https://rsshub.app/21caijing/channel/金融/最保险) | [金融 / 资管](https://rsshub.app/21caijing/channel/金融/资管) | [金融 / 数字金融](https://rsshub.app/21caijing/channel/金融/数字金融) | [金融 / 私人银行](https://rsshub.app/21caijing/channel/金融/私人银行) | [金融 / 普惠](https://rsshub.app/21caijing/channel/金融/普惠) | [金融 / 观债](https://rsshub.app/21caijing/channel/金融/观债) | [金融 / 金融研究](https://rsshub.app/21caijing/channel/金融/金融研究) | [金融 / 投教基地](https://rsshub.app/21caijing/channel/金融/投教基地) | [金融 / 银行](https://rsshub.app/21caijing/channel/金融/银行) | [金融 / 非银金融](https://rsshub.app/21caijing/channel/金融/非银金融) | [金融 / 金融人事](https://rsshub.app/21caijing/channel/金融/金融人事) |\n\n#### [宏观](https://m.21jingji.com/#/channel/politics)\n\n#### [学习经济](https://m.21jingji.com/#/jujiao/xxjjIndexV3)\n\n| [经济思想](https://m.21jingji.com/#/https://m.21jingji.com/news/xxjj)         | [学习经济卡片](https://m.21jingji.com/#/channel/mrjj)                                 | [高质量发展](https://m.21jingji.com/#/channel/gzlfz)                              | [经济政策](https://m.21jingji.com/#/channel/jjzc)                             | [广东在行动](https://m.21jingji.com/#/channel/gdzxd)                              | [数说经济](https://m.21jingji.com/#/channel/ssjj)                             | [学习视频](https://m.21jingji.com/#/channel/xxsp)                             | [学习党史](https://m.21jingji.com/#/)                                         |\n| ----------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | --------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |\n| [学习经济 / 经济思想](https://rsshub.app/21caijing/channel/学习经济/经济思想) | [学习经济 / 学习经济卡片](https://rsshub.app/21caijing/channel/学习经济/学习经济卡片) | [学习经济 / 高质量发展](https://rsshub.app/21caijing/channel/学习经济/高质量发展) | [学习经济 / 经济政策](https://rsshub.app/21caijing/channel/学习经济/经济政策) | [学习经济 / 广东在行动](https://rsshub.app/21caijing/channel/学习经济/广东在行动) | [学习经济 / 数说经济](https://rsshub.app/21caijing/channel/学习经济/数说经济) | [学习经济 / 学习视频](https://rsshub.app/21caijing/channel/学习经济/学习视频) | [学习经济 / 学习党史](https://rsshub.app/21caijing/channel/学习经济/学习党史) |\n\n#### [大湾区](https://m.21jingji.com/#/channel/GHM_GreaterBay)\n\n| [动态](https://m.21jingji.com/#/channel/GHM_GreaterBay)           | [湾区金融](https://m.21jingji.com/#/channel/wqjr)                         | [大湾区直播室](https://m.21jingji.com/#/channel/dwqzbs)                           | [高成长企业](https://m.21jingji.com/#/channel/gczqy)                          | [产业地理](https://m.21jingji.com/#/channel/cydl)                         | [数智湾区](https://m.21jingji.com/#/channel/szwq)                         | [湾区金融大咖会](https://m.21jingji.com/#/channel/wqjrdkh)                            | [“港” 创科 25 人](https://m.21jingji.com/#/channel/gck)                             | [湾区论坛](https://m.21jingji.com/#/channel/wqlt)                         |\n| ----------------------------------------------------------------- | ------------------------------------------------------------------------- | --------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |\n| [大湾区 / 动态](https://rsshub.app/21caijing/channel/大湾区/动态) | [大湾区 / 湾区金融](https://rsshub.app/21caijing/channel/大湾区/湾区金融) | [大湾区 / 大湾区直播室](https://rsshub.app/21caijing/channel/大湾区/大湾区直播室) | [大湾区 / 高成长企业](https://rsshub.app/21caijing/channel/大湾区/高成长企业) | [大湾区 / 产业地理](https://rsshub.app/21caijing/channel/大湾区/产业地理) | [大湾区 / 数智湾区](https://rsshub.app/21caijing/channel/大湾区/数智湾区) | [大湾区 / 湾区金融大咖会](https://rsshub.app/21caijing/channel/大湾区/湾区金融大咖会) | [大湾区 /“港” 创科 25 人](https://rsshub.app/21caijing/channel/大湾区/“港”创科25人) | [大湾区 / 湾区论坛](https://rsshub.app/21caijing/channel/大湾区/湾区论坛) |\n\n#### [证券](https://m.21jingji.com/#/channel/capital)\n\n| [动态](https://m.21jingji.com/#/channel/capital)              | [赢基金](https://m.21jingji.com/#/channel/funds)                  | [券业观察](https://m.21jingji.com/#/channel/securities)               | [期市一线](https://m.21jingji.com/#/channel/qsyx)                     | [ETF](https://m.21jingji.com/#/channel/govern)              |\n| ------------------------------------------------------------- | ----------------------------------------------------------------- | --------------------------------------------------------------------- | --------------------------------------------------------------------- | ----------------------------------------------------------- |\n| [证券 / 动态](https://rsshub.app/21caijing/channel/证券/动态) | [证券 / 赢基金](https://rsshub.app/21caijing/channel/证券/赢基金) | [证券 / 券业观察](https://rsshub.app/21caijing/channel/证券/券业观察) | [证券 / 期市一线](https://rsshub.app/21caijing/channel/证券/期市一线) | [证券 / ETF](https://rsshub.app/21caijing/channel/证券/ETF) |\n\n#### [汽车](https://m.21jingji.com/#/channel/auto)\n\n| [热闻](https://m.21jingji.com/#/channel/autofocus)            | [新汽车](https://m.21jingji.com/#/channel/newauto)                | [车访间](https://m.21jingji.com/#/channel/autointerview)          | [财说车](https://m.21jingji.com/#/channel/autofortune)            | [汽车人](https://m.21jingji.com/#/channel/autopeople)             | [汽车商业地理](https://m.21jingji.com/#/channel/autogeo)                      | [汽车金融](https://m.21jingji.com/#/channel/autofinance)              | [行业报告](https://m.21jingji.com/#/channel/autoreport)               | [聚焦](https://m.21jingji.com/#/channel/autospotlight)        |\n| ------------------------------------------------------------- | ----------------------------------------------------------------- | ----------------------------------------------------------------- | ----------------------------------------------------------------- | ----------------------------------------------------------------- | ----------------------------------------------------------------------------- | --------------------------------------------------------------------- | --------------------------------------------------------------------- | ------------------------------------------------------------- |\n| [汽车 / 热闻](https://rsshub.app/21caijing/channel/汽车/热闻) | [汽车 / 新汽车](https://rsshub.app/21caijing/channel/汽车/新汽车) | [汽车 / 车访间](https://rsshub.app/21caijing/channel/汽车/车访间) | [汽车 / 财说车](https://rsshub.app/21caijing/channel/汽车/财说车) | [汽车 / 汽车人](https://rsshub.app/21caijing/channel/汽车/汽车人) | [汽车 / 汽车商业地理](https://rsshub.app/21caijing/channel/汽车/汽车商业地理) | [汽车 / 汽车金融](https://rsshub.app/21caijing/channel/汽车/汽车金融) | [汽车 / 行业报告](https://rsshub.app/21caijing/channel/汽车/行业报告) | [汽车 / 聚焦](https://rsshub.app/21caijing/channel/汽车/聚焦) |\n\n#### [观点](https://m.21jingji.com/#/channel/opinion)\n\n#### [新健康](https://m.21jingji.com/#/channel/healthnews)\n\n| [动态](https://m.21jingji.com/#/channel/healthdt)                 | [21 健讯 Daily](https://m.21jingji.com/#/channel/healthinfo)                      | [21CC](https://m.21jingji.com/#/channel/21cc)                     | [21 健谈](https://m.21jingji.com/#/channel/healthtalk)                 | [名医说](https://m.21jingji.com/#/channel/doctorssay)                 | [数字医疗](https://m.21jingji.com/#/channel/digitalhealth)                | [21H 院长对话](https://m.21jingji.com/#/channel/talkwithdean)                    | [医健 IPO 解码](https://m.21jingji.com/#/channel/medicalIPO)                      | [研究报告](https://m.21jingji.com/#/channel/yjbg)                         | [21 科普](https://m.21jingji.com/#/channel/healthkp)                   |\n| ----------------------------------------------------------------- | --------------------------------------------------------------------------------- | ----------------------------------------------------------------- | ---------------------------------------------------------------------- | --------------------------------------------------------------------- | ------------------------------------------------------------------------- | -------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- | ------------------------------------------------------------------------- | ---------------------------------------------------------------------- |\n| [新健康 / 动态](https://rsshub.app/21caijing/channel/新健康/动态) | [新健康 / 21 健讯 Daily](https://rsshub.app/21caijing/channel/新健康/21健讯Daily) | [新健康 / 21CC](https://rsshub.app/21caijing/channel/新健康/21CC) | [新健康 / 21 健谈](https://rsshub.app/21caijing/channel/新健康/21健谈) | [新健康 / 名医说](https://rsshub.app/21caijing/channel/新健康/名医说) | [新健康 / 数字医疗](https://rsshub.app/21caijing/channel/新健康/数字医疗) | [新健康 / 21H 院长对话](https://rsshub.app/21caijing/channel/新健康/21H院长对话) | [新健康 / 医健 IPO 解码](https://rsshub.app/21caijing/channel/新健康/医健IPO解码) | [新健康 / 研究报告](https://rsshub.app/21caijing/channel/新健康/研究报告) | [新健康 / 21 科普](https://rsshub.app/21caijing/channel/新健康/21科普) |\n\n#### [ESG](https://m.21jingji.com/#/channel/esg)\n\n| [ESG 发布厅](https://m.21jingji.com/#/channel/esg)                   | [绿色公司](https://m.21jingji.com/#/channel/lsgs)                   | [绿色金融](https://m.21jingji.com/#/channel/lsjr)                   | [净零碳城市](https://m.21jingji.com/#/channel/jltcs)                    | [碳市场](https://m.21jingji.com/#/channel/)                     | [生物多样性](https://m.21jingji.com/#/channel/swdyx)                    | [行业周报](https://m.21jingji.com/#/channel/hyzb)                   | [研究报告](https://m.21jingji.com/#/)                               |\n| -------------------------------------------------------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------- | ----------------------------------------------------------------------- | --------------------------------------------------------------- | ----------------------------------------------------------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------- |\n| [ESG/ESG 发布厅](https://rsshub.app/21caijing/channel/ESG/ESG发布厅) | [ESG / 绿色公司](https://rsshub.app/21caijing/channel/ESG/绿色公司) | [ESG / 绿色金融](https://rsshub.app/21caijing/channel/ESG/绿色金融) | [ESG / 净零碳城市](https://rsshub.app/21caijing/channel/ESG/净零碳城市) | [ESG / 碳市场](https://rsshub.app/21caijing/channel/ESG/碳市场) | [ESG / 生物多样性](https://rsshub.app/21caijing/channel/ESG/生物多样性) | [ESG / 行业周报](https://rsshub.app/21caijing/channel/ESG/行业周报) | [ESG / 研究报告](https://rsshub.app/21caijing/channel/ESG/研究报告) |\n\n#### [全球市场](https://m.21jingji.com/#/channel/global)\n\n| [动态](https://m.21jingji.com/#/channel/global)                       | [全球财经连线](https://m.21jingji.com/#/channel/globaleconomics)                      | [直击华尔街](https://m.21jingji.com/#/channel/wallstreet)                         | [百家跨国公司看中国](https://m.21jingji.com/#/channel/mnc)                                        | [全球央行观察](https://m.21jingji.com/#/channel/globalcentralbanks)                   | [全球能源观察](https://m.21jingji.com/#/channel/globalenergy)                         | [美股一线](https://m.21jingji.com/#/channel/USstock)                          | [港股一线](https://m.21jingji.com/#/channel/HKstock)                          | [全球金融观察](https://m.21jingji.com/#/channel/globalfinance)                        | [联合国现场](https://m.21jingji.com/#/channel/unitednations)                      | [全球央行月报](https://m.21jingji.com/#/channel/centralbankreport)                    | [全球商品观察](https://m.21jingji.com/#/channel/globalcommodities)                    |\n| --------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |\n| [全球市场 / 动态](https://rsshub.app/21caijing/channel/全球市场/动态) | [全球市场 / 全球财经连线](https://rsshub.app/21caijing/channel/全球市场/全球财经连线) | [全球市场 / 直击华尔街](https://rsshub.app/21caijing/channel/全球市场/直击华尔街) | [全球市场 / 百家跨国公司看中国](https://rsshub.app/21caijing/channel/全球市场/百家跨国公司看中国) | [全球市场 / 全球央行观察](https://rsshub.app/21caijing/channel/全球市场/全球央行观察) | [全球市场 / 全球能源观察](https://rsshub.app/21caijing/channel/全球市场/全球能源观察) | [全球市场 / 美股一线](https://rsshub.app/21caijing/channel/全球市场/美股一线) | [全球市场 / 港股一线](https://rsshub.app/21caijing/channel/全球市场/港股一线) | [全球市场 / 全球金融观察](https://rsshub.app/21caijing/channel/全球市场/全球金融观察) | [全球市场 / 联合国现场](https://rsshub.app/21caijing/channel/全球市场/联合国现场) | [全球市场 / 全球央行月报](https://rsshub.app/21caijing/channel/全球市场/全球央行月报) | [全球市场 / 全球商品观察](https://rsshub.app/21caijing/channel/全球市场/全球商品观察) |\n\n#### [一带一路](https://m.21jingji.com/#/channel/BandR)\n\n#### [数读](https://m.21jingji.com/#/channel/readnumber)\n\n#### [理财通](https://m.21jingji.com/#/channel/financing)\n\n| [动态](https://m.21jingji.com/#/channel/licaidongtai)             | [数据库](https://m.21jingji.com/#/channel/sjk)                        | [研报](https://m.21jingji.com/#/channel/yanbao)                   | [投教](https://m.21jingji.com/#/channel/tj)                       | [政策](https://m.21jingji.com/#/channel/zhengce)                  | [固收 +](https://m.21jingji.com/#/channel/gushou)                    | [纯固收](https://m.21jingji.com/#/channel/chungushou)                 | [现金](https://m.21jingji.com/#/channel/xianjin)                  | [混合](https://m.21jingji.com/#/channel/hunhe)                    | [权益](https://m.21jingji.com/#/channel/quanyi)                   |\n| ----------------------------------------------------------------- | --------------------------------------------------------------------- | ----------------------------------------------------------------- | ----------------------------------------------------------------- | ----------------------------------------------------------------- | -------------------------------------------------------------------- | --------------------------------------------------------------------- | ----------------------------------------------------------------- | ----------------------------------------------------------------- | ----------------------------------------------------------------- |\n| [理财通 / 动态](https://rsshub.app/21caijing/channel/理财通/动态) | [理财通 / 数据库](https://rsshub.app/21caijing/channel/理财通/数据库) | [理财通 / 研报](https://rsshub.app/21caijing/channel/理财通/研报) | [理财通 / 投教](https://rsshub.app/21caijing/channel/理财通/投教) | [理财通 / 政策](https://rsshub.app/21caijing/channel/理财通/政策) | [理财通 / 固收 +](https://rsshub.app/21caijing/channel/理财通/固收+) | [理财通 / 纯固收](https://rsshub.app/21caijing/channel/理财通/纯固收) | [理财通 / 现金](https://rsshub.app/21caijing/channel/理财通/现金) | [理财通 / 混合](https://rsshub.app/21caijing/channel/理财通/混合) | [理财通 / 权益](https://rsshub.app/21caijing/channel/理财通/权益) |\n\n#### [直播](https://m.21jingji.com/#/channel/live)\n\n#### [长三角](https://m.21jingji.com/#/channel/yangtzeriverdelta)\n\n#### [论坛活动](https://m.21jingji.com/#/channel/market)\n\n#### [创投](https://m.21jingji.com/#/channel/entrepreneur)\n\n#### [投教](https://m.21jingji.com/#/channel/tjzjy)\n\n| [动态](https://m.21jingji.com/#/channel/tjzjy)                | [投教知识](https://m.21jingji.com/#/channel/tjzs)                     | [公益活动](https://m.21jingji.com/#/channel/gyhd)                     |\n| ------------------------------------------------------------- | --------------------------------------------------------------------- | --------------------------------------------------------------------- |\n| [投教 / 动态](https://rsshub.app/21caijing/channel/投教/动态) | [投教 / 投教知识](https://rsshub.app/21caijing/channel/投教/投教知识) | [投教 / 公益活动](https://rsshub.app/21caijing/channel/投教/公益活动) |\n\n#### [海洋经济](https://m.21jingji.com/#/channel/oceaneconomy)\n\n#### [数字合规](https://m.21jingji.com/#/channel/compliance)\n\n#### [公司](https://m.21jingji.com/#/channel/company)\n\n| [动态](https://m.21jingji.com/#/channel/company)              | [电子通信](https://m.21jingji.com/#/channel/electrocommunication)     | [互联网](https://m.21jingji.com/#/channel/internet)               | [高端制造](https://m.21jingji.com/#/channel/highend)                  | [新能源](https://m.21jingji.com/#/channel/newenergy)              | [消费](https://m.21jingji.com/#/channel/consumption)          | [地产基建](https://m.21jingji.com/#/channel/infrastructure)           | [IPO](https://m.21jingji.com/#/channel/IPO)                 | [文旅](https://m.21jingji.com/#/channel/culturetravel)        |\n| ------------------------------------------------------------- | --------------------------------------------------------------------- | ----------------------------------------------------------------- | --------------------------------------------------------------------- | ----------------------------------------------------------------- | ------------------------------------------------------------- | --------------------------------------------------------------------- | ----------------------------------------------------------- | ------------------------------------------------------------- |\n| [公司 / 动态](https://rsshub.app/21caijing/channel/公司/动态) | [公司 / 电子通信](https://rsshub.app/21caijing/channel/公司/电子通信) | [公司 / 互联网](https://rsshub.app/21caijing/channel/公司/互联网) | [公司 / 高端制造](https://rsshub.app/21caijing/channel/公司/高端制造) | [公司 / 新能源](https://rsshub.app/21caijing/channel/公司/新能源) | [公司 / 消费](https://rsshub.app/21caijing/channel/公司/消费) | [公司 / 地产基建](https://rsshub.app/21caijing/channel/公司/地产基建) | [公司 / IPO](https://rsshub.app/21caijing/channel/公司/IPO) | [公司 / 文旅](https://rsshub.app/21caijing/channel/公司/文旅) |\n\n#### [人文](https://m.21jingji.com/#/channel/life)\n\n#### [SFC Global](https://m.21jingji.com/#/channel/SFCGlobal)\n\n| [News](https://m.21jingji.com/#/channel/SFCGlobal)                          | \\[SFC Markets and Finance]\\(<https://m.21jingji.com/#/channel/> SFCMarketsandFinance)                             | \\[SFC Market Talk]\\(<https://m.21jingji.com/#/channel/> SFCMarketTalk)                            | [CBN](https://m.21jingji.com/#/channel/CBN)                               | [Multinationals on China](https://m.21jingji.com/#/channel/MultinationalsonChina)                                 | [Companies in the GBA](https://m.21jingji.com/#/channel/CompaniesintheGBA)                                  |\n| --------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |\n| \\[SFC Global/News]\\(<https://rsshub.app/21caijing/channel/SFC> Global/News) | \\[SFC Global/SFC Markets and Finance]\\(<https://rsshub.app/21caijing/channel/SFC> Global/SFC Markets and Finance) | \\[SFC Global/SFC Market Talk]\\(<https://rsshub.app/21caijing/channel/SFC> Global/SFC Market Talk) | \\[SFC Global/CBN]\\(<https://rsshub.app/21caijing/channel/SFC> Global/CBN) | \\[SFC Global/Multinationals on China]\\(<https://rsshub.app/21caijing/channel/SFC> Global/Multinationals on China) | \\[SFC Global/Companies in the GBA]\\(<https://rsshub.app/21caijing/channel/SFC> Global/Companies in the GBA) |\n\n#### [南方财经报道](https://m.21jingji.com/#/channel/nfcjbd)\n\n#### [链上预制菜](https://m.21jingji.com/#/channel/precookedfood)\n\n| [动态](https://m.21jingji.com/#/channel/precookedfood)                    | [活动](https://m.21jingji.com/#/channel/foodevent)                        | [报道](https://m.21jingji.com/#/channel/foodnews)                         | [智库 / 课题](https://m.21jingji.com/#/channel/foodtopic)                             | [数据 / 创新案例](https://m.21jingji.com/#/channel/foodcase)                                  | [链接平台](https://m.21jingji.com/#/channel/foodlink)                             |\n| ------------------------------------------------------------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |\n| [链上预制菜 / 动态](https://rsshub.app/21caijing/channel/链上预制菜/动态) | [链上预制菜 / 活动](https://rsshub.app/21caijing/channel/链上预制菜/活动) | [链上预制菜 / 报道](https://rsshub.app/21caijing/channel/链上预制菜/报道) | [链上预制菜 / 智库 / 课题](https://rsshub.app/21caijing/channel/链上预制菜/智库/课题) | [链上预制菜 / 数据 / 创新案例](https://rsshub.app/21caijing/channel/链上预制菜/数据/创新案例) | [链上预制菜 / 链接平台](https://rsshub.app/21caijing/channel/链上预制菜/链接平台) |\n\n</details>",
+        "description": "::: tip\n若订阅 [热点](https://m.21jingji.com/#/)，请将 `热点` 作为 `name` 参数填入，此时目标路由为 [`/21caijing/channel/热点`](https://rsshub.app/21caijing/channel/热点)。\n\n若订阅 [金融 - 银行](https://m.21jingji.com/#/channel/finance)，请将 `金融/银行` 作为 `name` 参数填入，此时目标路由为 [`/21caijing/channel/金融/银行`](https://rsshub.app/21caijing/channel/金融/银行)。\n:::\n\n| 频道                                                  | 子频道                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |\n| ----------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |\n| [热点](https://rsshub.app/21caijing/channel/热点)     |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |\n| 学习                                                  | [学习 / 快学经济](https://rsshub.app/21caijing/channel/学习/快学经济)、[学习 / 政策动向](https://rsshub.app/21caijing/channel/学习/政策动向)、[学习 / 广东行动](https://rsshub.app/21caijing/channel/学习/广东行动)、[学习 / 经济名场面](https://rsshub.app/21caijing/channel/学习/经济名场面)                                                                                                                                                                                         |\n| [宏观](https://rsshub.app/21caijing/channel/宏观)     | [宏观 / 动态](https://rsshub.app/21caijing/channel/宏观/动态)、[宏观 / 政声](https://rsshub.app/21caijing/channel/宏观/政声)、[宏观 / 观察](https://rsshub.app/21caijing/channel/宏观/观察)                                                                                                                                                                                                                                                                                            |\n| [金融](https://rsshub.app/21caijing/channel/金融)     | [金融 / 动态](https://rsshub.app/21caijing/channel/金融/动态)、[金融 / 银行](https://rsshub.app/21caijing/channel/金融/银行)、[金融 / 资管](https://rsshub.app/21caijing/channel/金融/资管)                                                                                                                                                                                                                                                                                            |\n| [证券](https://rsshub.app/21caijing/channel/证券)     | [证券 / 动态](https://rsshub.app/21caijing/channel/证券/动态)、[证券 / 监管](https://rsshub.app/21caijing/channel/证券/监管)、[证券 / 基金](https://rsshub.app/21caijing/channel/证券/基金)、[证券 / 券商](https://rsshub.app/21caijing/channel/证券/券商)                                                                                                                                                                                                                             |\n| [公司](https://rsshub.app/21caijing/channel/公司)     | [公司 / 动态](https://rsshub.app/21caijing/channel/公司/动态)、[公司 / 科技](https://rsshub.app/21caijing/channel/公司/科技)、[公司 / 消费](https://rsshub.app/21caijing/channel/公司/消费)、[公司 / 汽车](https://rsshub.app/21caijing/channel/公司/汽车)、[公司 / 医药](https://rsshub.app/21caijing/channel/公司/医药)                                                                                                                                                              |\n| [粤港澳](https://rsshub.app/21caijing/channel/粤港澳) |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |\n| [全球](https://rsshub.app/21caijing/channel/全球)     |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |\n| [评论](https://rsshub.app/21caijing/channel/评论)     | [评论 / 动态](https://rsshub.app/21caijing/channel/评论/动态)、[评论 / 21 评论](https://rsshub.app/21caijing/channel/评论/21评论)、[评论 / 财经早察](https://rsshub.app/21caijing/channel/评论/财经早察)、[评论 / 南财快评](https://rsshub.app/21caijing/channel/评论/南财快评)、[评论 / 21 专栏](https://rsshub.app/21caijing/channel/评论/21专栏)、[评论 / 21 专访](https://rsshub.app/21caijing/channel/评论/21专访)、[评论 / 人文](https://rsshub.app/21caijing/channel/评论/人文) |\n| [直播](https://rsshub.app/21caijing/channel/直播)     |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |",
         "categories": [
           "finance"
         ],
@@ -4314,130 +2198,60 @@ export default {
             "target": "/channel/热点"
           },
           {
-            "title": "投资通",
+            "title": "学习/快学经济",
             "source": [
-              "m.21jingji.com/#/channel/investment"
+              "m.21jingji.com/#/jujiao/xxjjIndexV3"
             ],
-            "target": "/channel/投资通"
+            "target": "/channel/学习/快学经济"
           },
           {
-            "title": "投资通/推荐",
+            "title": "学习/政策动向",
             "source": [
-              "m.21jingji.com/#/channel/investment"
+              "m.21jingji.com/#/jujiao/xxjjIndexV3"
             ],
-            "target": "/channel/投资通/推荐"
+            "target": "/channel/学习/政策动向"
           },
           {
-            "title": "投资通/盘前情报",
+            "title": "学习/广东行动",
             "source": [
-              "m.21jingji.com/#/channel/investment"
+              "m.21jingji.com/#/jujiao/xxjjIndexV3"
             ],
-            "target": "/channel/投资通/盘前情报"
+            "target": "/channel/学习/广东行动"
           },
           {
-            "title": "投资通/公司洞察",
+            "title": "学习/经济名场面",
             "source": [
-              "m.21jingji.com/#/channel/investment"
+              "m.21jingji.com/#/jujiao/xxjjIndexV3"
             ],
-            "target": "/channel/投资通/公司洞察"
+            "target": "/channel/学习/经济名场面"
           },
           {
-            "title": "投资通/南财研选",
+            "title": "宏观",
             "source": [
-              "m.21jingji.com/#/channel/investment"
+              "m.21jingji.com/#/channel/politics"
             ],
-            "target": "/channel/投资通/南财研选"
+            "target": "/channel/宏观"
           },
           {
-            "title": "投资通/龙虎榜",
+            "title": "宏观/动态",
             "source": [
-              "m.21jingji.com/#/channel/investment"
+              "m.21jingji.com/#/channel/politics"
             ],
-            "target": "/channel/投资通/龙虎榜"
+            "target": "/channel/宏观/动态"
           },
           {
-            "title": "投资通/公告精选",
+            "title": "宏观/政声",
             "source": [
-              "m.21jingji.com/#/channel/investment"
+              "m.21jingji.com/#/channel/politics"
             ],
-            "target": "/channel/投资通/公告精选"
+            "target": "/channel/宏观/政声"
           },
           {
-            "title": "投资通/牛熊透视",
+            "title": "宏观/观察",
             "source": [
-              "m.21jingji.com/#/channel/investment"
+              "m.21jingji.com/#/channel/politics"
             ],
-            "target": "/channel/投资通/牛熊透视"
-          },
-          {
-            "title": "投资通/一周前瞻",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/投资通/一周前瞻"
-          },
-          {
-            "title": "投资通/财经日历",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/投资通/财经日历"
-          },
-          {
-            "title": "投资通/风口掘金",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/投资通/风口掘金"
-          },
-          {
-            "title": "投资通/实时解盘",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/投资通/实时解盘"
-          },
-          {
-            "title": "投资通/调研内参",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/投资通/调研内参"
-          },
-          {
-            "title": "投资通/趋势前瞻",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/投资通/趋势前瞻"
-          },
-          {
-            "title": "投资通/硬核选基",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/投资通/硬核选基"
-          },
-          {
-            "title": "投资通/3分钟理财",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/投资通/3分钟理财"
-          },
-          {
-            "title": "投资通/AI智讯",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/投资通/AI智讯"
-          },
-          {
-            "title": "投资通/北向资金",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/投资通/北向资金"
+            "target": "/channel/宏观/观察"
           },
           {
             "title": "金融",
@@ -4449,226 +2263,23 @@ export default {
           {
             "title": "金融/动态",
             "source": [
-              "m.21jingji.com/#/channel/investment"
+              "m.21jingji.com/#/channel/finance"
             ],
             "target": "/channel/金融/动态"
           },
           {
-            "title": "金融/最保险",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/金融/最保险"
-          },
-          {
-            "title": "金融/资管",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/金融/资管"
-          },
-          {
-            "title": "金融/数字金融",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/金融/数字金融"
-          },
-          {
-            "title": "金融/私人银行",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/金融/私人银行"
-          },
-          {
-            "title": "金融/普惠",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/金融/普惠"
-          },
-          {
-            "title": "金融/观债",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/金融/观债"
-          },
-          {
-            "title": "金融/金融研究",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/金融/金融研究"
-          },
-          {
-            "title": "金融/投教基地",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/金融/投教基地"
-          },
-          {
             "title": "金融/银行",
             "source": [
-              "m.21jingji.com/#/channel/investment"
+              "m.21jingji.com/#/channel/finance"
             ],
             "target": "/channel/金融/银行"
           },
           {
-            "title": "金融/非银金融",
+            "title": "金融/资管",
             "source": [
-              "m.21jingji.com/#/channel/investment"
+              "m.21jingji.com/#/channel/finance"
             ],
-            "target": "/channel/金融/非银金融"
-          },
-          {
-            "title": "金融/金融人事",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/金融/金融人事"
-          },
-          {
-            "title": "宏观",
-            "source": [
-              "m.21jingji.com/#/channel/politics"
-            ],
-            "target": "/channel/宏观"
-          },
-          {
-            "title": "学习经济",
-            "source": [
-              "m.21jingji.com/#/jujiao/xxjjIndexV3"
-            ],
-            "target": "/channel/学习经济"
-          },
-          {
-            "title": "学习经济/经济思想",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/学习经济/经济思想"
-          },
-          {
-            "title": "学习经济/学习经济卡片",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/学习经济/学习经济卡片"
-          },
-          {
-            "title": "学习经济/高质量发展",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/学习经济/高质量发展"
-          },
-          {
-            "title": "学习经济/经济政策",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/学习经济/经济政策"
-          },
-          {
-            "title": "学习经济/广东在行动",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/学习经济/广东在行动"
-          },
-          {
-            "title": "学习经济/数说经济",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/学习经济/数说经济"
-          },
-          {
-            "title": "学习经济/学习视频",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/学习经济/学习视频"
-          },
-          {
-            "title": "学习经济/学习党史",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/学习经济/学习党史"
-          },
-          {
-            "title": "大湾区",
-            "source": [
-              "m.21jingji.com/#/channel/GHM_GreaterBay"
-            ],
-            "target": "/channel/大湾区"
-          },
-          {
-            "title": "大湾区/动态",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/大湾区/动态"
-          },
-          {
-            "title": "大湾区/湾区金融",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/大湾区/湾区金融"
-          },
-          {
-            "title": "大湾区/大湾区直播室",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/大湾区/大湾区直播室"
-          },
-          {
-            "title": "大湾区/高成长企业",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/大湾区/高成长企业"
-          },
-          {
-            "title": "大湾区/产业地理",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/大湾区/产业地理"
-          },
-          {
-            "title": "大湾区/数智湾区",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/大湾区/数智湾区"
-          },
-          {
-            "title": "大湾区/湾区金融大咖会",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/大湾区/湾区金融大咖会"
-          },
-          {
-            "title": "大湾区/“港”创科25人",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/大湾区/“港”创科25人"
-          },
-          {
-            "title": "大湾区/湾区论坛",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/大湾区/湾区论坛"
+            "target": "/channel/金融/资管"
           },
           {
             "title": "证券",
@@ -4680,506 +2291,30 @@ export default {
           {
             "title": "证券/动态",
             "source": [
-              "m.21jingji.com/#/channel/investment"
+              "m.21jingji.com/#/channel/capital"
             ],
             "target": "/channel/证券/动态"
           },
           {
-            "title": "证券/赢基金",
+            "title": "证券/监管",
             "source": [
-              "m.21jingji.com/#/channel/investment"
+              "m.21jingji.com/#/channel/capital"
             ],
-            "target": "/channel/证券/赢基金"
+            "target": "/channel/证券/监管"
           },
           {
-            "title": "证券/券业观察",
+            "title": "证券/基金",
             "source": [
-              "m.21jingji.com/#/channel/investment"
+              "m.21jingji.com/#/channel/capital"
             ],
-            "target": "/channel/证券/券业观察"
+            "target": "/channel/证券/基金"
           },
           {
-            "title": "证券/期市一线",
+            "title": "证券/券商",
             "source": [
-              "m.21jingji.com/#/channel/investment"
+              "m.21jingji.com/#/channel/capital"
             ],
-            "target": "/channel/证券/期市一线"
-          },
-          {
-            "title": "证券/ETF",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/证券/ETF"
-          },
-          {
-            "title": "汽车",
-            "source": [
-              "m.21jingji.com/#/channel/auto"
-            ],
-            "target": "/channel/汽车"
-          },
-          {
-            "title": "汽车/热闻",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/汽车/热闻"
-          },
-          {
-            "title": "汽车/新汽车",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/汽车/新汽车"
-          },
-          {
-            "title": "汽车/车访间",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/汽车/车访间"
-          },
-          {
-            "title": "汽车/财说车",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/汽车/财说车"
-          },
-          {
-            "title": "汽车/汽车人",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/汽车/汽车人"
-          },
-          {
-            "title": "汽车/汽车商业地理",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/汽车/汽车商业地理"
-          },
-          {
-            "title": "汽车/汽车金融",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/汽车/汽车金融"
-          },
-          {
-            "title": "汽车/行业报告",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/汽车/行业报告"
-          },
-          {
-            "title": "汽车/聚焦",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/汽车/聚焦"
-          },
-          {
-            "title": "观点",
-            "source": [
-              "m.21jingji.com/#/channel/opinion"
-            ],
-            "target": "/channel/观点"
-          },
-          {
-            "title": "新健康",
-            "source": [
-              "m.21jingji.com/#/channel/healthnews"
-            ],
-            "target": "/channel/新健康"
-          },
-          {
-            "title": "新健康/动态",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/新健康/动态"
-          },
-          {
-            "title": "新健康/21健讯Daily",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/新健康/21健讯Daily"
-          },
-          {
-            "title": "新健康/21CC",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/新健康/21CC"
-          },
-          {
-            "title": "新健康/21健谈",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/新健康/21健谈"
-          },
-          {
-            "title": "新健康/名医说",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/新健康/名医说"
-          },
-          {
-            "title": "新健康/数字医疗",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/新健康/数字医疗"
-          },
-          {
-            "title": "新健康/21H院长对话",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/新健康/21H院长对话"
-          },
-          {
-            "title": "新健康/医健IPO解码",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/新健康/医健IPO解码"
-          },
-          {
-            "title": "新健康/研究报告",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/新健康/研究报告"
-          },
-          {
-            "title": "新健康/21科普",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/新健康/21科普"
-          },
-          {
-            "title": "ESG",
-            "source": [
-              "m.21jingji.com/#/channel/esg"
-            ],
-            "target": "/channel/ESG"
-          },
-          {
-            "title": "ESG/ESG发布厅",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/ESG/ESG发布厅"
-          },
-          {
-            "title": "ESG/绿色公司",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/ESG/绿色公司"
-          },
-          {
-            "title": "ESG/绿色金融",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/ESG/绿色金融"
-          },
-          {
-            "title": "ESG/净零碳城市",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/ESG/净零碳城市"
-          },
-          {
-            "title": "ESG/碳市场",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/ESG/碳市场"
-          },
-          {
-            "title": "ESG/生物多样性",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/ESG/生物多样性"
-          },
-          {
-            "title": "ESG/行业周报",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/ESG/行业周报"
-          },
-          {
-            "title": "ESG/研究报告",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/ESG/研究报告"
-          },
-          {
-            "title": "全球市场",
-            "source": [
-              "m.21jingji.com/#/channel/global"
-            ],
-            "target": "/channel/全球市场"
-          },
-          {
-            "title": "全球市场/动态",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/全球市场/动态"
-          },
-          {
-            "title": "全球市场/全球财经连线",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/全球市场/全球财经连线"
-          },
-          {
-            "title": "全球市场/直击华尔街",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/全球市场/直击华尔街"
-          },
-          {
-            "title": "全球市场/百家跨国公司看中国",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/全球市场/百家跨国公司看中国"
-          },
-          {
-            "title": "全球市场/全球央行观察",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/全球市场/全球央行观察"
-          },
-          {
-            "title": "全球市场/全球能源观察",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/全球市场/全球能源观察"
-          },
-          {
-            "title": "全球市场/美股一线",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/全球市场/美股一线"
-          },
-          {
-            "title": "全球市场/港股一线",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/全球市场/港股一线"
-          },
-          {
-            "title": "全球市场/全球金融观察",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/全球市场/全球金融观察"
-          },
-          {
-            "title": "全球市场/联合国现场",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/全球市场/联合国现场"
-          },
-          {
-            "title": "全球市场/全球央行月报",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/全球市场/全球央行月报"
-          },
-          {
-            "title": "全球市场/全球商品观察",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/全球市场/全球商品观察"
-          },
-          {
-            "title": "一带一路",
-            "source": [
-              "m.21jingji.com/#/channel/BandR"
-            ],
-            "target": "/channel/一带一路"
-          },
-          {
-            "title": "数读",
-            "source": [
-              "m.21jingji.com/#/channel/readnumber"
-            ],
-            "target": "/channel/数读"
-          },
-          {
-            "title": "理财通",
-            "source": [
-              "m.21jingji.com/#/channel/financing"
-            ],
-            "target": "/channel/理财通"
-          },
-          {
-            "title": "理财通/动态",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/理财通/动态"
-          },
-          {
-            "title": "理财通/数据库",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/理财通/数据库"
-          },
-          {
-            "title": "理财通/研报",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/理财通/研报"
-          },
-          {
-            "title": "理财通/投教",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/理财通/投教"
-          },
-          {
-            "title": "理财通/政策",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/理财通/政策"
-          },
-          {
-            "title": "理财通/固收+",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/理财通/固收+"
-          },
-          {
-            "title": "理财通/纯固收",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/理财通/纯固收"
-          },
-          {
-            "title": "理财通/现金",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/理财通/现金"
-          },
-          {
-            "title": "理财通/混合",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/理财通/混合"
-          },
-          {
-            "title": "理财通/权益",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/理财通/权益"
-          },
-          {
-            "title": "直播",
-            "source": [
-              "m.21jingji.com/#/channel/live"
-            ],
-            "target": "/channel/直播"
-          },
-          {
-            "title": "长三角",
-            "source": [
-              "m.21jingji.com/#/channel/yangtzeriverdelta"
-            ],
-            "target": "/channel/长三角"
-          },
-          {
-            "title": "论坛活动",
-            "source": [
-              "m.21jingji.com/#/channel/market"
-            ],
-            "target": "/channel/论坛活动"
-          },
-          {
-            "title": "创投",
-            "source": [
-              "m.21jingji.com/#/channel/entrepreneur"
-            ],
-            "target": "/channel/创投"
-          },
-          {
-            "title": "投教",
-            "source": [
-              "m.21jingji.com/#/channel/tjzjy"
-            ],
-            "target": "/channel/投教"
-          },
-          {
-            "title": "投教/动态",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/投教/动态"
-          },
-          {
-            "title": "投教/投教知识",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/投教/投教知识"
-          },
-          {
-            "title": "投教/公益活动",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/投教/公益活动"
-          },
-          {
-            "title": "海洋经济",
-            "source": [
-              "m.21jingji.com/#/channel/oceaneconomy"
-            ],
-            "target": "/channel/海洋经济"
-          },
-          {
-            "title": "数字合规",
-            "source": [
-              "m.21jingji.com/#/channel/compliance"
-            ],
-            "target": "/channel/数字合规"
+            "target": "/channel/证券/券商"
           },
           {
             "title": "公司",
@@ -5191,184 +2326,114 @@ export default {
           {
             "title": "公司/动态",
             "source": [
-              "m.21jingji.com/#/channel/investment"
+              "m.21jingji.com/#/channel/company"
             ],
             "target": "/channel/公司/动态"
           },
           {
-            "title": "公司/电子通信",
+            "title": "公司/科技",
             "source": [
-              "m.21jingji.com/#/channel/investment"
+              "m.21jingji.com/#/channel/company"
             ],
-            "target": "/channel/公司/电子通信"
-          },
-          {
-            "title": "公司/互联网",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/公司/互联网"
-          },
-          {
-            "title": "公司/高端制造",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/公司/高端制造"
-          },
-          {
-            "title": "公司/新能源",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/公司/新能源"
+            "target": "/channel/公司/科技"
           },
           {
             "title": "公司/消费",
             "source": [
-              "m.21jingji.com/#/channel/investment"
+              "m.21jingji.com/#/channel/company"
             ],
             "target": "/channel/公司/消费"
           },
           {
-            "title": "公司/地产基建",
+            "title": "公司/汽车",
             "source": [
-              "m.21jingji.com/#/channel/investment"
+              "m.21jingji.com/#/channel/company"
             ],
-            "target": "/channel/公司/地产基建"
+            "target": "/channel/公司/汽车"
           },
           {
-            "title": "公司/IPO",
+            "title": "公司/医药",
             "source": [
-              "m.21jingji.com/#/channel/investment"
+              "m.21jingji.com/#/channel/company"
             ],
-            "target": "/channel/公司/IPO"
+            "target": "/channel/公司/医药"
           },
           {
-            "title": "公司/文旅",
+            "title": "粤港澳",
             "source": [
-              "m.21jingji.com/#/channel/investment"
+              "m.21jingji.com/#/channel/GHM_GreaterBay"
             ],
-            "target": "/channel/公司/文旅"
+            "target": "/channel/粤港澳"
           },
           {
-            "title": "人文",
+            "title": "全球",
             "source": [
-              "m.21jingji.com/#/channel/life"
+              "m.21jingji.com/#/channel/global"
             ],
-            "target": "/channel/人文"
+            "target": "/channel/全球"
           },
           {
-            "title": "SFC Global",
+            "title": "评论",
             "source": [
-              "m.21jingji.com/#/channel/SFCGlobal"
+              "m.21jingji.com/#/channel/opinion"
             ],
-            "target": "/channel/SFC Global"
+            "target": "/channel/评论"
           },
           {
-            "title": "SFC Global/News",
+            "title": "评论/动态",
             "source": [
-              "m.21jingji.com/#/channel/investment"
+              "m.21jingji.com/#/channel/opinion"
             ],
-            "target": "/channel/SFC Global/News"
+            "target": "/channel/评论/动态"
           },
           {
-            "title": "SFC Global/SFC Markets and Finance",
+            "title": "评论/21评论",
             "source": [
-              "m.21jingji.com/#/channel/investment"
+              "m.21jingji.com/#/channel/opinion"
             ],
-            "target": "/channel/SFC Global/SFC Markets and Finance"
+            "target": "/channel/评论/21评论"
           },
           {
-            "title": "SFC Global/SFC Market Talk",
+            "title": "评论/财经早察",
             "source": [
-              "m.21jingji.com/#/channel/investment"
+              "m.21jingji.com/#/channel/opinion"
             ],
-            "target": "/channel/SFC Global/SFC Market Talk"
+            "target": "/channel/评论/财经早察"
           },
           {
-            "title": "SFC Global/CBN",
+            "title": "评论/南财快评",
             "source": [
-              "m.21jingji.com/#/channel/investment"
+              "m.21jingji.com/#/channel/opinion"
             ],
-            "target": "/channel/SFC Global/CBN"
+            "target": "/channel/评论/南财快评"
           },
           {
-            "title": "SFC Global/Multinationals on China",
+            "title": "评论/21专栏",
             "source": [
-              "m.21jingji.com/#/channel/investment"
+              "m.21jingji.com/#/channel/opinion"
             ],
-            "target": "/channel/SFC Global/Multinationals on China"
+            "target": "/channel/评论/21专栏"
           },
           {
-            "title": "SFC Global/Companies in the GBA",
+            "title": "评论/21专访",
             "source": [
-              "m.21jingji.com/#/channel/investment"
+              "m.21jingji.com/#/channel/opinion"
             ],
-            "target": "/channel/SFC Global/Companies in the GBA"
+            "target": "/channel/评论/21专访"
           },
           {
-            "title": "南方财经报道",
+            "title": "评论/人文",
             "source": [
-              "m.21jingji.com/#/channel/nfcjbd"
+              "m.21jingji.com/#/channel/opinion"
             ],
-            "target": "/channel/南方财经报道"
+            "target": "/channel/评论/人文"
           },
           {
-            "title": "专题",
+            "title": "直播",
             "source": [
-              "m.21jingji.com/#/jujiao"
+              "m.21jingji.com/#/channel/live"
             ],
-            "target": "/channel/专题"
-          },
-          {
-            "title": "链上预制菜",
-            "source": [
-              "m.21jingji.com/#/channel/precookedfood"
-            ],
-            "target": "/channel/链上预制菜"
-          },
-          {
-            "title": "链上预制菜/动态",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/链上预制菜/动态"
-          },
-          {
-            "title": "链上预制菜/活动",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/链上预制菜/活动"
-          },
-          {
-            "title": "链上预制菜/报道",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/链上预制菜/报道"
-          },
-          {
-            "title": "链上预制菜/智库/课题",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/链上预制菜/智库/课题"
-          },
-          {
-            "title": "链上预制菜/数据/创新案例",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/链上预制菜/数据/创新案例"
-          },
-          {
-            "title": "链上预制菜/链接平台",
-            "source": [
-              "m.21jingji.com/#/channel/investment"
-            ],
-            "target": "/channel/链上预制菜/链接平台"
+            "target": "/channel/直播"
           }
         ],
         "view": 0,
@@ -5429,10 +2494,6 @@ export default {
               {
                 "value": "css",
                 "label": "CSS"
-              },
-              {
-                "value": "algorithm",
-                "label": "JavaScript Algorithms"
               },
               {
                 "value": "react",
@@ -5602,7 +2663,7 @@ export default {
           "nczitzk",
           "fashioncj"
         ],
-        "description": "| 最新资讯频道 | 快讯        | 推荐资讯  | 生活 | 房产   | 职场      | 搜索文章                | 搜索快讯                   |\n| ------------ | ----------- | --------- | ---- | ------ | --------- | ----------------------- | -------------------------- |\n| news         | newsflashes | recommend | life | estate | workplace | search/articles/ 关键词 | search/newsflashes/ 关键词 |",
+        "description": "| 最新资讯频道 | 快讯        | 推荐资讯       | 生活      | 房产        | 职场           | 搜索文章                | 搜索快讯                   |\n| ------------ | ----------- | -------------- | --------- | ----------- | -------------- | ----------------------- | -------------------------- |\n| news         | newsflashes | news/recommend | news/life | news/estate | news/workplace | search/articles/ 关键词 | search/newsflashes/ 关键词 |",
         "location": "index.ts",
         "module": () => import('@/routes/36kr/index.ts')
       }
@@ -7586,13 +4647,13 @@ export default {
     "url": "7mmtv.sx",
     "lang": "zh-CN"
   },
-  "80lv": {
+  "80.lv": {
     "routes": {
       "/articles/:category?": {
         "path": "/articles/:category?",
         "name": "Articles",
         "url": "80.lv/articles",
-        "example": "/80lv/articles",
+        "example": "/80.lv/articles",
         "categories": [
           "game"
         ],
@@ -7886,7 +4947,7 @@ export default {
           "supportRadar": true
         },
         "location": "articles.ts",
-        "module": () => import('@/routes/80lv/articles.ts')
+        "module": () => import('@/routes/80.lv/articles.ts')
       }
     },
     "apiRoutes": {},
@@ -8715,6 +5776,39 @@ export default {
     "url": "www.abmedia.io",
     "lang": "zh-TW"
   },
+  "abskoop": {
+    "routes": {
+      "/": {
+        "path": "/",
+        "categories": [
+          "multimedia"
+        ],
+        "example": "/abskoop",
+        "radar": [
+          {
+            "source": [
+              "ahhhhfs.com/"
+            ],
+            "target": ""
+          }
+        ],
+        "name": "存档列表",
+        "maintainers": [
+          "zhenhappy"
+        ],
+        "url": "ahhhhfs.com/",
+        "features": {
+          "nsfw": true
+        },
+        "location": "index.ts",
+        "module": () => import('@/routes/abskoop/index.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "A 姐分享",
+    "url": "www.ahhhhfs.com",
+    "lang": "zh-TW"
+  },
   "academia": {
     "routes": {
       "/topic/:interest": {
@@ -9205,6 +6299,43 @@ export default {
     "url": "acpaa.cn",
     "lang": "zh-CN"
   },
+  "acs": {
+    "routes": {
+      "/journal/:id": {
+        "path": "/journal/:id",
+        "categories": [
+          "journal"
+        ],
+        "example": "/acs/journal/jacsat",
+        "parameters": {
+          "id": "Journal id, can be found in URL"
+        },
+        "features": {
+          "requirePuppeteer": true,
+          "supportScihub": true
+        },
+        "radar": [
+          {
+            "source": [
+              "pubs.acs.org/journal/:id",
+              "pubs.acs.org/"
+            ]
+          }
+        ],
+        "name": "Journal",
+        "maintainers": [
+          "nczitzk"
+        ],
+        "description": "::: tip\nSee [Browse Content](https://pubs.acs.org)\n:::",
+        "location": "journal.tsx",
+        "module": () => import('@/routes/acs/journal.tsx')
+      }
+    },
+    "apiRoutes": {},
+    "name": "ACS Publications",
+    "url": "pubs.acs.org",
+    "lang": "en"
+  },
   "acwifi": {
     "routes": {
       "/": {
@@ -9681,6 +6812,54 @@ export default {
     "name": "AGE 动漫",
     "url": "www.agedm.io",
     "lang": "zh-CN"
+  },
+  "agenceurope": {
+    "routes": {
+      "/bulletin/:lang?": {
+        "path": "/bulletin/:lang?",
+        "categories": [
+          "traditional-media"
+        ],
+        "example": "/agenceurope/bulletin",
+        "parameters": {
+          "lang": {
+            "description": "Language, English by default",
+            "options": [
+              {
+                "value": "en",
+                "label": "English"
+              },
+              {
+                "value": "fr",
+                "label": "Français"
+              }
+            ],
+            "default": "en"
+          }
+        },
+        "name": "Europe Daily Bulletin",
+        "maintainers": [
+          "pseudoyu"
+        ],
+        "radar": [
+          {
+            "source": [
+              "agenceurope.eu/:lang/bulletin/recent/page/:page"
+            ],
+            "target": "/bulletin/:lang"
+          }
+        ],
+        "location": "bulletin.ts",
+        "module": () => import('@/routes/agenceurope/bulletin.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "Agence Europe",
+    "url": "agenceurope.eu",
+    "categories": [
+      "traditional-media"
+    ],
+    "lang": "en"
   },
   "agirls": {
     "routes": {
@@ -11571,27 +8750,6 @@ export default {
   },
   "aicaijing": {
     "routes": {
-      "/latest": {
-        "path": "/latest",
-        "categories": [
-          "finance"
-        ],
-        "example": "/aicaijing/latest",
-        "radar": [
-          {
-            "source": [
-              "www.aicaijing.com/"
-            ],
-            "target": "/latest"
-          }
-        ],
-        "name": "最新文章",
-        "maintainers": [
-          "nczitzk"
-        ],
-        "location": "index.tsx",
-        "module": () => import('@/routes/aicaijing/index.tsx')
-      },
       "/cover": {
         "path": "/cover",
         "categories": [
@@ -11612,6 +8770,27 @@ export default {
         ],
         "location": "cover.ts",
         "module": () => import('@/routes/aicaijing/cover.ts')
+      },
+      "/latest": {
+        "path": "/latest",
+        "categories": [
+          "finance"
+        ],
+        "example": "/aicaijing/latest",
+        "radar": [
+          {
+            "source": [
+              "www.aicaijing.com/"
+            ],
+            "target": "/latest"
+          }
+        ],
+        "name": "最新文章",
+        "maintainers": [
+          "nczitzk"
+        ],
+        "location": "index.tsx",
+        "module": () => import('@/routes/aicaijing/index.tsx')
       },
       "/information/:id?": {
         "path": "/information/:id?",
@@ -13950,6 +11129,7 @@ export default {
         "radar": [
           {
             "source": [
+              "www.anthropic.com/research/team/frontier-red-team",
               "red.anthropic.com"
             ]
           }
@@ -13958,7 +11138,7 @@ export default {
         "maintainers": [
           "shoeper"
         ],
-        "url": "red.anthropic.com",
+        "url": "www.anthropic.com/research/team/frontier-red-team",
         "location": "red.ts",
         "module": () => import('@/routes/anthropic/red.ts')
       },
@@ -15187,24 +12367,6 @@ export default {
   },
   "aqara": {
     "routes": {
-      "/:region{(?:cn|kr|eu|us|ru|en)}/:type?": {
-        "path": "/:region{(?:cn|kr|eu|us|ru|en)}/:type?",
-        "categories": [
-          "other"
-        ],
-        "example": "/aqara/en/news",
-        "parameters": {
-          "region": "地区 id，可在对应新闻页 URL 中找到，默认为 en，即 Global",
-          "type": "类型，见下表，默认为 news，即新闻"
-        },
-        "description": "| 中国 / 大陆 | 대한민국 | Europe | United States | Russia | Global |\n| ----------- | -------- | ------ | ------------- | ------ | ------ |\n| cn          | kr       | eu     | us            | ru     | en     |\n\n| 新闻 | 博客 |\n| ---- | ---- |\n| news | blog |",
-        "name": "新闻、博客",
-        "maintainers": [
-          "nczitzk"
-        ],
-        "location": "region.ts",
-        "module": () => import('@/routes/aqara/region.ts')
-      },
       "/community/:id?/:keyword?": {
         "path": "/community/:id?/:keyword?",
         "categories": [
@@ -15259,6 +12421,24 @@ export default {
         ],
         "location": "post.tsx",
         "module": () => import('@/routes/aqara/post.tsx')
+      },
+      "/:region{(?:cn|kr|eu|us|ru|en)}/:type?": {
+        "path": "/:region{(?:cn|kr|eu|us|ru|en)}/:type?",
+        "categories": [
+          "other"
+        ],
+        "example": "/aqara/en/news",
+        "parameters": {
+          "region": "地区 id，可在对应新闻页 URL 中找到，默认为 en，即 Global",
+          "type": "类型，见下表，默认为 news，即新闻"
+        },
+        "description": "| 中国 / 大陆 | 대한민국 | Europe | United States | Russia | Global |\n| ----------- | -------- | ------ | ------------- | ------ | ------ |\n| cn          | kr       | eu     | us            | ru     | en     |\n\n| 新闻 | 博客 |\n| ---- | ---- |\n| news | blog |",
+        "name": "新闻、博客",
+        "maintainers": [
+          "nczitzk"
+        ],
+        "location": "region.ts",
+        "module": () => import('@/routes/aqara/region.ts')
       }
     },
     "apiRoutes": {},
@@ -16436,31 +13616,6 @@ export default {
   },
   "asiantolick": {
     "routes": {
-      "/": {
-        "path": "/",
-        "categories": [
-          "picture"
-        ],
-        "example": "/asiantolick",
-        "radar": [
-          {
-            "source": [
-              "asiantolick.com/"
-            ],
-            "target": "/"
-          }
-        ],
-        "name": "Top rated",
-        "maintainers": [
-          "nczitzk"
-        ],
-        "url": "asiantolick.com/",
-        "features": {
-          "nsfw": true
-        },
-        "location": "index.ts",
-        "module": () => import('@/routes/asiantolick/index.ts')
-      },
       "/category/:id": {
         "path": "/category/:id",
         "categories": [
@@ -16489,6 +13644,31 @@ export default {
         "description": "| Category   | id   |\n| ---------- | ---- |\n| Lolita     | 90   |\n| Hot Sister | 91   |\n| Cosplay    | 1030 |\n| Sexy       | 93   |\n| Others     | 94   |\n| Thailand   | 99   |\n| Magazine   | 100  |\n| Hard Sexy  | 103  |",
         "location": "category.ts",
         "module": () => import('@/routes/asiantolick/category.ts')
+      },
+      "/": {
+        "path": "/",
+        "categories": [
+          "picture"
+        ],
+        "example": "/asiantolick",
+        "radar": [
+          {
+            "source": [
+              "asiantolick.com/"
+            ],
+            "target": "/"
+          }
+        ],
+        "name": "Top rated",
+        "maintainers": [
+          "nczitzk"
+        ],
+        "url": "asiantolick.com/",
+        "features": {
+          "nsfw": true
+        },
+        "location": "index.ts",
+        "module": () => import('@/routes/asiantolick/index.ts')
       },
       "/page/:id": {
         "path": "/page/:id",
@@ -16890,43 +14070,6 @@ export default {
   },
   "athome": {
     "routes": {
-      "/rent-store/:pref/:city": {
-        "path": "/rent-store/:pref/:city",
-        "name": "貸店舗",
-        "url": "www.athome.co.jp",
-        "maintainers": [
-          "pseudoyu"
-        ],
-        "example": "/athome/rent-store/tokyo/shinjuku-city",
-        "parameters": {
-          "pref": {
-            "description": "都道府県 slug, e.g. `tokyo`, `kanagawa`"
-          },
-          "city": {
-            "description": "市区町村 slug as the site spells it — `shinjuku-city`, `minato-city`, `yokohama_naka-city`. Note the underscore in 政令指定都市 slugs; a hyphen there 404s."
-          }
-        },
-        "description": "貸店舗 listings on アットホーム for one 市区町村，newest first.\n\nThis route needs a browser, and the browser is not a convenience. The page is Angular Universal SSR behind a JavaScript interstitial, and only the settled page carries the `#serverApp-state` payload the route reads. A plain HTTP client is served normally for about four requests and then gets the 「認証中」 interstitial on everything afterwards, and pacing the requests 3s apart does not lift it. A browser gets a far larger allowance — dozens of navigations — but **is not exempt**: push hard enough and it is refused too, so this is a matter of cadence rather than of using the right client. The interstitial reloads itself, which stops a `domcontentloaded` navigation from ever settling, so the page is opened with `commit` and every wait is bounded here, against a deadline measured from the start of the request rather than from the navigation.\n\nThe 「認証中」 page can be a normal temporary authentication step: its scripts resolve it and reload to the listing page. The route therefore waits for attached `#serverApp-state` within the existing 26s list-page deadline, and only checks for a remaining authentication page after that wait fails. A temporary title alone does not prove that the client was refused. The deadline is measured from the start of the request because the SSR state sits well into a large document. Images, fonts, stylesheets and media are not fetched; scripts remain available for the authentication step. Keep polling infrequent and the cache warm rather than retrying blocked requests. An unsettled page surfaces as an error rather than a silently empty feed.\n\n情報公開日，the coordinates and the fee detail exist only on each listing's own page, so the route visits them — reusing one browser tab rather than opening a browser per listing, and caching per listing so a repeated poll only pays for listings it has not seen before.\n\nEach of those visits is a full browser navigation, and on a modest VPS one can take several seconds, so at the default `limit` a cold cache can outrun RSSHub's own 30s request timeout. Enrichment therefore runs on a 20s budget: listings reached within it are enriched, the rest are returned with their list-page fields and a warning is logged. A cache hit needs no navigation and so never draws on the budget, which means a warm poll still returns everything fully enriched. A listing whose own page fails is logged and returned with list-page fields too — only the list page failing is fatal.\n\n**Everything the listing itself states — 所在地 down to the 丁目，階，面積，賃料 and the ward — is already on the list page.** If that is all you need, `detail=0` skips the per-listing visits entirely and makes this an ordinary fast route; `listed_at`，`pubDate`, the coordinates and the fee detail are then `null`.\n\n**The site's own ordering is not chronological**, so the feed is re-sorted by 情報公開日，newest first. Without that a newly published listing could sit well down the list and never reach a monitor watching the first page.\n\n`_extra` follows the shared listing shape: `listed_at` and `pubDate` from 情報公開日，`heavy_food_ok` and `business_limit` from the published notice flags (「飲食店不可」 etc.), `fixtures_transfer_jpy` from 造作譲渡，`tags` from the site's 特徴 list, and `condition` / `prev_business` from the 店舗プラス block (`isInuki` / `isSkeleton` / `lastTenanto`) rather than guessed from prose — though most listings leave those two unset. `deposit_months` prefers 保証金 and falls back to 敷金.\n\n`raw` additionally carries what the shared contract has no field for: `lat` / `lng`, the full 所在地 including its 都道府県，建物名 + 部屋番号，設備，築年月，敷引，償却，その他一時金 and the 定期借家 flag.\n\n| Query    | Description                                                               | Default |\n| -------- | ------------------------------------------------------------------------- | ------- |\n| `limit`  | Listings to return, max 30                                                | 10      |\n| `detail` | `0` skips the per-listing detail visits and returns list-page fields only | `1`     |",
-        "categories": [
-          "other"
-        ],
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": true,
-          "antiCrawler": true,
-          "supportRadar": true
-        },
-        "radar": [
-          {
-            "source": [
-              "www.athome.co.jp/rent_store/:pref/:city/list"
-            ],
-            "target": "/rent-store/:pref/:city"
-          }
-        ],
-        "location": "rent-store.ts",
-        "module": () => import('@/routes/athome/rent-store.ts')
-      },
       "/chintai/:pref/:city/:page?": {
         "path": "/chintai/:pref/:city/:page?",
         "name": "賃貸物件",
@@ -17041,6 +14184,43 @@ export default {
         ],
         "location": "mansion-chuko.ts",
         "module": () => import('@/routes/athome/mansion-chuko.ts')
+      },
+      "/rent-store/:pref/:city": {
+        "path": "/rent-store/:pref/:city",
+        "name": "貸店舗",
+        "url": "www.athome.co.jp",
+        "maintainers": [
+          "pseudoyu"
+        ],
+        "example": "/athome/rent-store/tokyo/shinjuku-city",
+        "parameters": {
+          "pref": {
+            "description": "都道府県 slug, e.g. `tokyo`, `kanagawa`"
+          },
+          "city": {
+            "description": "市区町村 slug as the site spells it — `shinjuku-city`, `minato-city`, `yokohama_naka-city`. Note the underscore in 政令指定都市 slugs; a hyphen there 404s."
+          }
+        },
+        "description": "貸店舗 listings on アットホーム for one 市区町村，newest first.\n\nThis route needs a browser, and the browser is not a convenience. The page is Angular Universal SSR behind a JavaScript interstitial, and only the settled page carries the `#serverApp-state` payload the route reads. A plain HTTP client is served normally for about four requests and then gets the 「認証中」 interstitial on everything afterwards, and pacing the requests 3s apart does not lift it. A browser gets a far larger allowance — dozens of navigations — but **is not exempt**: push hard enough and it is refused too, so this is a matter of cadence rather than of using the right client. The interstitial reloads itself, which stops a `domcontentloaded` navigation from ever settling, so the page is opened with `commit` and every wait is bounded here, against a deadline measured from the start of the request rather than from the navigation.\n\nThe 「認証中」 page can be a normal temporary authentication step: its scripts resolve it and reload to the listing page. The route therefore waits for attached `#serverApp-state` within the existing 26s list-page deadline, and only checks for a remaining authentication page after that wait fails. A temporary title alone does not prove that the client was refused. The deadline is measured from the start of the request because the SSR state sits well into a large document. Images, fonts, stylesheets and media are not fetched; scripts remain available for the authentication step. Keep polling infrequent and the cache warm rather than retrying blocked requests. An unsettled page surfaces as an error rather than a silently empty feed.\n\n情報公開日，the coordinates and the fee detail exist only on each listing's own page, so the route visits them — reusing one browser tab rather than opening a browser per listing, and caching per listing so a repeated poll only pays for listings it has not seen before.\n\nEach of those visits is a full browser navigation, and on a modest VPS one can take several seconds, so at the default `limit` a cold cache can outrun RSSHub's own 30s request timeout. Enrichment therefore runs on a 20s budget: listings reached within it are enriched, the rest are returned with their list-page fields and a warning is logged. A cache hit needs no navigation and so never draws on the budget, which means a warm poll still returns everything fully enriched. A listing whose own page fails is logged and returned with list-page fields too — only the list page failing is fatal.\n\n**Everything the listing itself states — 所在地 down to the 丁目，階，面積，賃料 and the ward — is already on the list page.** If that is all you need, `detail=0` skips the per-listing visits entirely and makes this an ordinary fast route; `listed_at`，`pubDate`, the coordinates and the fee detail are then `null`.\n\n**The site's own ordering is not chronological**, so the feed is re-sorted by 情報公開日，newest first. Without that a newly published listing could sit well down the list and never reach a monitor watching the first page.\n\n`_extra` follows the shared listing shape: `listed_at` and `pubDate` from 情報公開日，`heavy_food_ok` and `business_limit` from the published notice flags (「飲食店不可」 etc.), `fixtures_transfer_jpy` from 造作譲渡，`tags` from the site's 特徴 list, and `condition` / `prev_business` from the 店舗プラス block (`isInuki` / `isSkeleton` / `lastTenanto`) rather than guessed from prose — though most listings leave those two unset. `deposit_months` prefers 保証金 and falls back to 敷金.\n\n`raw` additionally carries what the shared contract has no field for: `lat` / `lng`, the full 所在地 including its 都道府県，建物名 + 部屋番号，設備，築年月，敷引，償却，その他一時金 and the 定期借家 flag.\n\n| Query    | Description                                                               | Default |\n| -------- | ------------------------------------------------------------------------- | ------- |\n| `limit`  | Listings to return, max 30                                                | 10      |\n| `detail` | `0` skips the per-listing detail visits and returns list-page fields only | `1`     |",
+        "categories": [
+          "other"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": true,
+          "antiCrawler": true,
+          "supportRadar": true
+        },
+        "radar": [
+          {
+            "source": [
+              "www.athome.co.jp/rent_store/:pref/:city/list"
+            ],
+            "target": "/rent-store/:pref/:city"
+          }
+        ],
+        "location": "rent-store.ts",
+        "module": () => import('@/routes/athome/rent-store.ts')
       }
     },
     "apiRoutes": {},
@@ -17163,6 +14343,28 @@ export default {
     "name": "中国汽车工业协会统计信息网",
     "url": "auto-stats.org.cn",
     "lang": "zh-CN"
+  },
+  "autocentre": {
+    "routes": {
+      "/": {
+        "path": "/",
+        "name": "Автомобільний сайт N1 в Україні",
+        "categories": [
+          "new-media"
+        ],
+        "maintainers": [
+          "driversti"
+        ],
+        "example": "/autocentre",
+        "location": "index.ts",
+        "module": () => import('@/routes/autocentre/index.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "Автоцентр.ua",
+    "url": "autocentre.ua",
+    "description": "Автоцентр.ua: автоновини - Автомобільний сайт N1 в Україні",
+    "lang": "uk"
   },
   "autotrader": {
     "routes": {
@@ -17524,68 +14726,6 @@ export default {
   },
   "baidu": {
     "routes": {
-      "/tieba/forum/:kw/:sortBy?": {
-        "path": "/tieba/forum/:kw/:sortBy?",
-        "categories": [
-          "bbs"
-        ],
-        "example": "/baidu/tieba/forum/孙笑川",
-        "parameters": {
-          "kw": "吧名",
-          "sortBy": "排序方式：`created`, `replied`。默认为 `created`"
-        },
-        "features": {
-          "requireConfig": [
-            {
-              "name": "BAIDU_COOKIE",
-              "optional": true,
-              "description": "百度 cookie 值，用于需要登录的贴吧页面"
-            }
-          ],
-          "antiCrawler": true
-        },
-        "name": "帖子列表",
-        "maintainers": [
-          "u3u",
-          "FlanChanXwO"
-        ],
-        "location": "tieba/forum.ts",
-        "module": () => import('@/routes/baidu/tieba/forum.ts')
-      },
-      "/tieba/post/:id": {
-        "path": "/tieba/post/:id",
-        "categories": [
-          "bbs"
-        ],
-        "example": "/baidu/tieba/post/686961453",
-        "parameters": {
-          "id": "帖子 ID"
-        },
-        "features": {
-          "requireConfig": [
-            {
-              "name": "BAIDU_COOKIE",
-              "optional": true,
-              "description": "百度 cookie 值，用于需要登录的贴吧页面"
-            }
-          ],
-          "antiCrawler": true
-        },
-        "radar": [
-          {
-            "source": [
-              "tieba.baidu.com/p/:id"
-            ]
-          }
-        ],
-        "name": "帖子动态",
-        "maintainers": [
-          "u3u",
-          "FlanChanXwO"
-        ],
-        "location": "tieba/post.ts",
-        "module": () => import('@/routes/baidu/tieba/post.ts')
-      },
       "/baijiahao/:id/:tab?": {
         "path": "/baijiahao/:id/:tab?",
         "categories": [
@@ -17736,6 +14876,34 @@ export default {
         "location": "tieba/forum-good.ts",
         "module": () => import('@/routes/baidu/tieba/forum-good.ts')
       },
+      "/tieba/forum/:kw/:sortBy?": {
+        "path": "/tieba/forum/:kw/:sortBy?",
+        "categories": [
+          "bbs"
+        ],
+        "example": "/baidu/tieba/forum/孙笑川",
+        "parameters": {
+          "kw": "吧名",
+          "sortBy": "排序方式：`created`, `replied`。默认为 `created`"
+        },
+        "features": {
+          "requireConfig": [
+            {
+              "name": "BAIDU_COOKIE",
+              "optional": true,
+              "description": "百度 cookie 值，用于需要登录的贴吧页面"
+            }
+          ],
+          "antiCrawler": true
+        },
+        "name": "帖子列表",
+        "maintainers": [
+          "u3u",
+          "FlanChanXwO"
+        ],
+        "location": "tieba/forum.ts",
+        "module": () => import('@/routes/baidu/tieba/forum.ts')
+      },
       "/tieba/post/lz/:id": {
         "path": "/tieba/post/lz/:id",
         "categories": [
@@ -17762,6 +14930,40 @@ export default {
         ],
         "location": "tieba/post-lz.ts",
         "module": () => import('@/routes/baidu/tieba/post-lz.ts')
+      },
+      "/tieba/post/:id": {
+        "path": "/tieba/post/:id",
+        "categories": [
+          "bbs"
+        ],
+        "example": "/baidu/tieba/post/686961453",
+        "parameters": {
+          "id": "帖子 ID"
+        },
+        "features": {
+          "requireConfig": [
+            {
+              "name": "BAIDU_COOKIE",
+              "optional": true,
+              "description": "百度 cookie 值，用于需要登录的贴吧页面"
+            }
+          ],
+          "antiCrawler": true
+        },
+        "radar": [
+          {
+            "source": [
+              "tieba.baidu.com/p/:id"
+            ]
+          }
+        ],
+        "name": "帖子动态",
+        "maintainers": [
+          "u3u",
+          "FlanChanXwO"
+        ],
+        "location": "tieba/post.ts",
+        "module": () => import('@/routes/baidu/tieba/post.ts')
       },
       "/tieba/search/:qw/:routeParams?": {
         "path": "/tieba/search/:qw/:routeParams?",
@@ -17842,7 +15044,7 @@ export default {
         "maintainers": [
           "xyqfer"
         ],
-        "description": "| 热搜榜   | 小说榜 | 电影榜 | 电视剧榜 | 汽车榜 | 游戏榜 |\n| -------- | ------ | ------ | -------- | ------ | ------ |\n| realtime | novel  | movie  | teleplay | car    | game   |",
+        "description": "| 热搜榜   | 文娱榜            | 民生榜     | 财经榜  | 体育榜 | 国际榜           | 小说榜 | 电影榜 | 电视剧榜 |\n| -------- | ----------------- | ---------- | ------- | ------ | ---------------- | ------ | ------ | -------- |\n| realtime | new_entertainment | livelihood | finance | sports | internation_news | novel  | movie  | teleplay |",
         "location": "top.tsx",
         "module": () => import('@/routes/baidu/top.tsx')
       }
@@ -22388,6 +19590,36 @@ export default {
   },
   "bing": {
     "routes": {
+      "/:routeParams?": {
+        "path": "/:routeParams?",
+        "parameters": {
+          "routeParams": "额外参数type,story和lang:请参阅以下说明和表格"
+        },
+        "radar": [
+          {
+            "source": [
+              "www.bing.com/"
+            ],
+            "target": ""
+          },
+          {
+            "source": [
+              "cn.bing.com/"
+            ],
+            "target": ""
+          }
+        ],
+        "name": "每日壁纸",
+        "maintainers": [
+          "FHYunCai",
+          "LLLLLFish"
+        ],
+        "url": "www.bing.com/",
+        "example": "/bing/type=UHD&story=1&lang=zh-CN",
+        "description": "| 参数  | 含义                                | 接受的值                                                  | 默认值    | 备注                                                                             |\n| ----- | ----------------------------------- | --------------------------------------------------------- | --------- | -------------------------------------------------------------------------------- |\n| type  | 输出壁纸的像素类型                  | UHD/1920x1080/1920x1200/768x1366/1080x1920/1080x1920_logo | 1920x1080 | 1920x1200 与 1080x1920_logo 带有水印，输入的值不在接受范围内都会输出成 1920x1080 |\n| story | 是否输出壁纸的故事                  | 1/0                                                       | 0         | 输入的值不为 1 都不会输出故事                                                    |\n| lang  | 输出壁纸图文的地区 (中文或者是英文) | zh/en                                                     | zh        | zh/en 输出的壁纸图文不一定是一样的；如果 en 不生效，试着部署到其他地方           |",
+        "location": "daily-wallpaper.ts",
+        "module": () => import('@/routes/bing/daily-wallpaper.ts')
+      },
       "/search/:keyword": {
         "path": "/search/:keyword",
         "categories": [
@@ -22420,36 +19652,6 @@ export default {
         "url": "cn.bing.com/",
         "location": "search.ts",
         "module": () => import('@/routes/bing/search.ts')
-      },
-      "/:routeParams?": {
-        "path": "/:routeParams?",
-        "parameters": {
-          "routeParams": "额外参数type,story和lang:请参阅以下说明和表格"
-        },
-        "radar": [
-          {
-            "source": [
-              "www.bing.com/"
-            ],
-            "target": ""
-          },
-          {
-            "source": [
-              "cn.bing.com/"
-            ],
-            "target": ""
-          }
-        ],
-        "name": "每日壁纸",
-        "maintainers": [
-          "FHYunCai",
-          "LLLLLFish"
-        ],
-        "url": "www.bing.com/",
-        "example": "/bing/type=UHD&story=1&lang=zh-CN",
-        "description": "| 参数  | 含义                                | 接受的值                                                  | 默认值    | 备注                                                                             |\n| ----- | ----------------------------------- | --------------------------------------------------------- | --------- | -------------------------------------------------------------------------------- |\n| type  | 输出壁纸的像素类型                  | UHD/1920x1080/1920x1200/768x1366/1080x1920/1080x1920_logo | 1920x1080 | 1920x1200 与 1080x1920_logo 带有水印，输入的值不在接受范围内都会输出成 1920x1080 |\n| story | 是否输出壁纸的故事                  | 1/0                                                       | 0         | 输入的值不为 1 都不会输出故事                                                    |\n| lang  | 输出壁纸图文的地区 (中文或者是英文) | zh/en                                                     | zh        | zh/en 输出的壁纸图文不一定是一样的；如果 en 不生效，试着部署到其他地方           |",
-        "location": "daily-wallpaper.ts",
-        "module": () => import('@/routes/bing/daily-wallpaper.ts')
       }
     },
     "apiRoutes": {},
@@ -23207,6 +20409,40 @@ export default {
     "url": "www.bjp.org.cn",
     "lang": "zh-CN"
   },
+  "bjqtm": {
+    "routes": {
+      "/exhibition/:type": {
+        "path": "/exhibition/:type",
+        "categories": [
+          "travel"
+        ],
+        "example": "/bjqtm/exhibition/lszl",
+        "parameters": {
+          "type": "Exhibition type, supported values: jbcl（基本陈列）、ztzl（专题展览）、lszl（临时展览）、jlwz（交流外展）、szzt（数字展厅）、wszt（网上展厅）."
+        },
+        "radar": [
+          {
+            "source": [
+              "www.bjqtm.com/category/clzl/:type"
+            ],
+            "target": "/exhibition/:type"
+          }
+        ],
+        "name": "陈列展览",
+        "maintainers": [
+          "magazian"
+        ],
+        "location": "exhibition.tsx",
+        "module": () => import('@/routes/bjqtm/exhibition.tsx')
+      }
+    },
+    "apiRoutes": {},
+    "name": "Baoji Bronze Ware Museum",
+    "url": "www.bjqtm.com",
+    "zh": {
+      "name": "宝鸡青铜器博物院"
+    }
+  },
   "bjsk": {
     "routes": {
       "/:path?": {
@@ -23902,6 +21138,45 @@ export default {
     "name": "BADAN METEOROLOGI, KLIMATOLOGI, DAN GEOFISIKA(Indonesian)",
     "url": "bmkg.go.id",
     "lang": "en"
+  },
+  "bnext": {
+    "routes": {
+      "/": {
+        "path": "/",
+        "categories": [
+          "traditional-media"
+        ],
+        "example": "/bnext",
+        "parameters": {},
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "www.bnext.com.tw"
+            ],
+            "target": "/"
+          }
+        ],
+        "name": "最新文章",
+        "maintainers": [
+          "johan456789"
+        ],
+        "url": "www.bnext.com.tw",
+        "location": "index.ts",
+        "module": () => import('@/routes/bnext/index.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "數位時代 BusinessNext",
+    "url": "bnext.com.tw",
+    "lang": "zh-TW"
   },
   "bntnews": {
     "routes": {
@@ -24910,30 +22185,6 @@ export default {
   },
   "buaa": {
     "routes": {
-      "/lib/space/:path{newbook.*}": {
-        "path": "/lib/space/:path{newbook.*}",
-        "name": "图书馆 - 新书速递",
-        "url": "space.lib.buaa.edu.cn/mspace/newBook",
-        "maintainers": [
-          "OverflowCat"
-        ],
-        "example": "/buaa/lib/space/newbook/",
-        "description": "可通过参数进行筛选：`/buaa/lib/space/newbook/key1=value1&key2=value2...`\n\n- `dcpCode`：学科分类代码\n  - 例：\n    - 工学：`08`\n    - 工学 > 计算机 > 计算机科学与技术：`080901`\n  - 默认值：`nolimit`\n  - 注意事项：不可与 `clsNo` 同时使用。\n- `clsNo`：中图分类号\n  - 例：\n    - 计算机科学：`TP3`\n  - 默认值：无\n  - 注意事项\n    - 不可与 `dcpCode` 同时使用。\n    - 此模式下获取不到上架日期。\n- `libCode`：图书馆代码\n  - 例：\n    - 本馆：`00000`\n  - 默认值：无\n  - 注意事项：只有本馆一个可选值。\n- `locaCode`：馆藏地代码\n  - 例：\n    - 五层西 - 中文新书借阅室 (A-Z 类)：`02503`\n  - 默认值：无\n  - 注意事项：必须与 `libCode` 同时使用。\n\n示例：\n\n- `buaa/lib/space/newbook` 为所有新书\n- `buaa/lib/space/newbook/clsNo=U&libCode=00000&locaCode=60001` 为沙河教 2 图书馆所有中图分类号为 U（交通运输）的书籍",
-        "categories": [
-          "university"
-        ],
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": true,
-          "antiCrawler": false,
-          "supportRadar": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "location": "lib/space/newbook.tsx",
-        "module": () => import('@/routes/buaa/lib/space/newbook.tsx')
-      },
       "/jiaowu/:cddm?": {
         "path": "/jiaowu/:cddm?",
         "name": "教务部",
@@ -24961,6 +22212,30 @@ export default {
         "location": "jiaowu.ts",
         "module": () => import('@/routes/buaa/jiaowu.ts')
       },
+      "/lib/space/:path{newbook.*}": {
+        "path": "/lib/space/:path{newbook.*}",
+        "name": "图书馆 - 新书速递",
+        "url": "space.lib.buaa.edu.cn/mspace/newBook",
+        "maintainers": [
+          "OverflowCat"
+        ],
+        "example": "/buaa/lib/space/newbook/",
+        "description": "可通过参数进行筛选：`/buaa/lib/space/newbook/key1=value1&key2=value2...`\n\n- `dcpCode`：学科分类代码\n  - 例：\n    - 工学：`08`\n    - 工学 > 计算机 > 计算机科学与技术：`080901`\n  - 默认值：`nolimit`\n  - 注意事项：不可与 `clsNo` 同时使用。\n- `clsNo`：中图分类号\n  - 例：\n    - 计算机科学：`TP3`\n  - 默认值：无\n  - 注意事项\n    - 不可与 `dcpCode` 同时使用。\n    - 此模式下获取不到上架日期。\n- `libCode`：图书馆代码\n  - 例：\n    - 本馆：`00000`\n  - 默认值：无\n  - 注意事项：只有本馆一个可选值。\n- `locaCode`：馆藏地代码\n  - 例：\n    - 五层西 - 中文新书借阅室 (A-Z 类)：`02503`\n  - 默认值：无\n  - 注意事项：必须与 `libCode` 同时使用。\n\n示例：\n\n- `buaa/lib/space/newbook` 为所有新书\n- `buaa/lib/space/newbook/clsNo=U&libCode=00000&locaCode=60001` 为沙河教 2 图书馆所有中图分类号为 U（交通运输）的书籍",
+        "categories": [
+          "university"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": true,
+          "antiCrawler": false,
+          "supportRadar": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "location": "lib/space/newbook.tsx",
+        "module": () => import('@/routes/buaa/lib/space/newbook.tsx')
+      },
       "/news/:type": {
         "path": "/news/:type",
         "categories": [
@@ -24982,7 +22257,7 @@ export default {
         "maintainers": [
           "AlanDecode"
         ],
-        "description": "| 综合新闻 | 信息公告 | 学术文化    | 校园风采 | 科教在线 | 媒体北航 | 专题新闻 | 北航人物 |\n| -------- | -------- | ----------- | -------- | -------- | -------- | -------- | -------- |\n| zhxw     | xxgg_new | xsjwhhd_new | xyfc_new | kjzx_new | mtbh_new | ztxw     | bhrw     |",
+        "description": "| 综合新闻 | 通知公告 | 学术文化    | 校园风采 | 科教在线 | 媒体北航 | 专题新闻 | 北航人物 |\n| -------- | -------- | ----------- | -------- | -------- | -------- | -------- | -------- |\n| zhxw     | tzgg     | xsjwhhd_new | xyfc_new | kjzx_new | mtbh_new | ztxw     | bhrw     |",
         "location": "news/index.ts",
         "module": () => import('@/routes/buaa/news/index.ts')
       },
@@ -26489,6 +23764,7 @@ export default {
           "TonyRL"
         ],
         "url": "weekly.caixin.com/",
+        "description": "默认仅输出每期周刊的目录。在 url 传入 `fulltext=true` 可额外输出周刊内的各篇文章；订阅用户可根据文档设置环境变量 `CAIXIN_COOKIE` 以解锁全文，否则仅包含文章的公开部分。",
         "location": "weekly.ts",
         "module": () => import('@/routes/caixin/weekly.ts')
       }
@@ -28401,6 +25677,60 @@ export default {
     "description": "",
     "lang": "zh-CN"
   },
+  "cbre": {
+    "routes": {
+      "/research/:site?/:section?": {
+        "path": "/research/:site?/:section?",
+        "example": "/cbre/research/cn/insights",
+        "name": "洞见和市场报告",
+        "categories": [
+          "finance"
+        ],
+        "maintainers": [
+          "DIYgod"
+        ],
+        "features": {
+          "requirePuppeteer": true
+        },
+        "parameters": {
+          "site": "cn：中国简体（默认）；cn-en：中国英文；hk：香港英文；hk-tc：香港繁体。",
+          "section": "insights：洞见（默认）；markets：市场报告。"
+        },
+        "description": "按官网发布时间返回最新报告摘要及公开 PDF 附件。香港繁体站的市场报告栏目目前提供英文报告，保留官网实际内容。",
+        "radar": [
+          {
+            "source": [
+              "www.cbre.com.cn/insights"
+            ],
+            "target": "/research/cn"
+          },
+          {
+            "source": [
+              "www.cbre.com.cn/en/insights"
+            ],
+            "target": "/research/cn-en"
+          },
+          {
+            "source": [
+              "www.cbre.com.hk/insights"
+            ],
+            "target": "/research/hk"
+          },
+          {
+            "source": [
+              "www.cbre.com.hk/zh-hk/insights"
+            ],
+            "target": "/research/hk-tc"
+          }
+        ],
+        "location": "research.ts",
+        "module": () => import('@/routes/cbre/research.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "世邦魏理仕 CBRE",
+    "url": "www.cbre.com.cn"
+  },
   "ccac": {
     "routes": {
       "/news/:type/:lang?": {
@@ -28444,55 +25774,55 @@ export default {
         "maintainers": [
           "nczitzk"
         ],
-        "example": "/ccagm/association-news",
+        "example": "/ccagm/xh-activity/activities-huiyi",
         "parameters": {
           "category": {
-            "description": "分类，默认为 `association-news`，即协会动态，可在对应分类页 URL 中找到",
+            "description": "分类，默认为 `xh-activity/activities-huiyi`，即工作动态，可在对应分类页 URL 中找到",
             "options": [
               {
-                "label": "协会动态",
-                "value": "association-news"
+                "label": "工作动态",
+                "value": "xh-activity/activities-huiyi"
               },
               {
-                "label": "会议活动",
-                "value": "xh-activity/activities-huiyi"
+                "label": "研究报告",
+                "value": "xh-activity/xin-wen-fa-yan-ren"
               },
               {
                 "label": "调研与报告",
                 "value": "xh-activity/bg-yj"
               },
               {
-                "label": "协会党建",
-                "value": "xie-hui-dang-jian"
-              },
-              {
                 "label": "行业新闻",
-                "value": "members-info"
+                "value": "hang-ye-dong-tai/members-info"
               },
               {
                 "label": "行业研究",
-                "value": "bg-yj"
+                "value": "hang-ye-dong-tai/bg-yj"
               },
               {
-                "label": "行业标准",
-                "value": "industry-policy/industry-standard"
-              },
-              {
-                "label": "法律法规",
+                "label": "政策法规",
                 "value": "industry-policy/policies-regulations"
               },
               {
-                "label": "资料下载",
-                "value": "download"
+                "label": "标准指南",
+                "value": "industry-policy/industry-standard"
               },
               {
-                "label": "工作总结与计划",
-                "value": "about-association/gong-zuo-zong-jie-yu-ji-hua"
+                "label": "理论学习",
+                "value": "dang-jian-yin-ling/dang-jian-dong-tai"
+              },
+              {
+                "label": "创新案例",
+                "value": "resource"
+              },
+              {
+                "label": "总结报告",
+                "value": "xin-xi-gong-kai/download"
               }
             ]
           }
         },
-        "description": "::: tip\n订阅 [协会动态](http://www.ccagm.org.cn/association-news)，其源网址为 `http://www.ccagm.org.cn/association-news`，请参考该 URL 指定部分构成参数，此时路由为 [`/ccagm/association-news`](https://rsshub.app/ccagm/association-news)。\n:::\n\n<details>\n  <summary>更多分类</summary>\n\n| 栏目                                                                                         | ID                                                                                                                      |\n| -------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |\n| [协会动态](http://www.ccagm.org.cn/association-news.html)                                    | [association-news](https://rsshub.app/ccagm/association-news)                                                           |\n| [会议活动](http://www.ccagm.org.cn/xh-activity/activities-huiyi.html)                        | [xh-activity/activities-huiyi](https://rsshub.app/ccagm/xh-activity/activities-huiyi)                                   |\n| [调研与报告](http://www.ccagm.org.cn/xh-activity/bg-yj.html)                                 | [xh-activity/bg-yj](https://rsshub.app/ccagm/xh-activity/bg-yj)                                                         |\n| [协会党建](http://www.ccagm.org.cn/xie-hui-dang-jian.html)                                   | [xie-hui-dang-jian](https://rsshub.app/ccagm/xie-hui-dang-jian)                                                         |\n| [行业新闻](http://www.ccagm.org.cn/members-info.html)                                        | [members-info](https://rsshub.app/ccagm/members-info)                                                                   |\n| [行业研究](http://www.ccagm.org.cn/bg-yj.html)                                               | [bg-yj](https://rsshub.app/ccagm/bg-yj)                                                                                 |\n| [行业标准](http://www.ccagm.org.cn/industry-policy/industry-standard.html)                   | [industry-policy/industry-standard](https://rsshub.app/ccagm/industry-policy/industry-standard)                         |\n| [法律法规](http://www.ccagm.org.cn/industry-policy/policies-regulations.html)                | [industry-policy/policies-regulations](https://rsshub.app/ccagm/industry-policy/policies-regulations)                   |\n| [资料下载](http://www.ccagm.org.cn/download.html)                                            | [download](https://rsshub.app/ccagm/download)                                                                           |\n| [工作总结与计划](http://www.ccagm.org.cn/about-association/gong-zuo-zong-jie-yu-ji-hua.html) | [about-association/gong-zuo-zong-jie-yu-ji-hua](https://rsshub.app/ccagm/about-association/gong-zuo-zong-jie-yu-ji-hua) |\n\n</details>",
+        "description": "::: tip\n订阅 [工作动态](http://www.ccagm.org.cn/xh-activity/activities-huiyi.html)，其源网址为 `http://www.ccagm.org.cn/xh-activity/activities-huiyi.html`，请参考该 URL 指定部分构成参数，此时路由为 [`/ccagm/xh-activity/activities-huiyi`](https://rsshub.app/ccagm/xh-activity/activities-huiyi)。\n:::\n\n<details>\n  <summary>更多分类</summary>\n\n| 栏目                                                                           | ID                                                                                                      |\n| ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------- |\n| [工作动态](http://www.ccagm.org.cn/xh-activity/activities-huiyi.html)          | [xh-activity/activities-huiyi](https://rsshub.app/ccagm/xh-activity/activities-huiyi)                   |\n| [研究报告](http://www.ccagm.org.cn/xh-activity/xin-wen-fa-yan-ren.html)        | [xh-activity/xin-wen-fa-yan-ren](https://rsshub.app/ccagm/xh-activity/xin-wen-fa-yan-ren)               |\n| [调研与报告](http://www.ccagm.org.cn/xh-activity/bg-yj.html)                   | [xh-activity/bg-yj](https://rsshub.app/ccagm/xh-activity/bg-yj)                                         |\n| [行业新闻](http://www.ccagm.org.cn/hang-ye-dong-tai/members-info.html)         | [hang-ye-dong-tai/members-info](https://rsshub.app/ccagm/hang-ye-dong-tai/members-info)                 |\n| [行业研究](http://www.ccagm.org.cn/hang-ye-dong-tai/bg-yj.html)                | [hang-ye-dong-tai/bg-yj](https://rsshub.app/ccagm/hang-ye-dong-tai/bg-yj)                               |\n| [政策法规](http://www.ccagm.org.cn/industry-policy/policies-regulations.html)  | [industry-policy/policies-regulations](https://rsshub.app/ccagm/industry-policy/policies-regulations)   |\n| [标准指南](http://www.ccagm.org.cn/industry-policy/industry-standard.html)     | [industry-policy/industry-standard](https://rsshub.app/ccagm/industry-policy/industry-standard)         |\n| [理论学习](http://www.ccagm.org.cn/dang-jian-yin-ling/dang-jian-dong-tai.html) | [dang-jian-yin-ling/dang-jian-dong-tai](https://rsshub.app/ccagm/dang-jian-yin-ling/dang-jian-dong-tai) |\n| [创新案例](http://www.ccagm.org.cn/resource.html)                              | [resource](https://rsshub.app/ccagm/resource)                                                           |\n| [总结报告](http://www.ccagm.org.cn/xin-xi-gong-kai/download.html)              | [xin-xi-gong-kai/download](https://rsshub.app/ccagm/xin-xi-gong-kai/download)                           |\n\n</details>",
         "categories": [
           "new-media"
         ],
@@ -28510,23 +25840,23 @@ export default {
             "source": [
               "www.ccagm.org.cn/"
             ],
-            "target": "/association-news"
+            "target": "/xh-activity/activities-huiyi"
           },
           {
-            "title": "协会动态",
-            "source": [
-              "www.ccagm.org.cn/association-news",
-              "www.ccagm.org.cn/association-news.html"
-            ],
-            "target": "/association-news"
-          },
-          {
-            "title": "会议活动",
+            "title": "工作动态",
             "source": [
               "www.ccagm.org.cn/xh-activity/activities-huiyi",
               "www.ccagm.org.cn/xh-activity/activities-huiyi.html"
             ],
             "target": "/xh-activity/activities-huiyi"
+          },
+          {
+            "title": "研究报告",
+            "source": [
+              "www.ccagm.org.cn/xh-activity/xin-wen-fa-yan-ren",
+              "www.ccagm.org.cn/xh-activity/xin-wen-fa-yan-ren.html"
+            ],
+            "target": "/xh-activity/xin-wen-fa-yan-ren"
           },
           {
             "title": "调研与报告",
@@ -28537,39 +25867,23 @@ export default {
             "target": "/xh-activity/bg-yj"
           },
           {
-            "title": "协会党建",
-            "source": [
-              "www.ccagm.org.cn/xie-hui-dang-jian",
-              "www.ccagm.org.cn/xie-hui-dang-jian.html"
-            ],
-            "target": "/xie-hui-dang-jian"
-          },
-          {
             "title": "行业新闻",
             "source": [
-              "www.ccagm.org.cn/members-info",
-              "www.ccagm.org.cn/members-info.html"
+              "www.ccagm.org.cn/hang-ye-dong-tai/members-info",
+              "www.ccagm.org.cn/hang-ye-dong-tai/members-info.html"
             ],
-            "target": "/members-info"
+            "target": "/hang-ye-dong-tai/members-info"
           },
           {
             "title": "行业研究",
             "source": [
-              "www.ccagm.org.cn/bg-yj",
-              "www.ccagm.org.cn/bg-yj.html"
+              "www.ccagm.org.cn/hang-ye-dong-tai/bg-yj",
+              "www.ccagm.org.cn/hang-ye-dong-tai/bg-yj.html"
             ],
-            "target": "/bg-yj"
+            "target": "/hang-ye-dong-tai/bg-yj"
           },
           {
-            "title": "行业标准",
-            "source": [
-              "www.ccagm.org.cn/industry-policy/industry-standard",
-              "www.ccagm.org.cn/industry-policy/industry-standard.html"
-            ],
-            "target": "/industry-policy/industry-standard"
-          },
-          {
-            "title": "法律法规",
+            "title": "政策法规",
             "source": [
               "www.ccagm.org.cn/industry-policy/policies-regulations",
               "www.ccagm.org.cn/industry-policy/policies-regulations.html"
@@ -28577,20 +25891,36 @@ export default {
             "target": "/industry-policy/policies-regulations"
           },
           {
-            "title": "资料下载",
+            "title": "标准指南",
             "source": [
-              "www.ccagm.org.cn/download",
-              "www.ccagm.org.cn/download.html"
+              "www.ccagm.org.cn/industry-policy/industry-standard",
+              "www.ccagm.org.cn/industry-policy/industry-standard.html"
             ],
-            "target": "/download"
+            "target": "/industry-policy/industry-standard"
           },
           {
-            "title": "工作总结与计划",
+            "title": "理论学习",
             "source": [
-              "www.ccagm.org.cn/about-association/gong-zuo-zong-jie-yu-ji-hua",
-              "www.ccagm.org.cn/about-association/gong-zuo-zong-jie-yu-ji-hua.html"
+              "www.ccagm.org.cn/dang-jian-yin-ling/dang-jian-dong-tai",
+              "www.ccagm.org.cn/dang-jian-yin-ling/dang-jian-dong-tai.html"
             ],
-            "target": "/about-association/gong-zuo-zong-jie-yu-ji-hua"
+            "target": "/dang-jian-yin-ling/dang-jian-dong-tai"
+          },
+          {
+            "title": "创新案例",
+            "source": [
+              "www.ccagm.org.cn/resource",
+              "www.ccagm.org.cn/resource.html"
+            ],
+            "target": "/resource"
+          },
+          {
+            "title": "总结报告",
+            "source": [
+              "www.ccagm.org.cn/xin-xi-gong-kai/download",
+              "www.ccagm.org.cn/xin-xi-gong-kai/download.html"
+            ],
+            "target": "/xin-xi-gong-kai/download"
           }
         ],
         "view": 0,
@@ -29352,51 +26682,6 @@ export default {
   },
   "cctv": {
     "routes": {
-      "/:site/:category/:name": {
-        "path": "/:site/:category/:name",
-        "categories": [
-          "traditional-media"
-        ],
-        "example": "/cctv/tv/lm/xwlb",
-        "parameters": {
-          "site": "站点, 可选值如'tv', 既'央视节目'",
-          "category": "分类名, 官网对应分类, 当前可选值'lm', 既'栏目大全'",
-          "name": {
-            "description": "栏目名称, 可在对应栏目页面 URL 中找到, 可选值如'xwlb',既'新闻联播'",
-            "options": [
-              {
-                "value": "xwlb",
-                "label": "新闻联播"
-              }
-            ]
-          }
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "tv.cctv.com/lm/xwlb",
-              "tv.cctv.com/"
-            ],
-            "target": "/tv/lm/xwlb"
-          }
-        ],
-        "name": "新闻联播",
-        "maintainers": [
-          "zengxs"
-        ],
-        "url": "tv.cctv.com/lm/xwlb",
-        "description": "新闻联播内容摘要。",
-        "location": "xwlb.ts",
-        "module": () => import('@/routes/cctv/xwlb.ts')
-      },
       "/:category": {
         "path": "/:category",
         "categories": [
@@ -29500,6 +26785,51 @@ export default {
         "description": "| 焦点访谈 | 等着我 | 今日说法 | 开讲啦 |\n| -------- | ------ | -------- | ------ |\n| jdft     | dzw    | jrsf     | kjl    |\n\n| 正大综艺 | 经济半小时 | 第一动画乐园 |\n| -------- | ---------- | ------------ |\n| zdzy     | jjbxs      | dydhly       |\n\n::: tip\n更多栏目请看 [这里](https://tv.cctv.com/lm)\n:::",
         "location": "lm.ts",
         "module": () => import('@/routes/cctv/lm.ts')
+      },
+      "/:site/:category/:name": {
+        "path": "/:site/:category/:name",
+        "categories": [
+          "traditional-media"
+        ],
+        "example": "/cctv/tv/lm/xwlb",
+        "parameters": {
+          "site": "站点, 可选值如'tv', 既'央视节目'",
+          "category": "分类名, 官网对应分类, 当前可选值'lm', 既'栏目大全'",
+          "name": {
+            "description": "栏目名称, 可在对应栏目页面 URL 中找到, 可选值如'xwlb',既'新闻联播'",
+            "options": [
+              {
+                "value": "xwlb",
+                "label": "新闻联播"
+              }
+            ]
+          }
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "tv.cctv.com/lm/xwlb",
+              "tv.cctv.com/"
+            ],
+            "target": "/tv/lm/xwlb"
+          }
+        ],
+        "name": "新闻联播",
+        "maintainers": [
+          "zengxs"
+        ],
+        "url": "tv.cctv.com/lm/xwlb",
+        "description": "新闻联播内容摘要。",
+        "location": "xwlb.ts",
+        "module": () => import('@/routes/cctv/xwlb.ts')
       }
     },
     "apiRoutes": {},
@@ -31724,6 +29054,39 @@ export default {
       "traditional-media"
     ],
     "description": "",
+    "lang": "zh-CN"
+  },
+  "chinadegrees": {
+    "routes": {
+      "/:province?": {
+        "path": "/:province?",
+        "categories": [
+          "study"
+        ],
+        "example": "/chinadegrees/11",
+        "parameters": {
+          "province": "省市代号，见下表，亦可在 [这里](http://www.chinadegrees.com.cn/help/provinceSwqk.html) 找到，默认为 `11`"
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": true,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "name": "各学位授予单位学位证书上网进度",
+        "description": "| 省市             | 代号 |\n| ---------------- | ---- |\n| 北京市           | 11   |\n| 天津市           | 12   |\n| 河北省           | 13   |\n| 山西省           | 14   |\n| 内蒙古自治区     | 15   |\n| 辽宁省           | 21   |\n| 吉林省           | 22   |\n| 黑龙江省         | 23   |\n| 上海市           | 31   |\n| 江苏省           | 32   |\n| 浙江省           | 33   |\n| 安徽省           | 34   |\n| 福建省           | 35   |\n| 江西省           | 36   |\n| 山东省           | 37   |\n| 河南省           | 41   |\n| 湖北省           | 42   |\n| 湖南省           | 43   |\n| 广东省           | 44   |\n| 广西壮族自治区   | 45   |\n| 海南省           | 46   |\n| 重庆市           | 50   |\n| 四川省           | 51   |\n| 贵州省           | 52   |\n| 云南省           | 53   |\n| 西藏自治区       | 54   |\n| 陕西省           | 61   |\n| 甘肃省           | 62   |\n| 青海省           | 63   |\n| 宁夏回族自治区   | 64   |\n| 新疆维吾尔自治区 | 65   |\n| 台湾             | 71   |",
+        "maintainers": [
+          "TonyRL"
+        ],
+        "location": "province.tsx",
+        "module": () => import('@/routes/chinadegrees/province.tsx')
+      }
+    },
+    "apiRoutes": {},
+    "name": "中华人民共和国学位证书查询",
+    "url": "chinadegrees.com.cn",
     "lang": "zh-CN"
   },
   "chinafactcheck": {
@@ -34094,6 +31457,34 @@ export default {
     "url": "weather.cma.cn",
     "lang": "zh-CN"
   },
+  "cmde": {
+    "routes": {
+      "/:cate{.+}?": {
+        "path": "/:cate{.+}?",
+        "categories": [
+          "government"
+        ],
+        "example": "/cmde/xwdt/zxyw",
+        "parameters": {
+          "cate": "路径，默认为最新要闻"
+        },
+        "name": "通用",
+        "maintainers": [
+          "run-ze"
+        ],
+        "features": {
+          "requirePuppeteer": true
+        },
+        "description": "路径处填写对应页面 URL 中 `https://www.cmde.org.cn/` 与 `/index.html` 之间的字段，下面是一个例子。\n\n若订阅 [最新要闻](https://www.cmde.org.cn/xwdt/zxyw/index.html) 则将对应页面 URL <https://www.cmde.org.cn/xwdt/zxyw/index.html> 中 `https://www.cmde.org.cn/` 和 `/index.html` 之间的字段 `xwdt/zxyw` 作为路径填入。此时路由为 [`/cmde/xwdt/zxyw`](https://rsshub.app/cmde/xwdt/zxyw)",
+        "location": "index.ts",
+        "module": () => import('@/routes/cmde/index.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "国家药品监督管理局医疗器械技术审评中心",
+    "url": "www.cmde.org.cn",
+    "lang": "zh-CN"
+  },
   "cmpxchg8b": {
     "routes": {
       "/articles": {
@@ -36255,6 +33646,49 @@ export default {
     "url": "cointelegraph.com",
     "lang": "en"
   },
+  "colamanga": {
+    "routes": {
+      "/:id": {
+        "path": "/:id",
+        "parameters": {
+          "id": "漫画id"
+        },
+        "name": "Manga",
+        "maintainers": [
+          "machsix"
+        ],
+        "example": "/colamanga/manga-qq978758",
+        "categories": [
+          "anime"
+        ],
+        "radar": [
+          {
+            "source": [
+              "www.colamanga.com/:id/"
+            ],
+            "target": "/:id"
+          }
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": true,
+          "antiCrawler": true,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "location": "manga.ts",
+        "module": () => import('@/routes/colamanga/manga.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "COLAMANGA",
+    "url": "www.colamanga.com",
+    "zh": {
+      "name": "可乐漫画"
+    },
+    "lang": "zh-CN"
+  },
   "collabo-cafe": {
     "routes": {
       "/category/:category": {
@@ -38229,6 +35663,65 @@ export default {
     ],
     "lang": "zh-CN"
   },
+  "cqut": {
+    "routes": {
+      "/libnews": {
+        "path": "/libnews",
+        "categories": [
+          "university"
+        ],
+        "example": "/cqut/libnews",
+        "features": {
+          "requirePuppeteer": true,
+          "antiCrawler": true
+        },
+        "radar": [
+          {
+            "source": [
+              "lib.cqut.edu.cn/*"
+            ]
+          }
+        ],
+        "name": "图书馆通知",
+        "maintainers": [
+          "Colin-XKL"
+        ],
+        "location": "cqut-libnews.ts",
+        "module": () => import('@/routes/cqut/cqut-libnews.ts')
+      },
+      "/news": {
+        "path": "/news",
+        "categories": [
+          "university"
+        ],
+        "example": "/cqut/news",
+        "features": {
+          "requirePuppeteer": true,
+          "antiCrawler": true
+        },
+        "radar": [
+          {
+            "source": [
+              "www.cqut.edu.cn/tzgg/xxtz1.htm"
+            ]
+          }
+        ],
+        "name": "学校通知",
+        "maintainers": [
+          "Colin-XKL"
+        ],
+        "location": "cqut-news.ts",
+        "module": () => import('@/routes/cqut/cqut-news.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "重庆理工大学",
+    "url": "www.cqut.edu.cn",
+    "categories": [
+      "university"
+    ],
+    "lang": "zh-CN"
+  },
   "cqwu": {
     "routes": {
       "/news/:type?": {
@@ -38588,6 +36081,45 @@ export default {
     "categories": [
       "social-media"
     ]
+  },
+  "cryptoslate": {
+    "routes": {
+      "/": {
+        "path": "/",
+        "categories": [
+          "finance"
+        ],
+        "example": "/cryptoslate",
+        "parameters": {},
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "name": "News",
+        "maintainers": [
+          "pseudoyu"
+        ],
+        "radar": [
+          {
+            "source": [
+              "cryptoslate.com/"
+            ],
+            "target": "/"
+          }
+        ],
+        "description": "Get latest news from CryptoSlate.",
+        "location": "index.ts",
+        "module": () => import('@/routes/cryptoslate/index.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "CryptoSlate",
+    "url": "cryptoslate.com",
+    "lang": "en"
   },
   "cs": {
     "routes": {
@@ -39639,7 +37171,7 @@ export default {
         "maintainers": [
           "Doradx"
         ],
-        "description": "| 学院新闻 | 通知公告 | 党建新闻 | 学术动态 | 本科生培养 | 研究生教育 |\n| -------- | -------- | -------- | -------- | ---------- | ---------- |\n| xyxw     | tzgg     | djxw     | xsdt     | bkspy      | yjsjy      |",
+        "description": "| 学院新闻 | 通知公告 | 党建工作 | 学术动态 | 本科生培养 | 研究生培养 |\n| -------- | -------- | -------- | -------- | ---------- | ---------- |\n| xyxw     | tzgg     | djxw     | xsdt     | bkspy      | yjsjy      |",
         "location": "gcxy.ts",
         "module": () => import('@/routes/cug/gcxy.ts')
       },
@@ -40995,6 +38527,133 @@ export default {
     ],
     "lang": "en"
   },
+  "dailypush": {
+    "routes": {
+      "/:sort?": {
+        "path": "/:sort?",
+        "categories": [
+          "programming"
+        ],
+        "example": "/dailypush/latest",
+        "parameters": {
+          "sort": {
+            "description": "Sort order: `` (trending, default) or `latest`",
+            "default": "",
+            "options": [
+              {
+                "value": "",
+                "label": "Trending"
+              },
+              {
+                "value": "latest",
+                "label": "Latest"
+              }
+            ]
+          }
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": true,
+          "antiCrawler": true,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "dailypush.dev/",
+              "dailypush.dev/",
+              "dailypush.dev/"
+            ],
+            "target": "/"
+          },
+          {
+            "source": [
+              "dailypush.dev/latest",
+              "dailypush.dev/latest",
+              "dailypush.dev/latest"
+            ],
+            "target": "/latest"
+          }
+        ],
+        "name": "All",
+        "maintainers": [
+          "TheGeeKing"
+        ],
+        "location": "all.ts",
+        "module": () => import('@/routes/dailypush/all.ts')
+      },
+      "/tag/:tag/:sort?": {
+        "path": "/tag/:tag/:sort?",
+        "categories": [
+          "programming"
+        ],
+        "example": "/dailypush/tag/backend/trending",
+        "parameters": {
+          "tag": {
+            "description": "Tag name"
+          },
+          "sort": {
+            "description": "Sort order: `trending` (default) or `latest`",
+            "default": "trending",
+            "options": [
+              {
+                "value": "trending",
+                "label": "Trending"
+              },
+              {
+                "value": "latest",
+                "label": "Latest"
+              }
+            ]
+          }
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": true,
+          "antiCrawler": true,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "dailypush.dev/backend"
+            ],
+            "target": "/tag/backend/trending"
+          },
+          {
+            "source": [
+              "dailypush.dev/:tag/trending"
+            ],
+            "target": "/tag/:tag/trending"
+          },
+          {
+            "source": [
+              "dailypush.dev/:tag/latest"
+            ],
+            "target": "/tag/:tag/latest"
+          }
+        ],
+        "name": "Tag",
+        "maintainers": [
+          "TheGeeKing"
+        ],
+        "location": "tags.ts",
+        "module": () => import('@/routes/dailypush/tags.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "DailyPush",
+    "url": "dailypush.dev",
+    "description": "DailyPush aggregates trending dev articles from 200+ blogs, ranked by community signals from Hacker News, Reddit, X & more.",
+    "lang": "en",
+    "categories": [
+      "programming"
+    ]
+  },
   "damai": {
     "routes": {
       "/activity/:city/:category/:subcategory/:keyword?": {
@@ -41941,6 +39600,40 @@ export default {
     "name": "DBLP",
     "url": "dblp.org",
     "lang": "en"
+  },
+  "dcard": {
+    "routes": {
+      "/:section/:type?": {
+        "path": "/:section/:type?",
+        "categories": [
+          "bbs"
+        ],
+        "example": "/dcard/funny/popular",
+        "parameters": {
+          "section": "板塊名稱，URL 中獲得",
+          "type": "排序，popular 熱門；latest 最新，默認為 latest"
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": true,
+          "antiCrawler": true,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "name": "板塊帖子",
+        "maintainers": [
+          "HenryQW"
+        ],
+        "location": "section.ts",
+        "module": () => import('@/routes/dcard/section.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "Dcard",
+    "url": "www.dcard.tw",
+    "description": "::: warning\n僅能透過台灣 IP 抓取。\n:::",
+    "lang": "zh-TW"
   },
   "dcfever": {
     "routes": {
@@ -43302,6 +40995,44 @@ export default {
     ],
     "lang": "zh-CN"
   },
+  "deltaio": {
+    "routes": {
+      "/blog": {
+        "path": "/blog",
+        "categories": [
+          "blog"
+        ],
+        "example": "/deltaio/blog",
+        "parameters": {},
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "delta.io/blog"
+            ]
+          }
+        ],
+        "name": "Blogs",
+        "maintainers": [
+          "RengarLee"
+        ],
+        "url": "delta.io/blog",
+        "location": "blog.ts",
+        "module": () => import('@/routes/deltaio/blog.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "Delta Lake",
+    "url": "delta.io",
+    "lang": "en"
+  },
   "denonbu": {
     "routes": {
       "/news/:area?": {
@@ -43455,6 +41186,46 @@ export default {
     "name": "DEV Community",
     "url": "dev.to",
     "description": "A constructive and inclusive social network for software developers.",
+    "lang": "en"
+  },
+  "devolverdigital": {
+    "routes": {
+      "/blog": {
+        "path": "/blog",
+        "categories": [
+          "game"
+        ],
+        "example": "/devolverdigital/blog",
+        "parameters": {},
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": true,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "devolverdigital.com/propaganda",
+              "devolverdigital.com/propaganda/:slug",
+              "devolverdigital.com/blog"
+            ]
+          }
+        ],
+        "name": "Official Blogs",
+        "maintainers": [
+          "XXY233"
+        ],
+        "url": "devolverdigital.com/propaganda",
+        "location": "blog.ts",
+        "module": () => import('@/routes/devolverdigital/blog.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "DevolverDigital",
+    "url": "devolverdigital.com",
     "lang": "en"
   },
   "devtrium": {
@@ -45268,15 +43039,15 @@ export default {
         "categories": [
           "university"
         ],
-        "example": "/dlmu/news/hdyw",
+        "example": "/dlmu/news/zyxw",
         "parameters": {
-          "type": "默认为 `hdyw`"
+          "type": "默认为 `zyxw`"
         },
         "name": "新闻网",
         "maintainers": [
           "arjenzhou"
         ],
-        "description": "| 海大要闻 | 媒体海大 | 综合新闻 | 院系风采 | 海大校报 | 理论园地 | 海大讲坛 | 艺文荟萃 |\n| :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: |\n|   hdyw   |   mthd   |   zhxw   |   yxfc   |   hdxb   |   llyd   |   hdjt   |   ywhc   |",
+        "description": "| 主页新闻 | 综合新闻 | 媒体海大 | 一线风采 | 人才培养 | 学术科研 | 合作交流 | 海大人物 | 海大校报 | 理论园地 |\n| :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: |\n|   zyxw   |   zhxw   |   mthd   |   yxfc   |   rcpy   |   xsky   |   hzjl   |   hdrw   |   hdxb   |   llyd   |",
         "location": "news.ts",
         "module": () => import('@/routes/dlmu/news.ts')
       }
@@ -46056,7 +43827,7 @@ export default {
         "maintainers": [
           "HendricksZheng"
         ],
-        "description": "| 头条 | 深度 | 闲情 | D 站 | 中超 | 国际 | 英超 | 西甲 | 意甲 | 德甲 |\n| ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |\n| 1    | 55   | 37   | 219  | 56   | 120  | 3    | 5    | 4    | 6    |",
+        "description": "| 头条 | 深度 | 闲情 | 中超 | 国际 | 英超 | 西甲 | 意甲 | 德甲 |\n| ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |\n| 1    | 55   | 37   | 56   | 120  | 3    | 5    | 4    | 6    |",
         "location": "top-news.ts",
         "module": () => import('@/routes/dongqiudi/top-news.ts')
       }
@@ -46711,7 +44482,7 @@ export default {
           "5upernova-heng",
           "honue"
         ],
-        "description": "| 榜单 / 集合        | 路由                       |\n| ------------------ | -------------------------- |\n| 实时热门书影音     | subject_real_time_hotest   |\n| 影院热映           | movie_showing              |\n| 实时热门电影       | movie_real_time_hotest     |\n| 实时热门电视       | tv_real_time_hotest        |\n| 一周口碑电影榜     | movie_weekly_best          |\n| 华语口碑剧集榜     | tv_chinese_best_weekly     |\n| 全球口碑剧集榜     | tv_global_best_weekly      |\n| 国内口碑综艺榜     | show_chinese_best_weekly   |\n| 国外口碑综艺榜     | show_global_best_weekly    |\n| 热播新剧国产剧     | tv_domestic                |\n| 热播新剧欧美剧     | tv_american                |\n| 热播新剧日剧       | tv_japanese                |\n| 热播新剧韩剧       | tv_korean                  |\n| 热播新剧动画       | tv_animation               |\n| 虚构类小说热门榜   | book_fiction_hot_weekly    |\n| 非虚构类小说热门榜 | book_nonfiction_hot_weekly |\n| 热门单曲榜         | music_single               |\n| 华语新碟榜         | music_chinese              |\n| ...                | ...                        |\n\n| 额外参数 | 含义                   | 接受的值 | 默认值 |\n| -------- | ---------------------- | -------- | ------ |\n| playable | 仅看有可播放片源的影片 | 0/1      | 0      |\n| score    | 筛选评分               | 0.0-10.0 | 0      |\n\n用例：`/douban/list/tv_korean/playable=1&score=8`\n\n> 上面的榜单 / 集合并没有列举完整。\n>\n> 如何找到榜单对应的路由参数：\n> 在豆瓣手机 APP 中，对应地榜单页面右上角，点击分享链接。链接路径 `subject_collection` 后的路径就是路由参数 `type`。\n> 如：小说热门榜的分享链接为：`https://m.douban.com/subject_collection/ECDIHUN4A`，其对应本 RSS 路由的 `type` 为 `ECDIHUN4A`，对应的订阅链接路由：[`/douban/list/ECDIHUN4A`](https://rsshub.app/douban/list/ECDIHUN4A)",
+        "description": "| 榜单 / 集合            | 路由                     |\n| ---------------------- | ------------------------ |\n| 实时热门书影音         | subject_real_time_hotest |\n| 影院热映               | movie_showing            |\n| 实时热门电影           | movie_real_time_hotest   |\n| 实时热门电视           | tv_real_time_hotest      |\n| 一周口碑电影榜         | movie_weekly_best        |\n| 华语口碑剧集榜         | tv_chinese_best_weekly   |\n| 全球口碑剧集榜         | tv_global_best_weekly    |\n| 国内口碑综艺榜         | show_chinese_best_weekly |\n| 国外口碑综艺榜         | show_global_best_weekly  |\n| 热播新剧国产剧         | tv_domestic              |\n| 热播新剧欧美剧         | tv_american              |\n| 热播新剧日剧           | tv_japanese              |\n| 热播新剧韩剧           | tv_korean                |\n| 热播新剧动画           | tv_animation             |\n| 最受关注的虚构类图书   | book_fiction             |\n| 最受关注的非虚构类图书 | book_nonfiction          |\n| 每月热门图书榜         | book_hot_monthly         |\n| 热门单曲榜             | music_single             |\n| 华语新碟榜             | music_chinese            |\n| ...                    | ...                      |\n\n| 额外参数 | 含义                   | 接受的值 | 默认值 |\n| -------- | ---------------------- | -------- | ------ |\n| playable | 仅看有可播放片源的影片 | 0/1      | 0      |\n| score    | 筛选评分               | 0.0-10.0 | 0      |\n\n用例：`/douban/list/tv_korean/playable=1&score=8`\n\n> 上面的榜单 / 集合并没有列举完整。\n>\n> 如何找到榜单对应的路由参数：\n> 在豆瓣手机 APP 中，对应地榜单页面右上角，点击分享链接。链接路径 `subject_collection` 后的路径就是路由参数 `type`。\n> 如：豆瓣科幻小说 Top100 的分享链接为：`https://m.douban.com/subject_collection/ECPU5ODVQ`，其对应本 RSS 路由的 `type` 为 `ECPU5ODVQ`，对应的订阅链接路由：[`/douban/list/ECPU5ODVQ`](https://rsshub.app/douban/list/ECPU5ODVQ)",
         "location": "other/list.ts",
         "module": () => import('@/routes/douban/other/list.ts')
       },
@@ -47096,6 +44867,39 @@ export default {
         "location": "likes.ts",
         "module": () => import('@/routes/douyin/likes.ts')
       },
+      "/live/:rid/:showTime?": {
+        "path": "/live/:rid/:showTime?",
+        "categories": [
+          "live"
+        ],
+        "example": "/douyin/live/685317364746",
+        "parameters": {
+          "rid": "直播间 id, 可在主播直播间页 URL 中找到",
+          "showTime": "是否在标题后添加本场首次检测时间，0/1/true/false，默认 false。"
+        },
+        "description": "优先读取公开页面中的直播状态，必要时使用 Playwright 读取页面或直播间接口。showTime 开启时，标题后显示 RSSHub 本场首次检测时间（UTC+8），并非源站实际开播时刻，也不会作为 pubDate。时间按本场真实 room ID 缓存 30 天，重复读取不会延长有效期。内存缓存重启或清除缓存会重置记录，建议使用 Redis 保持记录稳定。",
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": true,
+          "antiCrawler": true,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "live.douyin.com/:rid"
+            ]
+          }
+        ],
+        "name": "直播间开播",
+        "maintainers": [
+          "TonyRL"
+        ],
+        "location": "live.ts",
+        "module": () => import('@/routes/douyin/live.ts')
+      },
       "/user/:uid/:routeParams?": {
         "path": "/user/:uid/:routeParams?",
         "categories": [
@@ -47129,39 +44933,6 @@ export default {
         ],
         "location": "user.ts",
         "module": () => import('@/routes/douyin/user.ts')
-      },
-      "/live/:rid/:showTime?": {
-        "path": "/live/:rid/:showTime?",
-        "categories": [
-          "live"
-        ],
-        "example": "/douyin/live/685317364746",
-        "parameters": {
-          "rid": "直播间 id, 可在主播直播间页 URL 中找到",
-          "showTime": "是否在标题后添加本场首次检测时间，0/1/true/false，默认 false。"
-        },
-        "description": "优先读取公开页面中的直播状态，必要时使用 Playwright 读取页面或直播间接口。showTime 开启时，标题后显示 RSSHub 本场首次检测时间（UTC+8），并非源站实际开播时刻，也不会作为 pubDate。时间按本场真实 room ID 缓存 30 天，重复读取不会延长有效期。内存缓存重启或清除缓存会重置记录，建议使用 Redis 保持记录稳定。",
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": true,
-          "antiCrawler": true,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "live.douyin.com/:rid"
-            ]
-          }
-        ],
-        "name": "直播间开播",
-        "maintainers": [
-          "TonyRL"
-        ],
-        "location": "live.ts",
-        "module": () => import('@/routes/douyin/live.ts')
       }
     },
     "apiRoutes": {},
@@ -48012,6 +45783,40 @@ export default {
     "apiRoutes": {},
     "name": "DW Deutsche Welle",
     "url": "dw.com"
+  },
+  "dx2025": {
+    "routes": {
+      "/:type?/:category?": {
+        "path": "/:type?/:category?",
+        "categories": [
+          "new-media"
+        ],
+        "example": "/dx2025",
+        "parameters": {
+          "type": "内容类别，见下表，默认为空",
+          "category": "行业分类，见下表，默认为空"
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": true,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "name": "分类",
+        "maintainers": [
+          "nczitzk"
+        ],
+        "description": "内容类别\n\n| 产业观察             | 行业报告         | 政策   | 数据 |\n| -------------------- | ---------------- | ------ | ---- |\n| industry-observation | industry-reports | policy | data |\n\n行业分类\n\n| 行业                 | 行业名称                                                          |\n| -------------------- | ----------------------------------------------------------------- |\n| 新一代信息技术       | next-generation-information-technology-industry-reports           |\n| 高档数控机床和机器人 | high-grade-cnc-machine-tools-and-robots-industry-reports          |\n| 航空航天装备         | aerospace-equipment-industry-reports                              |\n| 海工装备及高技术船舶 | marine-engineering-equipment-and-high-tech-ships-industry-reports |\n| 先进轨道交通装备     | advanced-rail-transportation-equipment-industry-reports           |\n| 节能与新能源汽车     | energy-saving-and-new-energy-vehicles-industry-reports            |\n| 电力装备             | electric-equipment-industry-reports                               |\n| 农机装备             | agricultural-machinery-equipment-industry-reports                 |\n| 新材料               | new-material-industry-reports                                     |\n| 生物医药及医疗器械   | biomedicine-and-medical-devices-industry-reports                  |\n| 现代服务业           | modern-service-industry-industry-reports                          |\n| 制造业人才           | manufacturing-talent-industry-reports                             |",
+        "location": "index.ts",
+        "module": () => import('@/routes/dx2025/index.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "东西智库",
+    "url": "dx2025.com",
+    "lang": "zh-CN"
   },
   "dxy": {
     "routes": {
@@ -48942,92 +46747,6 @@ export default {
   },
   "eastmoney": {
     "routes": {
-      "/gerenzhongxin/guba/:uid": {
-        "path": "/gerenzhongxin/guba/:uid",
-        "categories": [
-          "finance"
-        ],
-        "view": 0,
-        "example": "/eastmoney/gerenzhongxin/guba/2922094262312522",
-        "parameters": {
-          "uid": "用户id,即用户主页网址末尾的数字"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "guba.eastmoney.com"
-            ]
-          },
-          {
-            "source": [
-              "caifuhao.eastmoney.com"
-            ]
-          },
-          {
-            "source": [
-              "i.eastmoney.com/:uid"
-            ],
-            "target": "/gerenzhongxin/guba/:uid"
-          }
-        ],
-        "name": "个人中心帖子",
-        "maintainers": [
-          "AwesomeDog"
-        ],
-        "location": "gerenzhongxin/guba.ts",
-        "module": () => import('@/routes/eastmoney/gerenzhongxin/guba.ts')
-      },
-      "/gerenzhongxin/trpl/:uid": {
-        "path": "/gerenzhongxin/trpl/:uid",
-        "categories": [
-          "finance"
-        ],
-        "view": 0,
-        "example": "/eastmoney/gerenzhongxin/trpl/2922094262312522",
-        "parameters": {
-          "uid": "用户id,即用户主页网址末尾的数字"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "guba.eastmoney.com"
-            ]
-          },
-          {
-            "source": [
-              "caifuhao.eastmoney.com"
-            ]
-          },
-          {
-            "source": [
-              "i.eastmoney.com/:uid"
-            ],
-            "target": "/gerenzhongxin/trpl/:uid"
-          }
-        ],
-        "name": "个人中心评论",
-        "maintainers": [
-          "AwesomeDog"
-        ],
-        "location": "gerenzhongxin/trpl.ts",
-        "module": () => import('@/routes/eastmoney/gerenzhongxin/trpl.ts')
-      },
       "/gerenzhongxin/cfh/:uid": {
         "path": "/gerenzhongxin/cfh/:uid",
         "categories": [
@@ -49113,6 +46832,92 @@ export default {
         ],
         "location": "gerenzhongxin/gather.ts",
         "module": () => import('@/routes/eastmoney/gerenzhongxin/gather.ts')
+      },
+      "/gerenzhongxin/guba/:uid": {
+        "path": "/gerenzhongxin/guba/:uid",
+        "categories": [
+          "finance"
+        ],
+        "view": 0,
+        "example": "/eastmoney/gerenzhongxin/guba/2922094262312522",
+        "parameters": {
+          "uid": "用户id,即用户主页网址末尾的数字"
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "guba.eastmoney.com"
+            ]
+          },
+          {
+            "source": [
+              "caifuhao.eastmoney.com"
+            ]
+          },
+          {
+            "source": [
+              "i.eastmoney.com/:uid"
+            ],
+            "target": "/gerenzhongxin/guba/:uid"
+          }
+        ],
+        "name": "个人中心帖子",
+        "maintainers": [
+          "AwesomeDog"
+        ],
+        "location": "gerenzhongxin/guba.ts",
+        "module": () => import('@/routes/eastmoney/gerenzhongxin/guba.ts')
+      },
+      "/gerenzhongxin/trpl/:uid": {
+        "path": "/gerenzhongxin/trpl/:uid",
+        "categories": [
+          "finance"
+        ],
+        "view": 0,
+        "example": "/eastmoney/gerenzhongxin/trpl/2922094262312522",
+        "parameters": {
+          "uid": "用户id,即用户主页网址末尾的数字"
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "guba.eastmoney.com"
+            ]
+          },
+          {
+            "source": [
+              "caifuhao.eastmoney.com"
+            ]
+          },
+          {
+            "source": [
+              "i.eastmoney.com/:uid"
+            ],
+            "target": "/gerenzhongxin/trpl/:uid"
+          }
+        ],
+        "name": "个人中心评论",
+        "maintainers": [
+          "AwesomeDog"
+        ],
+        "location": "gerenzhongxin/trpl.ts",
+        "module": () => import('@/routes/eastmoney/gerenzhongxin/trpl.ts')
       },
       "/report/:category": {
         "path": "/report/:category",
@@ -49327,6 +47132,47 @@ export default {
     "apiRoutes": {},
     "name": "東森新聞",
     "url": "ebc.net.tw"
+  },
+  "ebrun": {
+    "routes": {
+      "/news/:section?": {
+        "path": "/news/:section?",
+        "example": "/ebrun/news/information",
+        "name": "最新资讯和快讯",
+        "categories": [
+          "new-media"
+        ],
+        "maintainers": [
+          "DIYgod"
+        ],
+        "features": {
+          "requirePuppeteer": true
+        },
+        "parameters": {
+          "section": "information：最新资讯（默认）；newest：快讯。"
+        },
+        "radar": [
+          {
+            "source": [
+              "www.ebrun.com/information"
+            ],
+            "target": "/news/information"
+          },
+          {
+            "source": [
+              "www.ebrun.com/newest"
+            ],
+            "target": "/news/newest"
+          }
+        ],
+        "location": "news.ts",
+        "module": () => import('@/routes/ebrun/news.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "亿邦动力",
+    "url": "www.ebrun.com",
+    "lang": "zh-CN"
   },
   "ecnu": {
     "routes": {
@@ -51685,6 +49531,35 @@ export default {
     "url": "www.eurogamer.net",
     "lang": "en"
   },
+  "europa": {
+    "routes": {
+      "/ercc/maps": {
+        "path": "/ercc/maps",
+        "categories": [
+          "forecast"
+        ],
+        "example": "/europa/ercc/maps",
+        "radar": [
+          {
+            "source": [
+              "erccportal.jrc.ec.europa.eu/ECHO-Products/Maps"
+            ]
+          }
+        ],
+        "name": "ERCC Maps",
+        "maintainers": [
+          "TonyRL"
+        ],
+        "url": "erccportal.jrc.ec.europa.eu/ECHO-Products/Maps",
+        "location": "ercc-maps.ts",
+        "module": () => import('@/routes/europa/ercc-maps.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "European Union",
+    "url": "europa.eu",
+    "lang": "en"
+  },
   "europapress": {
     "routes": {
       "/:category?": {
@@ -52588,6 +50463,192 @@ export default {
     "apiRoutes": {},
     "name": "fanbox",
     "url": "www.fanbox.cc",
+    "lang": "zh-CN"
+  },
+  "fanfou": {
+    "routes": {
+      "/favorites/:uid": {
+        "path": "/favorites/:uid",
+        "categories": [
+          "social-media"
+        ],
+        "example": "/fanfou/favorites/wangxing",
+        "parameters": {
+          "uid": "用户的uid"
+        },
+        "name": "用户收藏",
+        "maintainers": [
+          "junbaor"
+        ],
+        "features": {
+          "requireConfig": [
+            {
+              "name": "FANFOU_CONSUMER_KEY",
+              "description": "饭否 Consumer Key"
+            },
+            {
+              "name": "FANFOU_CONSUMER_SECRET",
+              "description": "饭否 Consumer Secret"
+            },
+            {
+              "name": "FANFOU_USERNAME",
+              "description": "饭否用户名"
+            },
+            {
+              "name": "FANFOU_PASSWORD",
+              "description": "饭否密码"
+            }
+          ]
+        },
+        "location": "favorites.ts",
+        "module": () => import('@/routes/fanfou/favorites.ts')
+      },
+      "/home_timeline": {
+        "path": "/home_timeline",
+        "categories": [
+          "social-media"
+        ],
+        "example": "/fanfou/home_timeline",
+        "name": "当前登录用户的时间线",
+        "maintainers": [
+          "junbaor"
+        ],
+        "features": {
+          "requireConfig": [
+            {
+              "name": "FANFOU_CONSUMER_KEY",
+              "description": "饭否 Consumer Key"
+            },
+            {
+              "name": "FANFOU_CONSUMER_SECRET",
+              "description": "饭否 Consumer Secret"
+            },
+            {
+              "name": "FANFOU_USERNAME",
+              "description": "饭否用户名"
+            },
+            {
+              "name": "FANFOU_PASSWORD",
+              "description": "饭否密码"
+            }
+          ]
+        },
+        "location": "home-timeline.ts",
+        "module": () => import('@/routes/fanfou/home-timeline.ts')
+      },
+      "/public_timeline/:keyword": {
+        "path": "/public_timeline/:keyword",
+        "categories": [
+          "social-media"
+        ],
+        "example": "/fanfou/public_timeline/RSSHub",
+        "parameters": {
+          "keyword": "关键字"
+        },
+        "name": "搜索",
+        "maintainers": [
+          "junbaor"
+        ],
+        "features": {
+          "requireConfig": [
+            {
+              "name": "FANFOU_CONSUMER_KEY",
+              "description": "饭否 Consumer Key"
+            },
+            {
+              "name": "FANFOU_CONSUMER_SECRET",
+              "description": "饭否 Consumer Secret"
+            },
+            {
+              "name": "FANFOU_USERNAME",
+              "description": "饭否用户名"
+            },
+            {
+              "name": "FANFOU_PASSWORD",
+              "description": "饭否密码"
+            }
+          ]
+        },
+        "location": "public-timeline.ts",
+        "module": () => import('@/routes/fanfou/public-timeline.ts')
+      },
+      "/trends": {
+        "path": "/trends",
+        "categories": [
+          "social-media"
+        ],
+        "example": "/fanfou/trends",
+        "name": "热门话题",
+        "maintainers": [
+          "junbaor"
+        ],
+        "features": {
+          "requireConfig": [
+            {
+              "name": "FANFOU_CONSUMER_KEY",
+              "description": "饭否 Consumer Key"
+            },
+            {
+              "name": "FANFOU_CONSUMER_SECRET",
+              "description": "饭否 Consumer Secret"
+            },
+            {
+              "name": "FANFOU_USERNAME",
+              "description": "饭否用户名"
+            },
+            {
+              "name": "FANFOU_PASSWORD",
+              "description": "饭否密码"
+            }
+          ]
+        },
+        "location": "trends.ts",
+        "module": () => import('@/routes/fanfou/trends.ts')
+      },
+      "/user_timeline/:uid": {
+        "path": "/user_timeline/:uid",
+        "categories": [
+          "social-media"
+        ],
+        "example": "/fanfou/user_timeline/wangxing",
+        "parameters": {
+          "uid": "用户的uid"
+        },
+        "name": "用户动态",
+        "maintainers": [
+          "junbaor"
+        ],
+        "features": {
+          "requireConfig": [
+            {
+              "name": "FANFOU_CONSUMER_KEY",
+              "description": "饭否 Consumer Key"
+            },
+            {
+              "name": "FANFOU_CONSUMER_SECRET",
+              "description": "饭否 Consumer Secret"
+            },
+            {
+              "name": "FANFOU_USERNAME",
+              "description": "饭否用户名"
+            },
+            {
+              "name": "FANFOU_PASSWORD",
+              "description": "饭否密码"
+            }
+          ]
+        },
+        "location": "user-timeline.ts",
+        "module": () => import('@/routes/fanfou/user-timeline.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "饭否",
+    "url": "fanfou.com",
+    "categories": [
+      "social-media"
+    ],
+    "description": "部署时需要申请并配置饭否 Consumer Key、Consumer Secret、用户名和密码，具体见部署文档",
     "lang": "zh-CN"
   },
   "fangchan": {
@@ -58068,324 +56129,6 @@ export default {
   },
   "gcores": {
     "routes": {
-      "/categories/:id/:tab?": {
-        "path": "/categories/:id/:tab?",
-        "name": "分类",
-        "url": "www.gcores.com",
-        "maintainers": [
-          "MoguCloud",
-          "StevenRCE0",
-          "nczitzk"
-        ],
-        "example": "/gcores/categories/1/articles",
-        "parameters": {
-          "id": {
-            "description": "分类 ID，可在对应分类页 URL 中找到"
-          },
-          "tab": {
-            "description": "类型，默认为空，即全部，可在对应分类页 URL 中找到",
-            "options": [
-              {
-                "label": "全部",
-                "value": ""
-              },
-              {
-                "label": "播客",
-                "value": "radios"
-              },
-              {
-                "label": "文章",
-                "value": "articles"
-              },
-              {
-                "label": "资讯",
-                "value": "news"
-              },
-              {
-                "label": "视频",
-                "value": "videos"
-              }
-            ]
-          }
-        },
-        "description": "::: tip\n若订阅 [文章 - 文章](https://www.gcores.com/categories/1?tab=articles)，网址为 `https://www.gcores.com/categories/1?tab=articles`，请截取 `https://www.gcores.com/categories/` 到末尾的部分 `1` 作为 `id` 参数填入，截取 `articles` 作为 `tab` 参数填入，此时目标路由为 [`/gcores/categories/1/articles`](https://rsshub.app/gcores/categories/1/articles)。\n:::\n\n| 全部 | 播客   | 文章     | 资讯 | 视频   |\n| ---- | ------ | -------- | ---- | ------ |\n|      | radios | articles | news | videos |",
-        "categories": [
-          "game"
-        ],
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportRadar": true,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "title": "全部",
-            "source": [
-              "www.gcores.com/categories/:id"
-            ],
-            "target": "/categories/:id"
-          },
-          {
-            "title": "播客",
-            "source": [
-              "www.gcores.com/categories/:id"
-            ],
-            "target": "/categories/:id/radios"
-          },
-          {
-            "title": "文章",
-            "source": [
-              "www.gcores.com/categories/:id"
-            ],
-            "target": "/categories/:id/articles"
-          },
-          {
-            "title": "资讯",
-            "source": [
-              "www.gcores.com/categories/:id"
-            ],
-            "target": "/categories/:id/news"
-          },
-          {
-            "title": "视频",
-            "source": [
-              "www.gcores.com/categories/:id"
-            ],
-            "target": "/categories/:id/videos"
-          }
-        ],
-        "view": 0,
-        "location": "categories.ts",
-        "module": () => import('@/routes/gcores/categories.ts')
-      },
-      "/collections/:id/:tab?": {
-        "path": "/collections/:id/:tab?",
-        "name": "专题",
-        "url": "www.gcores.com",
-        "maintainers": [
-          "kudryavka1013",
-          "nczitzk"
-        ],
-        "example": "/gcores/collections/64/articles",
-        "parameters": {
-          "id": {
-            "description": "专题 ID，可在对应专题页 URL 中找到"
-          },
-          "tab": {
-            "description": "类型，默认为空，即全部，可在对应专题页 URL 中找到",
-            "options": [
-              {
-                "label": "全部",
-                "value": ""
-              },
-              {
-                "label": "播客",
-                "value": "radios"
-              },
-              {
-                "label": "文章",
-                "value": "articles"
-              },
-              {
-                "label": "资讯",
-                "value": "news"
-              },
-              {
-                "label": "视频",
-                "value": "videos"
-              }
-            ]
-          }
-        },
-        "description": "::: tip\n若订阅 [文章 - 文章](https://www.gcores.com/collections/64?tab=articles)，网址为 `https://www.gcores.com/collections/64?tab=articles`，请截取 `https://www.gcores.com/collections/` 到末尾的部分 `64` 作为 `id` 参数填入，截取 `articles` 作为 `tab` 参数填入，此时目标路由为 [`/gcores/collections/64/articles`](https://rsshub.app/gcores/collections/64/articles)。\n:::\n\n| 全部 | 播客   | 文章     | 资讯 | 视频   |\n| ---- | ------ | -------- | ---- | ------ |\n|      | radios | articles | news | videos |",
-        "categories": [
-          "game"
-        ],
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportRadar": true,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "title": "全部",
-            "source": [
-              "www.gcores.com/collections/:id"
-            ],
-            "target": "/collections/:id"
-          },
-          {
-            "title": "播客",
-            "source": [
-              "www.gcores.com/collections/:id"
-            ],
-            "target": "/collections/:id/radios"
-          },
-          {
-            "title": "文章",
-            "source": [
-              "www.gcores.com/collections/:id"
-            ],
-            "target": "/collections/:id/articles"
-          },
-          {
-            "title": "资讯",
-            "source": [
-              "www.gcores.com/collections/:id"
-            ],
-            "target": "/collections/:id/news"
-          },
-          {
-            "title": "视频",
-            "source": [
-              "www.gcores.com/collections/:id"
-            ],
-            "target": "/collections/:id/videos"
-          }
-        ],
-        "view": 0,
-        "location": "collections.ts",
-        "module": () => import('@/routes/gcores/collections.ts')
-      },
-      "/tags/:id/:tab?": {
-        "path": "/tags/:id/:tab?",
-        "name": "标签",
-        "url": "www.gcores.com",
-        "maintainers": [
-          "StevenRCE0",
-          "nczitzk"
-        ],
-        "example": "/gcores/tags/1/articles",
-        "parameters": {
-          "id": {
-            "description": "标签 ID，可在对应标签页 URL 中找到"
-          },
-          "tab": {
-            "description": "类型，默认为空，即全部，可在对应标签页 URL 中找到",
-            "options": [
-              {
-                "label": "全部",
-                "value": ""
-              },
-              {
-                "label": "播客",
-                "value": "radios"
-              },
-              {
-                "label": "文章",
-                "value": "articles"
-              },
-              {
-                "label": "资讯",
-                "value": "news"
-              },
-              {
-                "label": "视频",
-                "value": "videos"
-              }
-            ]
-          }
-        },
-        "description": "::: tip\n若订阅 [美国 - 文章](https://www.gcores.com/tags/1/originals?tab=articles)，网址为 `https://www.gcores.com/tags/1/originals?tab=articles`，请截取 `https://www.gcores.com/tags/` 到末尾 `/originals` 的部分 `1` 作为 `id` 参数填入，截取 `articles` 作为 `tab` 参数填入，此时目标路由为 [`/gcores/tags/1/articles`](https://rsshub.app/gcores/tags/1/articles)。\n:::\n\n| 全部 | 播客   | 文章     | 资讯 | 视频   |\n| ---- | ------ | -------- | ---- | ------ |\n|      | radios | articles | news | videos |",
-        "categories": [
-          "game"
-        ],
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportRadar": true,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "title": "全部",
-            "source": [
-              "www.gcores.com/tags/:id/originals"
-            ],
-            "target": "/tags/:id"
-          },
-          {
-            "title": "播客",
-            "source": [
-              "www.gcores.com/tags/:id/originals"
-            ],
-            "target": "/tags/:id/radios"
-          },
-          {
-            "title": "文章",
-            "source": [
-              "www.gcores.com/tags/:id/originals"
-            ],
-            "target": "/tags/:id/articles"
-          },
-          {
-            "title": "资讯",
-            "source": [
-              "www.gcores.com/tags/:id/originals"
-            ],
-            "target": "/tags/:id/news"
-          },
-          {
-            "title": "视频",
-            "source": [
-              "www.gcores.com/tags/:id/originals"
-            ],
-            "target": "/tags/:id/videos"
-          }
-        ],
-        "view": 0,
-        "location": "tags.ts",
-        "module": () => import('@/routes/gcores/tags.ts')
-      },
-      "/topics/:id/recommend": {
-        "path": "/topics/:id/recommend",
-        "name": "机组推荐",
-        "url": "www.gcores.com",
-        "maintainers": [
-          "nczitzk"
-        ],
-        "example": "/gcores/topics/581/recommend",
-        "parameters": {
-          "id": {
-            "description": "小组 ID，可在对应小组页 URL 中找到"
-          }
-        },
-        "description": "::: tip\n若订阅 [我的年度总结](https://www.gcores.com/topics/581)，网址为 `https://www.gcores.com/topics/581`，请截取 `https://www.gcores.com/topics/` 到末尾的部分 `581` 作为 `id` 参数填入，此时目标路由为 [`/gcores/topics/581/recommend`](https://rsshub.app/gcores/topics/581/recommend)。\n:::",
-        "categories": [
-          "game"
-        ],
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportRadar": true,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "www.gcores.com/topics/:id"
-            ],
-            "target": "/topics/:id/recommend"
-          }
-        ],
-        "view": 1,
-        "location": "topics.ts",
-        "module": () => import('@/routes/gcores/topics.ts')
-      },
       "/articles": {
         "path": "/articles",
         "name": "文章",
@@ -58490,6 +56233,100 @@ export default {
         "location": "categories-videos.ts",
         "module": () => import('@/routes/gcores/categories-videos.ts')
       },
+      "/categories/:id/:tab?": {
+        "path": "/categories/:id/:tab?",
+        "name": "分类",
+        "url": "www.gcores.com",
+        "maintainers": [
+          "MoguCloud",
+          "StevenRCE0",
+          "nczitzk"
+        ],
+        "example": "/gcores/categories/1/articles",
+        "parameters": {
+          "id": {
+            "description": "分类 ID，可在对应分类页 URL 中找到"
+          },
+          "tab": {
+            "description": "类型，默认为空，即全部，可在对应分类页 URL 中找到",
+            "options": [
+              {
+                "label": "全部",
+                "value": ""
+              },
+              {
+                "label": "播客",
+                "value": "radios"
+              },
+              {
+                "label": "文章",
+                "value": "articles"
+              },
+              {
+                "label": "资讯",
+                "value": "news"
+              },
+              {
+                "label": "视频",
+                "value": "videos"
+              }
+            ]
+          }
+        },
+        "description": "::: tip\n若订阅 [文章 - 文章](https://www.gcores.com/categories/1?tab=articles)，网址为 `https://www.gcores.com/categories/1?tab=articles`，请截取 `https://www.gcores.com/categories/` 到末尾的部分 `1` 作为 `id` 参数填入，截取 `articles` 作为 `tab` 参数填入，此时目标路由为 [`/gcores/categories/1/articles`](https://rsshub.app/gcores/categories/1/articles)。\n:::\n\n| 全部 | 播客   | 文章     | 资讯 | 视频   |\n| ---- | ------ | -------- | ---- | ------ |\n|      | radios | articles | news | videos |",
+        "categories": [
+          "game"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportRadar": true,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "title": "全部",
+            "source": [
+              "www.gcores.com/categories/:id"
+            ],
+            "target": "/categories/:id"
+          },
+          {
+            "title": "播客",
+            "source": [
+              "www.gcores.com/categories/:id"
+            ],
+            "target": "/categories/:id/radios"
+          },
+          {
+            "title": "文章",
+            "source": [
+              "www.gcores.com/categories/:id"
+            ],
+            "target": "/categories/:id/articles"
+          },
+          {
+            "title": "资讯",
+            "source": [
+              "www.gcores.com/categories/:id"
+            ],
+            "target": "/categories/:id/news"
+          },
+          {
+            "title": "视频",
+            "source": [
+              "www.gcores.com/categories/:id"
+            ],
+            "target": "/categories/:id/videos"
+          }
+        ],
+        "view": 0,
+        "location": "categories.ts",
+        "module": () => import('@/routes/gcores/categories.ts')
+      },
       "/collections/:id/radios": {
         "path": "/collections/:id/radios",
         "name": "专题 - 播客",
@@ -58553,6 +56390,99 @@ export default {
         "view": 3,
         "location": "collections-videos.ts",
         "module": () => import('@/routes/gcores/collections-videos.ts')
+      },
+      "/collections/:id/:tab?": {
+        "path": "/collections/:id/:tab?",
+        "name": "专题",
+        "url": "www.gcores.com",
+        "maintainers": [
+          "kudryavka1013",
+          "nczitzk"
+        ],
+        "example": "/gcores/collections/64/articles",
+        "parameters": {
+          "id": {
+            "description": "专题 ID，可在对应专题页 URL 中找到"
+          },
+          "tab": {
+            "description": "类型，默认为空，即全部，可在对应专题页 URL 中找到",
+            "options": [
+              {
+                "label": "全部",
+                "value": ""
+              },
+              {
+                "label": "播客",
+                "value": "radios"
+              },
+              {
+                "label": "文章",
+                "value": "articles"
+              },
+              {
+                "label": "资讯",
+                "value": "news"
+              },
+              {
+                "label": "视频",
+                "value": "videos"
+              }
+            ]
+          }
+        },
+        "description": "::: tip\n若订阅 [文章 - 文章](https://www.gcores.com/collections/64?tab=articles)，网址为 `https://www.gcores.com/collections/64?tab=articles`，请截取 `https://www.gcores.com/collections/` 到末尾的部分 `64` 作为 `id` 参数填入，截取 `articles` 作为 `tab` 参数填入，此时目标路由为 [`/gcores/collections/64/articles`](https://rsshub.app/gcores/collections/64/articles)。\n:::\n\n| 全部 | 播客   | 文章     | 资讯 | 视频   |\n| ---- | ------ | -------- | ---- | ------ |\n|      | radios | articles | news | videos |",
+        "categories": [
+          "game"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportRadar": true,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "title": "全部",
+            "source": [
+              "www.gcores.com/collections/:id"
+            ],
+            "target": "/collections/:id"
+          },
+          {
+            "title": "播客",
+            "source": [
+              "www.gcores.com/collections/:id"
+            ],
+            "target": "/collections/:id/radios"
+          },
+          {
+            "title": "文章",
+            "source": [
+              "www.gcores.com/collections/:id"
+            ],
+            "target": "/collections/:id/articles"
+          },
+          {
+            "title": "资讯",
+            "source": [
+              "www.gcores.com/collections/:id"
+            ],
+            "target": "/collections/:id/news"
+          },
+          {
+            "title": "视频",
+            "source": [
+              "www.gcores.com/collections/:id"
+            ],
+            "target": "/collections/:id/videos"
+          }
+        ],
+        "view": 0,
+        "location": "collections.ts",
+        "module": () => import('@/routes/gcores/collections.ts')
       },
       "/news": {
         "path": "/news",
@@ -58721,6 +56651,99 @@ export default {
         "location": "tags-videos.ts",
         "module": () => import('@/routes/gcores/tags-videos.ts')
       },
+      "/tags/:id/:tab?": {
+        "path": "/tags/:id/:tab?",
+        "name": "标签",
+        "url": "www.gcores.com",
+        "maintainers": [
+          "StevenRCE0",
+          "nczitzk"
+        ],
+        "example": "/gcores/tags/1/articles",
+        "parameters": {
+          "id": {
+            "description": "标签 ID，可在对应标签页 URL 中找到"
+          },
+          "tab": {
+            "description": "类型，默认为空，即全部，可在对应标签页 URL 中找到",
+            "options": [
+              {
+                "label": "全部",
+                "value": ""
+              },
+              {
+                "label": "播客",
+                "value": "radios"
+              },
+              {
+                "label": "文章",
+                "value": "articles"
+              },
+              {
+                "label": "资讯",
+                "value": "news"
+              },
+              {
+                "label": "视频",
+                "value": "videos"
+              }
+            ]
+          }
+        },
+        "description": "::: tip\n若订阅 [美国 - 文章](https://www.gcores.com/tags/1/originals?tab=articles)，网址为 `https://www.gcores.com/tags/1/originals?tab=articles`，请截取 `https://www.gcores.com/tags/` 到末尾 `/originals` 的部分 `1` 作为 `id` 参数填入，截取 `articles` 作为 `tab` 参数填入，此时目标路由为 [`/gcores/tags/1/articles`](https://rsshub.app/gcores/tags/1/articles)。\n:::\n\n| 全部 | 播客   | 文章     | 资讯 | 视频   |\n| ---- | ------ | -------- | ---- | ------ |\n|      | radios | articles | news | videos |",
+        "categories": [
+          "game"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportRadar": true,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "title": "全部",
+            "source": [
+              "www.gcores.com/tags/:id/originals"
+            ],
+            "target": "/tags/:id"
+          },
+          {
+            "title": "播客",
+            "source": [
+              "www.gcores.com/tags/:id/originals"
+            ],
+            "target": "/tags/:id/radios"
+          },
+          {
+            "title": "文章",
+            "source": [
+              "www.gcores.com/tags/:id/originals"
+            ],
+            "target": "/tags/:id/articles"
+          },
+          {
+            "title": "资讯",
+            "source": [
+              "www.gcores.com/tags/:id/originals"
+            ],
+            "target": "/tags/:id/news"
+          },
+          {
+            "title": "视频",
+            "source": [
+              "www.gcores.com/tags/:id/originals"
+            ],
+            "target": "/tags/:id/videos"
+          }
+        ],
+        "view": 0,
+        "location": "tags.ts",
+        "module": () => import('@/routes/gcores/tags.ts')
+      },
       "/topics/recommend": {
         "path": "/topics/recommend",
         "name": "全部机组推荐",
@@ -58752,6 +56775,44 @@ export default {
         "view": 1,
         "location": "topics-all.ts",
         "module": () => import('@/routes/gcores/topics-all.ts')
+      },
+      "/topics/:id/recommend": {
+        "path": "/topics/:id/recommend",
+        "name": "机组推荐",
+        "url": "www.gcores.com",
+        "maintainers": [
+          "nczitzk"
+        ],
+        "example": "/gcores/topics/581/recommend",
+        "parameters": {
+          "id": {
+            "description": "小组 ID，可在对应小组页 URL 中找到"
+          }
+        },
+        "description": "::: tip\n若订阅 [我的年度总结](https://www.gcores.com/topics/581)，网址为 `https://www.gcores.com/topics/581`，请截取 `https://www.gcores.com/topics/` 到末尾的部分 `581` 作为 `id` 参数填入，此时目标路由为 [`/gcores/topics/581/recommend`](https://rsshub.app/gcores/topics/581/recommend)。\n:::",
+        "categories": [
+          "game"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportRadar": true,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "www.gcores.com/topics/:id"
+            ],
+            "target": "/topics/:id/recommend"
+          }
+        ],
+        "view": 1,
+        "location": "topics.ts",
+        "module": () => import('@/routes/gcores/topics.ts')
       },
       "/users/:id/radios": {
         "path": "/users/:id/radios",
@@ -62476,51 +60537,6 @@ export default {
   },
   "google": {
     "routes": {
-      "/play/:id/:lang?": {
-        "name": "Play Store Update",
-        "path": "/play/:id/:lang?",
-        "categories": [
-          "program-update"
-        ],
-        "example": "/google/play/net.dinglisch.android.taskerm",
-        "parameters": {
-          "id": "Package id, can be found in url",
-          "lang": {
-            "description": "language",
-            "options": [
-              {
-                "value": "en-us",
-                "label": "English"
-              },
-              {
-                "value": "zh-cn",
-                "label": "简体中文"
-              }
-            ],
-            "default": "en-us"
-          }
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "play.google.com/store/apps/details?id=:id"
-            ]
-          }
-        ],
-        "maintainers": [
-          "surwall"
-        ],
-        "location": "play.ts",
-        "module": () => import('@/routes/google/play.ts')
-      },
       "/album/:id": {
         "path": "/album/:id",
         "categories": [
@@ -62813,6 +60829,51 @@ export default {
         ],
         "location": "news.tsx",
         "module": () => import('@/routes/google/news.tsx')
+      },
+      "/play/:id/:lang?": {
+        "name": "Play Store Update",
+        "path": "/play/:id/:lang?",
+        "categories": [
+          "program-update"
+        ],
+        "example": "/google/play/net.dinglisch.android.taskerm",
+        "parameters": {
+          "id": "Package id, can be found in url",
+          "lang": {
+            "description": "language",
+            "options": [
+              {
+                "value": "en-us",
+                "label": "English"
+              },
+              {
+                "value": "zh-cn",
+                "label": "简体中文"
+              }
+            ],
+            "default": "en-us"
+          }
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "play.google.com/store/apps/details?id=:id"
+            ]
+          }
+        ],
+        "maintainers": [
+          "surwall"
+        ],
+        "location": "play.ts",
+        "module": () => import('@/routes/google/play.ts')
       },
       "/research": {
         "path": "/research",
@@ -66971,7 +65032,7 @@ export default {
         ],
         "example": "/gov/mof/bond",
         "parameters": {
-          "category": "专题，见下表，默认为国债管理工作动态"
+          "category": "栏目，见下表，默认为工作动态"
         },
         "features": {
           "requireConfig": false,
@@ -66981,11 +65042,11 @@ export default {
           "supportPodcast": false,
           "supportScihub": false
         },
-        "name": "专题",
+        "name": "债务管理司",
         "maintainers": [
           "la3rence"
         ],
-        "description": "#### 政府债券管理\n\n| 国债管理工作动态 | 记账式国债 (含特别国债) 发行 | 储蓄国债发行 | 地方政府债券管理      |\n| ---------------- | ---------------------------- | ------------ | --------------------- |\n| gzfxgzdt         | gzfxzjs                      | gzfxdzs      | difangzhengfuzhaiquan |",
+        "description": "| 工作动态 | 政策规章 | 业务公告 | 统计数据 |\n| -------- | -------- | -------- | -------- |\n| gzdt     | zcgz     | ywgg     | tjsj     |",
         "location": "bond.ts",
         "module": () => import('@/routes/gov/mof/bond.ts')
       },
@@ -71088,7 +69149,7 @@ export default {
         ],
         "example": "/gov/zhengce/zhengceku/bmwj",
         "parameters": {
-          "department": "库名"
+          "department": "库名，`gwywj` 为国务院文件，`bmwj` 为国务院部门文件"
         },
         "features": {
           "requireConfig": false,
@@ -71285,6 +69346,36 @@ export default {
   },
   "gq": {
     "routes": {
+      "/news": {
+        "path": "/news",
+        "categories": [
+          "traditional-media"
+        ],
+        "view": 0,
+        "example": "/gq/news",
+        "parameters": {},
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "gq.com/"
+            ]
+          }
+        ],
+        "name": "News",
+        "maintainers": [
+          "IvanWng97"
+        ],
+        "location": "news.ts",
+        "module": () => import('@/routes/gq/news.ts')
+      },
       "/tw/:category/:subcategory?": {
         "path": "/tw/:category/:subcategory?",
         "categories": [
@@ -71320,36 +69411,6 @@ export default {
         "description": "GQ 台灣 最新內容，可選擇類別與子類別",
         "location": "tw/tw.ts",
         "module": () => import('@/routes/gq/tw/tw.ts')
-      },
-      "/news": {
-        "path": "/news",
-        "categories": [
-          "traditional-media"
-        ],
-        "view": 0,
-        "example": "/gq/news",
-        "parameters": {},
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "gq.com/"
-            ]
-          }
-        ],
-        "name": "News",
-        "maintainers": [
-          "IvanWng97"
-        ],
-        "location": "news.ts",
-        "module": () => import('@/routes/gq/news.ts')
       }
     },
     "apiRoutes": {},
@@ -75159,6 +73220,49 @@ export default {
     "url": "hinatazaka46.com",
     "lang": "ja"
   },
+  "hiring.cafe": {
+    "routes": {
+      "/jobs/:keywords": {
+        "path": "/jobs/:keywords",
+        "categories": [
+          "other"
+        ],
+        "example": "/hiring.cafe/jobs/sustainability",
+        "parameters": {
+          "keywords": "Keywords to search for"
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": true,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "hiring.cafe"
+            ]
+          }
+        ],
+        "description": "Search uses the current public website’s default region, which HiringCafe selects from the visitor’s location. Public job summaries are included when full descriptions are unavailable.",
+        "name": "Jobs",
+        "maintainers": [
+          "mintyfrankie"
+        ],
+        "location": "jobs.tsx",
+        "module": () => import('@/routes/hiring.cafe/jobs.tsx')
+      }
+    },
+    "apiRoutes": {},
+    "name": "HiringCafe",
+    "url": "hiringcafe.com",
+    "description": "HiringCafe is a platform for job seekers to find job opportunities and for employers to post job listings.",
+    "zh": {
+      "name": "HiringCafe"
+    }
+  },
   "hit": {
     "routes": {
       "/hitgs/:id?": {
@@ -75335,6 +73439,41 @@ export default {
     "url": "www.hit.edu.cn",
     "description": "::: warning\n哈工大网站疑似禁止了`rsshub.app`的访问，使用路由需要自行 [部署](https://docs.rsshub.app/deploy/)。\n:::",
     "lang": "zh-CN"
+  },
+  "hitcon": {
+    "routes": {
+      "/zeroday/vulnerability/:status?": {
+        "name": "漏洞",
+        "categories": [
+          "programming"
+        ],
+        "path": "/zeroday/vulnerability/:status?",
+        "example": "/hitcon/zeroday/vulnerability",
+        "parameters": {
+          "status": "漏洞状态，见下表"
+        },
+        "maintainers": [
+          "KarasuShin"
+        ],
+        "radar": [
+          {
+            "source": [
+              "zeroday.hitcon.org/vulnerability/:status?"
+            ]
+          }
+        ],
+        "features": {
+          "requirePuppeteer": true
+        },
+        "description": "| 缺省   | all  | closed | disclosed | patching |\n| ------ | ---- | ------ | --------- | -------- |\n| 活動中 | 全部 | 關閉   | 公開      | 修補中   |",
+        "location": "zeroday.tsx",
+        "module": () => import('@/routes/hitcon/zeroday.tsx')
+      }
+    },
+    "apiRoutes": {},
+    "name": "HITCON",
+    "url": "hitcon.org",
+    "lang": "zh-TW"
   },
   "hitsz": {
     "routes": {
@@ -76398,6 +74537,54 @@ export default {
     "description": "来自香港天文台的全球地震记录",
     "lang": "zh-HK"
   },
+  "hkushop": {
+    "routes": {
+      "/vinyl/:cat?": {
+        "path": "/vinyl/:cat?",
+        "categories": [
+          "shopping"
+        ],
+        "example": "/hkushop/vinyl",
+        "parameters": {
+          "cat": "分类，见下表，默认不分类"
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": true,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false,
+          "supportRadar": true
+        },
+        "radar": [
+          {
+            "source": [
+              "hkushop.com/vinyl-or-picture-lp.html",
+              "hkushop.com/"
+            ],
+            "target": "/vinyl"
+          }
+        ],
+        "name": "黑胶专区",
+        "maintainers": [
+          "gideonsenku"
+        ],
+        "description": "常见分类:\n\n| 華語音樂 | 經典復刻 | 古典跨界 | 爵士音樂 | 國際音樂 | 電影原聲帶 | 黑膠日本音樂 |\n| -------- | -------- | -------- | -------- | -------- | ---------- | ------------ |\n| 37       | 38       | 40       | 41       | 39       | 170        | 224          |",
+        "url": "hkushop.com/vinyl-or-picture-lp.html",
+        "location": "vinyl-or-picture-lp.ts",
+        "module": () => import('@/routes/hkushop/vinyl-or-picture-lp.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "環球唱片(香港)官方網上商店",
+    "url": "hkushop.com",
+    "lang": "zh-HK",
+    "categories": [
+      "shopping"
+    ],
+    "description": "環球唱片 (香港) 官方網上商店"
+  },
   "hlju": {
     "routes": {
       "/news/:category?": {
@@ -77172,7 +75359,7 @@ export default {
         ],
         "example": "/hotukdeals/hot",
         "parameters": {
-          "type": "should be one of highlights, hot, new, discussed"
+          "type": "should be one of highlights, hot, new"
         },
         "features": {
           "requireConfig": false,
@@ -77976,16 +76163,16 @@ export default {
           },
           {
             "source": [
-              "uae.hrbeu.edu.cn/kxyj/kydt.htm"
+              "uae.hrbeu.edu.cn/kxyj/kykx.htm"
             ],
-            "target": "/uae/kxyj-kydt"
+            "target": "/uae/kxyj-kykx"
           }
         ],
         "name": "水声工程学院",
         "maintainers": [
           "Derekmini"
         ],
-        "description": "| 新闻动态 | 通知公告 | 科学研究 / 科研动态 |\n| :------: | :------: | :-----------------: |\n|   xwdt   |   tzgg   |      kxyj-kydt      |",
+        "description": "| 新闻动态 | 通知公告 | 科学研究 / 科研快讯 |\n| :------: | :------: | :-----------------: |\n|   xwdt   |   tzgg   |      kxyj-kykx      |",
         "location": "uae/news.ts",
         "module": () => import('@/routes/hrbeu/uae/news.ts')
       },
@@ -78621,7 +76808,7 @@ export default {
           "yuxinliu-alex"
         ],
         "url": "huanqiu.com/",
-        "description": "| 国内新闻 | 国际新闻 | 军事 | 台海   | 评论    |\n| -------- | -------- | ---- | ------ | ------- |\n| china    | world    | mil  | taiwai | opinion |",
+        "description": "| 国内新闻 | 国际新闻 | 军事 | 台海   | 评论    |\n| -------- | -------- | ---- | ------ | ------- |\n| china    | world    | mil  | taiwan | opinion |",
         "location": "index.ts",
         "module": () => import('@/routes/huanqiu/index.ts')
       }
@@ -79649,6 +77836,67 @@ export default {
   },
   "hupu": {
     "routes": {
+      "/all/:id?": {
+        "path": "/all/:id?",
+        "categories": [
+          "bbs"
+        ],
+        "example": "/hupu/all/topic-daily",
+        "parameters": {
+          "id": "编号，可在对应热帖版面 URL 中找到，默认为步行街每日话题"
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "bbs.hupu.com/topic-daily"
+            ],
+            "target": "/all/topic-daily"
+          }
+        ],
+        "name": "热帖",
+        "maintainers": [
+          "nczitzk"
+        ],
+        "description": "::: tip\n更多热帖版面参见 [论坛](https://bbs.hupu.com)\n:::",
+        "location": "all.ts",
+        "module": () => import('@/routes/hupu/all.ts')
+      },
+      "/bxj/:id?/:order?": {
+        "path": "/bxj/:id?/:order?",
+        "categories": [
+          "bbs"
+        ],
+        "example": "/hupu/bbs/topic-daily",
+        "parameters": {
+          "id": "编号，可在对应社区 URL 中找到，默认为#步行街主干道",
+          "order": "排序方式，可选 `0` 即 最新回复 或 `1` 即 最新发布，默认为最新发布"
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [],
+        "name": "社区",
+        "maintainers": [
+          "LogicJake",
+          "nczitzk"
+        ],
+        "description": "::: tip\n更多社区参见 [社区](https://bbs.hupu.com)\n:::",
+        "location": "bbs-bxj.ts",
+        "module": () => import('@/routes/hupu/bbs-bxj.ts')
+      },
       "/bbs/:id?/:order?": {
         "path": "/bbs/:id?/:order?",
         "categories": [
@@ -79683,6 +77931,47 @@ export default {
         "description": "::: tip\n更多社区参见 [社区](https://bbs.hupu.com)\n:::",
         "location": "bbs.tsx",
         "module": () => import('@/routes/hupu/bbs.tsx')
+      },
+      "/dept/:category?": {
+        "path": "/dept/:category?",
+        "name": "移动版",
+        "url": "m.hupu.com",
+        "maintainers": [
+          "nczitzk",
+          "hyoban"
+        ],
+        "example": "/hupu/nba",
+        "parameters": {
+          "category": {
+            "description": "分类，可选值：nba、cba、soccer，默认为空（首页）",
+            "default": "",
+            "options": [
+              {
+                "label": "NBA",
+                "value": "nba"
+              },
+              {
+                "label": "CBA",
+                "value": "cba"
+              },
+              {
+                "label": "足球",
+                "value": "soccer"
+              },
+              {
+                "label": "首页",
+                "value": ""
+              }
+            ]
+          }
+        },
+        "description": "::: tip\n电竞分类参见 [游戏热帖](https://bbs.hupu.com/all-gg) 的对应路由 [`/hupu/all/all-gg`](https://rsshub.app/hupu/all/all-gg)。\n:::",
+        "categories": [
+          "bbs"
+        ],
+        "radar": [],
+        "location": "index-dept.ts",
+        "module": () => import('@/routes/hupu/index-dept.ts')
       },
       "/:category?": {
         "path": "/:category?",
@@ -79749,108 +78038,6 @@ export default {
         ],
         "location": "index.ts",
         "module": () => import('@/routes/hupu/index.ts')
-      },
-      "/all/:id?": {
-        "path": "/all/:id?",
-        "categories": [
-          "bbs"
-        ],
-        "example": "/hupu/all/topic-daily",
-        "parameters": {
-          "id": "编号，可在对应热帖版面 URL 中找到，默认为步行街每日话题"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "bbs.hupu.com/topic-daily"
-            ],
-            "target": "/all/topic-daily"
-          }
-        ],
-        "name": "热帖",
-        "maintainers": [
-          "nczitzk"
-        ],
-        "description": "::: tip\n更多热帖版面参见 [论坛](https://bbs.hupu.com)\n:::",
-        "location": "all.tsx",
-        "module": () => import('@/routes/hupu/all.tsx')
-      },
-      "/bxj/:id?/:order?": {
-        "path": "/bxj/:id?/:order?",
-        "categories": [
-          "bbs"
-        ],
-        "example": "/hupu/bbs/topic-daily",
-        "parameters": {
-          "id": "编号，可在对应社区 URL 中找到，默认为#步行街主干道",
-          "order": "排序方式，可选 `0` 即 最新回复 或 `1` 即 最新发布，默认为最新发布"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [],
-        "name": "社区",
-        "maintainers": [
-          "LogicJake",
-          "nczitzk"
-        ],
-        "description": "::: tip\n更多社区参见 [社区](https://bbs.hupu.com)\n:::",
-        "location": "bbs-bxj.ts",
-        "module": () => import('@/routes/hupu/bbs-bxj.ts')
-      },
-      "/dept/:category?": {
-        "path": "/dept/:category?",
-        "name": "移动版",
-        "url": "m.hupu.com",
-        "maintainers": [
-          "nczitzk",
-          "hyoban"
-        ],
-        "example": "/hupu/nba",
-        "parameters": {
-          "category": {
-            "description": "分类，可选值：nba、cba、soccer，默认为空（首页）",
-            "default": "",
-            "options": [
-              {
-                "label": "NBA",
-                "value": "nba"
-              },
-              {
-                "label": "CBA",
-                "value": "cba"
-              },
-              {
-                "label": "足球",
-                "value": "soccer"
-              },
-              {
-                "label": "首页",
-                "value": ""
-              }
-            ]
-          }
-        },
-        "description": "::: tip\n电竞分类参见 [游戏热帖](https://bbs.hupu.com/all-gg) 的对应路由 [`/hupu/all/all-gg`](https://rsshub.app/hupu/all/all-gg)。\n:::",
-        "categories": [
-          "bbs"
-        ],
-        "radar": [],
-        "location": "index-dept.ts",
-        "module": () => import('@/routes/hupu/index-dept.ts')
       },
       "/news/:team": {
         "path": "/news/:team",
@@ -79971,7 +78158,7 @@ export default {
         "maintainers": [
           "budui"
         ],
-        "description": "| 最新 | 党政 | 科研 | 本科生 | 研究生 | 学工思政 | 离退休 |\n| ---- | ---- | ---- | ------ | ------ | -------- | ------ |\n|      | dz   | ky   | bk     | yjs    | xgsz     | litui  |",
+        "description": "| 最新 | 党政 | 科研 | 本科生 | 研究生 | 学工思政 | 离退休 |\n| ---- | ---- | ---- | ------ | ------ | -------- | ------ |\n|      | dz   | ky   | bks    | yjs    | xgsz     | litui  |",
         "location": "aia/notice.ts",
         "module": () => import('@/routes/hust/aia/notice.ts')
       },
@@ -79999,7 +78186,7 @@ export default {
         "maintainers": [
           "budui"
         ],
-        "description": "| 最新 | 党政 | 科研 | 本科生 | 研究生 | 学工思政 | 离退休 |\n| ---- | ---- | ---- | ------ | ------ | -------- | ------ |\n|      | dz   | ky   | bk     | yjs    | xgsz     | litui  |",
+        "description": "| 最新 | 党政 | 科研 | 本科生 | 研究生 | 学工思政 | 离退休 |\n| ---- | ---- | ---- | ------ | ------ | -------- | ------ |\n|      | dz   | ky   | bks    | yjs    | xgsz     | litui  |",
         "location": "aia/notice.ts",
         "module": () => import('@/routes/hust/aia/notice.ts')
       },
@@ -81793,7 +79980,36 @@ export default {
   "idaily": {
     "routes": {
       "/:language?": {
-        "path": "/:language?",
+        "path": [
+          "/:language?",
+          "/today/:language?"
+        ],
+        "name": "每日环球视野",
+        "example": "/idaily",
+        "maintainers": [
+          "zphw",
+          "nczitzk"
+        ],
+        "parameters": {
+          "language": "语言，见下表，默认为简体中文"
+        },
+        "radar": [
+          {
+            "source": [
+              "idai.ly/"
+            ],
+            "target": "/"
+          }
+        ],
+        "description": "| 简体中文 | 繁体中文 |\n| -------- | -------- |\n| zh-hans  | zh-hant  |",
+        "location": "index.tsx",
+        "module": () => import('@/routes/idaily/index.tsx')
+      },
+      "/today/:language?": {
+        "path": [
+          "/:language?",
+          "/today/:language?"
+        ],
         "name": "每日环球视野",
         "example": "/idaily",
         "maintainers": [
@@ -82392,6 +80608,54 @@ export default {
     "url": "www.ifnews.com",
     "lang": "zh-CN"
   },
+  "ifs": {
+    "routes": {
+      "/research/:section?": {
+        "path": "/research/:section?",
+        "example": "/ifs/research/reports",
+        "name": "Research and analysis",
+        "categories": [
+          "finance"
+        ],
+        "maintainers": [
+          "DIYgod"
+        ],
+        "features": {
+          "requirePuppeteer": true
+        },
+        "parameters": {
+          "section": "reports (default), press-releases or explainers."
+        },
+        "description": "Includes the article content available on the website and a PDF attachment when provided. Some reports publish an executive summary online and the complete report as a PDF.",
+        "radar": [
+          {
+            "source": [
+              "ifs.org.uk/research-and-analysis/reports"
+            ],
+            "target": "/research/reports"
+          },
+          {
+            "source": [
+              "ifs.org.uk/research-and-analysis/press-releases"
+            ],
+            "target": "/research/press-releases"
+          },
+          {
+            "source": [
+              "ifs.org.uk/explainers"
+            ],
+            "target": "/research/explainers"
+          }
+        ],
+        "location": "research.ts",
+        "module": () => import('@/routes/ifs/research.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "Institute for Fiscal Studies",
+    "url": "ifs.org.uk",
+    "lang": "en"
+  },
   "ifun": {
     "routes": {
       "/n/category/:id?": {
@@ -82829,6 +81093,34 @@ export default {
     "url": "iknowwhatyoudownload.com",
     "description": "",
     "lang": "en"
+  },
+  "im2maker": {
+    "routes": {
+      "/:channel?": {
+        "path": "/:channel?",
+        "categories": [
+          "new-media"
+        ],
+        "example": "/im2maker",
+        "parameters": {
+          "channel": "默认不填为 最新文章 ，频道如下"
+        },
+        "description": "| 最新文章 | 行业快讯 | 行业观察 | 镁客请讲 | 硬科技 100 人 | 投融界   | 万象       |\n| -------- | -------- | -------- | -------- | ------------- | -------- | ---------- |\n|          | fresh    | industry | talk     | intech        | investor | everything |",
+        "name": "频道",
+        "maintainers": [
+          "jin1218scu"
+        ],
+        "features": {
+          "requirePuppeteer": true
+        },
+        "location": "index.ts",
+        "module": () => import('@/routes/im2maker/index.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "镁客网",
+    "url": "www.im2maker.com",
+    "lang": "zh-CN"
   },
   "imagemagick": {
     "routes": {
@@ -83723,6 +82015,24 @@ export default {
   },
   "inoreader": {
     "routes": {
+      "/html_clip/:user/:tag": {
+        "path": "/html_clip/:user/:tag",
+        "example": "/inoreader/html_clip/1005137674/user-favorites",
+        "parameters": {
+          "user": "User id, can be found in the HTML clip URL",
+          "tag": "Tag name, can be found in the HTML clip URL"
+        },
+        "categories": [
+          "reading"
+        ],
+        "view": 0,
+        "name": "HTML Clip",
+        "maintainers": [
+          "IvanWng97"
+        ],
+        "location": "index.ts",
+        "module": () => import('@/routes/inoreader/index.ts')
+      },
       "/rss/:user/:tag": {
         "path": "/rss/:user/:tag",
         "categories": [
@@ -83748,24 +82058,6 @@ export default {
         ],
         "location": "rss.ts",
         "module": () => import('@/routes/inoreader/rss.ts')
-      },
-      "/html_clip/:user/:tag": {
-        "path": "/html_clip/:user/:tag",
-        "example": "/inoreader/html_clip/1005137674/user-favorites",
-        "parameters": {
-          "user": "User id, can be found in the HTML clip URL",
-          "tag": "Tag name, can be found in the HTML clip URL"
-        },
-        "categories": [
-          "reading"
-        ],
-        "view": 0,
-        "name": "HTML Clip",
-        "maintainers": [
-          "IvanWng97"
-        ],
-        "location": "index.ts",
-        "module": () => import('@/routes/inoreader/index.ts')
       }
     },
     "apiRoutes": {},
@@ -85007,105 +83299,6 @@ export default {
   },
   "iresearch": {
     "routes": {
-      "/weekly/:id?": {
-        "path": "/weekly/:id?",
-        "name": "周度市场观察",
-        "url": "www.iresearch.com.cn",
-        "maintainers": [
-          "nczitzk"
-        ],
-        "example": "/iresearch/weekly",
-        "parameters": {
-          "id": {
-            "description": "行业 ID，默认为全部，即全部行业，可在对应行业页 URL 中找到",
-            "options": [
-              {
-                "label": "全部",
-                "value": ""
-              },
-              {
-                "label": "家电行业",
-                "value": "1"
-              },
-              {
-                "label": "服装行业",
-                "value": "2"
-              },
-              {
-                "label": "美妆行业",
-                "value": "3"
-              },
-              {
-                "label": "食品饮料行业",
-                "value": "4"
-              },
-              {
-                "label": "酒行业",
-                "value": "5"
-              }
-            ]
-          }
-        },
-        "description": "::: tip\n订阅 [家电行业](https://www.iresearch.com.cn/report.shtml?type=3\\&classId=1)，其源网址为 `https://www.iresearch.com.cn/report.shtml?type=3&classId=1`，请参考该 URL 指定部分构成参数，此时路由为 [`/iresearch/weekly/家电行业`](https://rsshub.app/iresearch/weekly/家电行业) 或 [`/iresearch/weekly/1`](https://rsshub.app/iresearch/weekly/1)。\n:::\n\n| 名称                                                                        | ID                                           |\n| --------------------------------------------------------------------------- | -------------------------------------------- |\n| [家电行业](https://www.iresearch.com.cn/report.shtml?type=3\\&classId=1)     | [1](https://rsshub.app/iresearch/report/3/1) |\n| [服装行业](https://www.iresearch.com.cn/report.shtml?type=3\\&classId=2)     | [2](https://rsshub.app/iresearch/report/3/2) |\n| [美妆行业](https://www.iresearch.com.cn/report.shtml?type=3\\&classId=3)     | [3](https://rsshub.app/iresearch/report/3/3) |\n| [食品饮料行业](https://www.iresearch.com.cn/report.shtml?type=3\\&classId=4) | [4](https://rsshub.app/iresearch/report/3/4) |\n| [酒行业](https://www.iresearch.com.cn/report.shtml?type=3\\&classId=5)       | [5](https://rsshub.app/iresearch/report/3/5) |",
-        "categories": [
-          "other"
-        ],
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportRadar": true,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "www.iresearch.com.cn/report.shtml"
-            ],
-            "target": "/weekly"
-          },
-          {
-            "title": "家电行业",
-            "source": [
-              "www.iresearch.com.cn/report.shtml"
-            ],
-            "target": "/weekly/1"
-          },
-          {
-            "title": "服装行业",
-            "source": [
-              "www.iresearch.com.cn/report.shtml"
-            ],
-            "target": "/weekly/2"
-          },
-          {
-            "title": "美妆行业",
-            "source": [
-              "www.iresearch.com.cn/report.shtml"
-            ],
-            "target": "/weekly/3"
-          },
-          {
-            "title": "食品饮料行业",
-            "source": [
-              "www.iresearch.com.cn/report.shtml"
-            ],
-            "target": "/weekly/4"
-          },
-          {
-            "title": "酒行业",
-            "source": [
-              "www.iresearch.com.cn/report.shtml"
-            ],
-            "target": "/weekly/5"
-          }
-        ],
-        "view": 0,
-        "location": "weekly.ts",
-        "module": () => import('@/routes/iresearch/weekly.ts')
-      },
       "/report/:type?/:id?": {
         "path": "/report/:type?/:id?",
         "name": "研究报告",
@@ -85519,6 +83712,105 @@ export default {
         "view": 0,
         "location": "report.ts",
         "module": () => import('@/routes/iresearch/report.ts')
+      },
+      "/weekly/:id?": {
+        "path": "/weekly/:id?",
+        "name": "周度市场观察",
+        "url": "www.iresearch.com.cn",
+        "maintainers": [
+          "nczitzk"
+        ],
+        "example": "/iresearch/weekly",
+        "parameters": {
+          "id": {
+            "description": "行业 ID，默认为全部，即全部行业，可在对应行业页 URL 中找到",
+            "options": [
+              {
+                "label": "全部",
+                "value": ""
+              },
+              {
+                "label": "家电行业",
+                "value": "1"
+              },
+              {
+                "label": "服装行业",
+                "value": "2"
+              },
+              {
+                "label": "美妆行业",
+                "value": "3"
+              },
+              {
+                "label": "食品饮料行业",
+                "value": "4"
+              },
+              {
+                "label": "酒行业",
+                "value": "5"
+              }
+            ]
+          }
+        },
+        "description": "::: tip\n订阅 [家电行业](https://www.iresearch.com.cn/report.shtml?type=3\\&classId=1)，其源网址为 `https://www.iresearch.com.cn/report.shtml?type=3&classId=1`，请参考该 URL 指定部分构成参数，此时路由为 [`/iresearch/weekly/家电行业`](https://rsshub.app/iresearch/weekly/家电行业) 或 [`/iresearch/weekly/1`](https://rsshub.app/iresearch/weekly/1)。\n:::\n\n| 名称                                                                        | ID                                           |\n| --------------------------------------------------------------------------- | -------------------------------------------- |\n| [家电行业](https://www.iresearch.com.cn/report.shtml?type=3\\&classId=1)     | [1](https://rsshub.app/iresearch/report/3/1) |\n| [服装行业](https://www.iresearch.com.cn/report.shtml?type=3\\&classId=2)     | [2](https://rsshub.app/iresearch/report/3/2) |\n| [美妆行业](https://www.iresearch.com.cn/report.shtml?type=3\\&classId=3)     | [3](https://rsshub.app/iresearch/report/3/3) |\n| [食品饮料行业](https://www.iresearch.com.cn/report.shtml?type=3\\&classId=4) | [4](https://rsshub.app/iresearch/report/3/4) |\n| [酒行业](https://www.iresearch.com.cn/report.shtml?type=3\\&classId=5)       | [5](https://rsshub.app/iresearch/report/3/5) |",
+        "categories": [
+          "other"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportRadar": true,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "www.iresearch.com.cn/report.shtml"
+            ],
+            "target": "/weekly"
+          },
+          {
+            "title": "家电行业",
+            "source": [
+              "www.iresearch.com.cn/report.shtml"
+            ],
+            "target": "/weekly/1"
+          },
+          {
+            "title": "服装行业",
+            "source": [
+              "www.iresearch.com.cn/report.shtml"
+            ],
+            "target": "/weekly/2"
+          },
+          {
+            "title": "美妆行业",
+            "source": [
+              "www.iresearch.com.cn/report.shtml"
+            ],
+            "target": "/weekly/3"
+          },
+          {
+            "title": "食品饮料行业",
+            "source": [
+              "www.iresearch.com.cn/report.shtml"
+            ],
+            "target": "/weekly/4"
+          },
+          {
+            "title": "酒行业",
+            "source": [
+              "www.iresearch.com.cn/report.shtml"
+            ],
+            "target": "/weekly/5"
+          }
+        ],
+        "view": 0,
+        "location": "weekly.ts",
+        "module": () => import('@/routes/iresearch/weekly.ts')
       }
     },
     "apiRoutes": {},
@@ -85879,7 +84171,7 @@ export default {
         "maintainers": [
           "miles170"
         ],
-        "description": "| 新聞 | AI       | Cloud | DevOps | 資安     |\n| ---- | -------- | ----- | ------ | -------- |\n| news | big-data | cloud | devops | security |",
+        "description": "| 新聞 | AI | Cloud | DevOps | 資安     |\n| ---- | -- | ----- | ------ | -------- |\n| news | ai | cloud | devops | security |",
         "location": "tw/feeds.ts",
         "module": () => import('@/routes/ithome/tw/feeds.ts')
       },
@@ -85993,48 +84285,6 @@ export default {
   },
   "iwara": {
     "routes": {
-      "/subscriptions": {
-        "path": "/subscriptions",
-        "categories": [
-          "anime"
-        ],
-        "example": "/iwara/subscriptions",
-        "parameters": {},
-        "features": {
-          "requireConfig": [
-            {
-              "name": "IWARA_USERNAME",
-              "description": ""
-            },
-            {
-              "name": "IWARA_PASSWORD",
-              "description": ""
-            }
-          ],
-          "requirePuppeteer": true,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false,
-          "nsfw": true
-        },
-        "radar": [
-          {
-            "source": [
-              "www.iwara.tv/subscriptions/videos",
-              "www.iwara.tv/subscriptions/images"
-            ]
-          }
-        ],
-        "name": "User Subscriptions",
-        "maintainers": [
-          "FeCCC"
-        ],
-        "url": "www.iwara.tv/",
-        "description": "::: warning\nThis route requires username and password, therefore it's only available when self-hosting, refer to the [Deploy Guide](https://docs.rsshub.app/deploy/config#route-specific-configurations) for route-specific configurations.\n:::",
-        "location": "subscriptions.ts",
-        "module": () => import('@/routes/iwara/subscriptions.ts')
-      },
       "/users/:username/:type?": {
         "path": "/users/:username/:type?",
         "example": "/iwara/users/kelpie/video",
@@ -86086,6 +84336,48 @@ export default {
         ],
         "location": "ranking.ts",
         "module": () => import('@/routes/iwara/ranking.ts')
+      },
+      "/subscriptions": {
+        "path": "/subscriptions",
+        "categories": [
+          "anime"
+        ],
+        "example": "/iwara/subscriptions",
+        "parameters": {},
+        "features": {
+          "requireConfig": [
+            {
+              "name": "IWARA_USERNAME",
+              "description": ""
+            },
+            {
+              "name": "IWARA_PASSWORD",
+              "description": ""
+            }
+          ],
+          "requirePuppeteer": true,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false,
+          "nsfw": true
+        },
+        "radar": [
+          {
+            "source": [
+              "www.iwara.tv/subscriptions/videos",
+              "www.iwara.tv/subscriptions/images"
+            ]
+          }
+        ],
+        "name": "User Subscriptions",
+        "maintainers": [
+          "FeCCC"
+        ],
+        "url": "www.iwara.tv/",
+        "description": "::: warning\nThis route requires username and password, therefore it's only available when self-hosting, refer to the [Deploy Guide](https://docs.rsshub.app/deploy/config#route-specific-configurations) for route-specific configurations.\n:::",
+        "location": "subscriptions.ts",
+        "module": () => import('@/routes/iwara/subscriptions.ts')
       }
     },
     "apiRoutes": {},
@@ -86171,6 +84463,47 @@ export default {
     "name": "实用日本语鉴定考试（J.TEST）",
     "url": "www.j-test.com",
     "lang": "ja"
+  },
+  "jable": {
+    "routes": {
+      "/search/:query": {
+        "path": "/search/:query",
+        "categories": [
+          "multimedia"
+        ],
+        "example": "/jable/search/みなみ羽琉",
+        "parameters": {
+          "query": "Search keyword"
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": true,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false,
+          "nsfw": true
+        },
+        "radar": [
+          {
+            "source": [
+              "jable.tv/search/:query"
+            ],
+            "target": "/search/:query"
+          }
+        ],
+        "name": "搜索结果",
+        "maintainers": [
+          "eve2ptp"
+        ],
+        "location": "index.ts",
+        "module": () => import('@/routes/jable/index.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "jable",
+    "url": "jable.tv",
+    "lang": "zh"
   },
   "jamesclear": {
     "routes": {
@@ -91669,7 +90002,7 @@ export default {
         "maintainers": [
           "schen1024"
         ],
-        "description": "| 招考要闻 | 教育动态 | 招考信息 | 政策文件 | 院校动态 |\n| :------: | :------: | :------: | :------: | :------: |\n|   zkyw   |   jydt   |   zkxx   |   zcwj   |   yxdt   |",
+        "description": "| 招考要闻 | 时政要闻 | 招考信息 | 政策文件 | 院校动态 |\n| :------: | :------: | :------: | :------: | :------: |\n|   zkyw   |   jydt   |   zkxx   |   zcwj   |   yxdt   |",
         "location": "news.ts",
         "module": () => import('@/routes/jseea/news.ts')
       }
@@ -94965,6 +93298,43 @@ export default {
     "url": "kuaidi100.com",
     "lang": "zh-CN"
   },
+  "kuaishou": {
+    "routes": {
+      "/profile/:principalId": {
+        "name": "Profile",
+        "path": "/profile/:principalId",
+        "radar": [
+          {
+            "source": [
+              "kuaishou.com/profile/:principalId"
+            ],
+            "target": "/profile/:principalId"
+          }
+        ],
+        "parameters": {
+          "principalId": "用户 id, 可在主页中找到"
+        },
+        "example": "/kuaishou/profile/3xk46q9cdnvgife",
+        "maintainers": [
+          "GuoChen-thlg"
+        ],
+        "url": "kuaishou.com/profile/:principalId",
+        "description": "::: tip\nThe profile page of the user, which contains the user's information, videos, and other information.\n:::",
+        "features": {
+          "requirePuppeteer": true
+        },
+        "location": "profile.ts",
+        "module": () => import('@/routes/kuaishou/profile.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "快手",
+    "url": "kuaishou.com",
+    "categories": [
+      "social-media"
+    ],
+    "lang": "zh-CN"
+  },
   "kunchengblog": {
     "routes": {
       "/essay": {
@@ -97320,32 +95690,6 @@ export default {
   },
   "linkedin": {
     "routes": {
-      "/company/:company_id/posts": {
-        "path": "/company/:company_id/posts",
-        "categories": [
-          "social-media"
-        ],
-        "example": "/linkedin/company/google/posts",
-        "parameters": {
-          "company_id": "Company's LinkedIn profile ID"
-        },
-        "description": "Get company's LinkedIn posts by company ID",
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": true,
-          "antiCrawler": false,
-          "supportRadar": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "name": "Company Posts",
-        "maintainers": [
-          "saifazmi"
-        ],
-        "location": "posts.ts",
-        "module": () => import('@/routes/linkedin/posts.ts')
-      },
       "/jobs/:job_types/:exp_levels/:keywords?/:routeParams?": {
         "path": "/jobs/:job_types/:exp_levels/:keywords?/:routeParams?",
         "categories": [
@@ -97382,6 +95726,32 @@ export default {
         "description": "#### `job_types` list\n\n| Full Time | Part Time | Contractor | All |\n| --------- | --------- | ---------- | --- |\n| F         | P         | C          | all |\n\n#### `exp_levels` list\n\n| Intership | Entry Level | Associate | Mid-Senior Level | Director | All |\n| --------- | ----------- | --------- | ---------------- | -------- | --- |\n| 1         | 2           | 3         | 4                | 5        | all |\n\n#### `routeParams` additional query parameters\n\n##### `f_WT` list\n\n| Onsite | Remote | Hybrid |\n| ------ | ------ | ------ |\n| 1      | 2      | 3      |\n\n##### `geoId`\n\nGeographic location ID. You can find this ID in the URL of a LinkedIn job search page that is filtered by location.\n\nFor example:\n91000012 is the ID of East Asia.\n\n##### `f_TPR`\n\nTime posted range. Here are some possible values:\n\n- `r86400`: Past 24 hours\n- `r604800`: Past week\n- `r2592000`: Past month\n\nFor example:\n\n1. If we want to search software engineer jobs of all levels and all job types, use `/linkedin/jobs/all/all/software engineer`\n2. If we want to search all entry level contractor/part time software engineer jobs, use `/linkedin/jobs/P-C/2/software engineer`\n3. If we want to search remote mid-senior level software engineer jobs in APAC posted within the last month, use `/linkedin/jobs/F/4/software%20engineer/f_WT=2&geoId=91000003&f_TPR=r2592000`\n\n**To make it easier, the recommended way is to start a search on [LinkedIn](https://www.linkedin.com/jobs/search) and use [RSSHub Radar](https://github.com/DIYgod/RSSHub-Radar) to load the specific feed.**",
         "location": "jobs.ts",
         "module": () => import('@/routes/linkedin/jobs.ts')
+      },
+      "/company/:company_id/posts": {
+        "path": "/company/:company_id/posts",
+        "categories": [
+          "social-media"
+        ],
+        "example": "/linkedin/company/google/posts",
+        "parameters": {
+          "company_id": "Company's LinkedIn profile ID"
+        },
+        "description": "Get company's LinkedIn posts by company ID",
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": true,
+          "antiCrawler": false,
+          "supportRadar": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "name": "Company Posts",
+        "maintainers": [
+          "saifazmi"
+        ],
+        "location": "posts.ts",
+        "module": () => import('@/routes/linkedin/posts.ts')
       }
     },
     "apiRoutes": {},
@@ -97704,24 +96074,6 @@ export default {
   },
   "liulinblog": {
     "routes": {
-      "/itnews/:channel": {
-        "path": "/itnews/:channel",
-        "categories": [
-          "new-media"
-        ],
-        "example": "/liulinblog/itnews/seo",
-        "parameters": {
-          "channel": "频道，见下表"
-        },
-        "name": "网络营销",
-        "maintainers": [
-          "Fatpandac",
-          "nczitzk"
-        ],
-        "description": "| 网络营销 | 电商运营  | 互联网早报 | 站长圈 |\n| -------- | --------- | ---------- | ------ |\n|          | dianshang | internet   | seo    |",
-        "location": "itnews.ts",
-        "module": () => import('@/routes/liulinblog/itnews.ts')
-      },
       "/:channel?": {
         "path": "/:channel?",
         "categories": [
@@ -97747,6 +96099,24 @@ export default {
         "description": "| 最新 | 60 秒读懂世界 | 精品资源 | 视频资源 | 音频资源 |\n| ---- | ------------- | -------- | -------- | -------- |\n|      | kuaixun       | ziyuan   | video    | yinpin   |\n\n| 绝版资源 | 实用文档 | PPT 素材  | 后期素材 | 技能教程  |\n| -------- | -------- | --------- | -------- | --------- |\n| jueban   | wendang  | ppt-sucai | sucai    | jiaocheng |\n\n| 创业副业 | 单机游戏 | 冒险解谜 | 竞技格斗    | 赛车竞技 |\n| -------- | -------- | -------- | ----------- | -------- |\n| money    | game     | mxjm     | jingjigedou | saiche   |\n\n| 模拟经营 | 角色扮演 | 飞行游戏 | 塔防策略 | 射击游戏 |\n| -------- | -------- | -------- | -------- | -------- |\n| moni     | jiaose   | feixing  | tafang   | sheji    |\n\n| 恐怖冒险 | 策略生存 | 动作冒险 | 电商运营  | 互联网早报 |\n| -------- | -------- | -------- | --------- | ---------- |\n| kongbu   | celve    | dongzuo  | dianshang | internet   |\n\n| 站长圈 | 自媒体运营 | 短视频      |\n| ------ | ---------- | ----------- |\n| seo    | zimeiti    | duan-shipin |",
         "location": "index.ts",
         "module": () => import('@/routes/liulinblog/index.ts')
+      },
+      "/itnews/:channel": {
+        "path": "/itnews/:channel",
+        "categories": [
+          "new-media"
+        ],
+        "example": "/liulinblog/itnews/seo",
+        "parameters": {
+          "channel": "频道，见下表"
+        },
+        "name": "网络营销",
+        "maintainers": [
+          "Fatpandac",
+          "nczitzk"
+        ],
+        "description": "| 网络营销 | 电商运营  | 互联网早报 | 站长圈 |\n| -------- | --------- | ---------- | ------ |\n|          | dianshang | internet   | seo    |",
+        "location": "itnews.ts",
+        "module": () => import('@/routes/liulinblog/itnews.ts')
       },
       "/kuaixun": {
         "path": "/kuaixun",
@@ -98451,37 +96821,6 @@ export default {
   },
   "logclub": {
     "routes": {
-      "/news/:id?": {
-        "path": "/news/:id?",
-        "categories": [
-          "new-media"
-        ],
-        "example": "/logclub/news",
-        "parameters": {
-          "id": "资讯 id，见下表，可在对应资讯页 URL 中找到，默认为全部"
-        },
-        "radar": [
-          {
-            "source": [
-              "logclub.com/news"
-            ],
-            "target": "/news"
-          },
-          {
-            "source": [
-              "logclub.com/news/:id"
-            ],
-            "target": "/news/:id"
-          }
-        ],
-        "name": "资讯",
-        "maintainers": [
-          "nczitzk"
-        ],
-        "description": "| 供应链 | 快递 | 快运 / 运输 | 仓储 / 地产 | 物流综合 | 国际与跨境物流 | 科技创新 |\n| ------ | ---- | ----------- | ----------- | -------- | -------------- | -------- |\n| 10-16  | 11   | 30          | 9           | 32       | 114            | 107      |\n\n| 绿色供应链 | 低碳物流 | 碳中和碳达峰 |\n| ---------- | -------- | ------------ |\n| 213        | 214      | 215          |",
-        "location": "index.ts",
-        "module": () => import('@/routes/logclub/index.ts')
-      },
       "/columnist/articleList/:id?": {
         "path": "/columnist/articleList/:id?",
         "categories": [
@@ -98534,6 +96873,37 @@ export default {
         "description": "#### 明星企业\n\n| 顺丰 | 菜鸟 | 京东物流 | 德邦快递 / 德邦股份 |\n| ---- | ---- | -------- | ------------------- |\n| 14   | 56   | 453      | 145                 |\n\n| 百世集团 | 中国物流集团 | 极兔速递 | 中通快递 |\n| -------- | ------------ | -------- | -------- |\n| 116      | 6807         | 3246     | 132      |\n\n前往 [更多](https://www.logclub.com/columnist/more/star) 查看更多企业\n\n#### 综合物流 / 供应链企业\n\n| 锐特信息 | 中国物流与采购网 | 则一 | 普路通 |\n| -------- | ---------------- | ---- | ------ |\n| 716      | 525              | 524  | 464    |\n\n| 安得智联 | 集保中国 | 上汽安吉物流 | 苏宁物流 |\n| -------- | -------- | ------------ | -------- |\n| 215      | 147      | 15           | 12       |\n\n| 准时达 | 深国际 | 益邦控股 | 卓志跨境供应链 |\n| ------ | ------ | -------- | -------------- |\n| 158    | 167    | 758      | 130            |\n\n| 日日顺 | 传化智联 | CJ 荣庆物流 | 江苏飞力达 |\n| ------ | -------- | ----------- | ---------- |\n| 179    | 166      | 770         | 548        |\n\n前往 [更多](https://www.logclub.com/columnist/more/integrated_logistics) 查看更多企业\n\n#### 快递 / 快运企业\n\n| 盛丰物流 | 跨越速运 | 顺心捷达 | 中国邮政 |\n| -------- | -------- | -------- | -------- |\n| 819      | 372      | 327      | 134      |\n\n| 韵达 | 申通快递 | 圆通 | 壹米滴答集团 |\n| ---- | -------- | ---- | ------------ |\n| 113  | 137      | 143  | 97           |\n\n| 安能物流 | 联邦快递 FedEx | UPS | DHL |\n| -------- | -------------- | --- | --- |\n| 151      | 104            | 388 | 219 |\n\n| 优速快递 | 中铁快运 | 德坤物流 | 商桥物流 |\n| -------- | -------- | -------- | -------- |\n| 1243     | 1015     | 2254     | 99       |\n\n前往 [更多](https://www.logclub.com/columnist/more/express) 查看更多企业\n\n#### 系统 / 智能平台 / 智能硬件 / 设施企业\n\n| 甲子光年 | 炬星科技 | 斑马智行 | 智行者 |\n| -------- | -------- | -------- | ------ |\n| 700      | 665      | 540      | 510    |\n\n| 纵行科技 | 行深智能 | 地上铁 | 图森未来 |\n| -------- | -------- | ------ | -------- |\n| 509      | 508      | 500    | 445      |\n\n| oTMS 运输管理云平台 | 聚龄供应链 | 博科资讯 | 富勒 FLUX |\n| ------------------- | ---------- | -------- | --------- |\n| 53                  | 5806       | 6870     | 122       |\n\n| 科箭软件 | 通天晓软件 | 嬴彻科技 | 货车宝 |\n| -------- | ---------- | -------- | ------ |\n| 180      | 503        | 462      | 129    |\n\n前往 [更多](https://www.logclub.com/columnist/more/intellectualization) 查看更多企业\n\n#### 货运 / 配送平台 / 仓储 / 地产企业\n\n| 卡力互联 | 想乐送 | 宝湾物流 | 卡车之家 |\n| -------- | ------ | -------- | -------- |\n| 1660     | 1558   | 1031     | 365      |\n\n| 罗宾升 | 好多车 | 饿了么 | 闪送 |\n| ------ | ------ | ------ | ---- |\n| 308    | 269    | 172    | 80   |\n\n| 宏昌物流园 | 路歌互联网物流平台 | 福佑卡车 | 普洛斯 |\n| ---------- | ------------------ | -------- | ------ |\n| 6816       | 182                | 18       | 150    |\n\n| 菜鸟速递 | 达达集团 | 满帮集团 | 货拉拉 |\n| -------- | -------- | -------- | ------ |\n| 1972     | 748      | 193      | 79     |\n\n前往 [更多](https://www.logclub.com/columnist/more/freight_transport) 查看更多企业\n\n#### 证券交运 / 咨询机构\n\n| 罗戈网 | 物流沙龙 | 罗戈研究 | 招商证券 |\n| ------ | -------- | -------- | -------- |\n| 17     | 21       | 26       | 51       |\n\n| 兴业证券 | 环球物流咨询规划 | 华创证券 | 艾瑞咨询 |\n| -------- | ---------------- | -------- | -------- |\n| 161      | 29               | 1287     | 58       |\n\n| 安信证券 | 天风证券 | 方正证券 | 中信证券 |\n| -------- | -------- | -------- | -------- |\n| 1295     | 1136     | 1169     | 469      |\n\n| 申万宏源证券 | 国海证券 | 华泰证券 | 东方证券 |\n| ------------ | -------- | -------- | -------- |\n| 1296         | 6381     | 2119     | 1772     |\n\n前往 [更多](https://www.logclub.com/columnist/more/securities_delivery) 查看更多企业\n\n#### 资本\n\n| 源码资本 | 华兴资本 | IDG 资本 | 元赋资本 |\n| -------- | -------- | -------- | -------- |\n| 1037     | 931      | 787      | 393      |\n\n| 钟鼎资本 | 红杉资本 |\n| -------- | -------- |\n| 159      | 5265     |\n\n前往 [更多](https://www.logclub.com/columnist/more/capital) 查看更多企业",
         "location": "company.ts",
         "module": () => import('@/routes/logclub/company.ts')
+      },
+      "/news/:id?": {
+        "path": "/news/:id?",
+        "categories": [
+          "new-media"
+        ],
+        "example": "/logclub/news",
+        "parameters": {
+          "id": "资讯 id，见下表，可在对应资讯页 URL 中找到，默认为全部"
+        },
+        "radar": [
+          {
+            "source": [
+              "logclub.com/news"
+            ],
+            "target": "/news"
+          },
+          {
+            "source": [
+              "logclub.com/news/:id"
+            ],
+            "target": "/news/:id"
+          }
+        ],
+        "name": "资讯",
+        "maintainers": [
+          "nczitzk"
+        ],
+        "description": "| 供应链 | 快递 | 快运 / 运输 | 仓储 / 地产 | 物流综合 | 国际与跨境物流 | 科技创新 |\n| ------ | ---- | ----------- | ----------- | -------- | -------------- | -------- |\n| 10-16  | 11   | 30          | 9           | 32       | 114            | 107      |\n\n| 绿色供应链 | 低碳物流 | 碳中和碳达峰 |\n| ---------- | -------- | ------------ |\n| 213        | 214      | 215          |",
+        "location": "index.ts",
+        "module": () => import('@/routes/logclub/index.ts')
       },
       "/original": {
         "path": "/original",
@@ -98660,28 +97030,6 @@ export default {
   },
   "logonews": {
     "routes": {
-      "/": {
-        "path": "/",
-        "categories": [
-          "design"
-        ],
-        "example": "/logonews",
-        "radar": [
-          {
-            "source": [
-              "logonews.cn/"
-            ],
-            "target": "/"
-          }
-        ],
-        "name": "首页",
-        "maintainers": [
-          "nczitzk"
-        ],
-        "url": "logonews.cn/",
-        "location": "index.tsx",
-        "module": () => import('@/routes/logonews/index.tsx')
-      },
       "/category/:category/:type": {
         "path": "/category/:category/:type",
         "categories": [
@@ -98708,6 +97056,28 @@ export default {
         "description": "如 [简讯 - 标志情报局](https://www.logonews.cn/category/news/newsletter) 的 URL 为 `https://www.logonews.cn/category/news/newsletter`，可得路由为 [`/logonews/category/news/newsletter`](https://rsshub.app/logonews/category/news/newsletter)。",
         "location": "category.ts",
         "module": () => import('@/routes/logonews/category.ts')
+      },
+      "/": {
+        "path": "/",
+        "categories": [
+          "design"
+        ],
+        "example": "/logonews",
+        "radar": [
+          {
+            "source": [
+              "logonews.cn/"
+            ],
+            "target": "/"
+          }
+        ],
+        "name": "首页",
+        "maintainers": [
+          "nczitzk"
+        ],
+        "url": "logonews.cn/",
+        "location": "index.tsx",
+        "module": () => import('@/routes/logonews/index.tsx')
       },
       "/tag/:tag": {
         "path": "/tag/:tag",
@@ -100460,6 +98830,164 @@ export default {
     "url": "magnumphotos.com",
     "lang": "en"
   },
+  "mail": {
+    "routes": {
+      "/imap/:email/subaddress/:subaddress/:folder{.+}?": {
+        "path": [
+          "/imap/:email/subaddress/:subaddress/:folder{.+}?",
+          "/imap/:email/:folder{.+}?"
+        ],
+        "categories": [
+          "other"
+        ],
+        "example": "/mail/imap/rss@rsshub.app",
+        "parameters": {
+          "email": "Email account",
+          "subaddress": "Optional plus-address tag. For user@example.com and newsletter, select mail addressed to user+newsletter@example.com.",
+          "folder": "Inbox name, `INBOX` by default"
+        },
+        "description": "Only support IMAP protocol, email password and other settings refer to [Route-specific Configurations](https://docs.rsshub.app/deploy/config#route-specific-configurations)",
+        "name": "Inbox",
+        "maintainers": [
+          "kt286"
+        ],
+        "features": {
+          "requireConfig": [
+            {
+              "name": "EMAIL_CONFIG_*",
+              "description": "IMAP account settings, see [Route-specific Configurations](https://docs.rsshub.app/deploy/config#route-specific-configurations)"
+            }
+          ],
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "location": "imap.ts",
+        "module": () => import('@/routes/mail/imap.ts')
+      },
+      "/imap/:email/:folder{.+}?": {
+        "path": [
+          "/imap/:email/subaddress/:subaddress/:folder{.+}?",
+          "/imap/:email/:folder{.+}?"
+        ],
+        "categories": [
+          "other"
+        ],
+        "example": "/mail/imap/rss@rsshub.app",
+        "parameters": {
+          "email": "Email account",
+          "subaddress": "Optional plus-address tag. For user@example.com and newsletter, select mail addressed to user+newsletter@example.com.",
+          "folder": "Inbox name, `INBOX` by default"
+        },
+        "description": "Only support IMAP protocol, email password and other settings refer to [Route-specific Configurations](https://docs.rsshub.app/deploy/config#route-specific-configurations)",
+        "name": "Inbox",
+        "maintainers": [
+          "kt286"
+        ],
+        "features": {
+          "requireConfig": [
+            {
+              "name": "EMAIL_CONFIG_*",
+              "description": "IMAP account settings, see [Route-specific Configurations](https://docs.rsshub.app/deploy/config#route-specific-configurations)"
+            }
+          ],
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "location": "imap.ts",
+        "module": () => import('@/routes/mail/imap.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "Email",
+    "lang": "en"
+  },
+  "makerworld": {
+    "routes": {
+      "/contests": {
+        "path": "/contests",
+        "categories": [
+          "design"
+        ],
+        "example": "/makerworld/contests",
+        "name": "Contests",
+        "maintainers": [
+          "TonyRL"
+        ],
+        "features": {
+          "requirePuppeteer": true
+        },
+        "radar": [
+          {
+            "source": [
+              "makerworld.com/:lang/contests"
+            ]
+          }
+        ],
+        "location": "contest.ts",
+        "module": () => import('@/routes/makerworld/contest.ts')
+      },
+      "/trending": {
+        "path": "/trending",
+        "categories": [
+          "design"
+        ],
+        "example": "/makerworld/trending",
+        "name": "Trending Models",
+        "maintainers": [
+          "TonyRL"
+        ],
+        "features": {
+          "requirePuppeteer": true
+        },
+        "radar": [
+          {
+            "source": [
+              "makerworld.com/:lang"
+            ]
+          }
+        ],
+        "location": "trending.ts",
+        "module": () => import('@/routes/makerworld/trending.ts')
+      },
+      "/user/:handle/upload": {
+        "path": "/user/:handle/upload",
+        "categories": [
+          "design"
+        ],
+        "example": "/makerworld/user/@Wcad00/upload",
+        "parameters": {
+          "handle": "User handle"
+        },
+        "name": "User Uploads",
+        "maintainers": [
+          "TonyRL"
+        ],
+        "features": {
+          "requirePuppeteer": true
+        },
+        "radar": [
+          {
+            "source": [
+              "makerworld.com/:lang/:handle/upload",
+              "makerworld.com/:lang/:handle"
+            ]
+          }
+        ],
+        "location": "user-upload.ts",
+        "module": () => import('@/routes/makerworld/user-upload.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "MakerWorld",
+    "url": "makerworld.com",
+    "lang": "en"
+  },
   "malaysiakini": {
     "routes": {
       "/:lang/:category?": {
@@ -101751,7 +100279,7 @@ export default {
         "radar": [
           {
             "source": [
-              "matters.town/:uid"
+              "matters.icu/:uid"
             ],
             "target": "/author/:uid"
           }
@@ -101774,7 +100302,7 @@ export default {
         "radar": [
           {
             "source": [
-              "matters.town"
+              "matters.icu"
             ]
           }
         ],
@@ -101795,7 +100323,7 @@ export default {
         "radar": [
           {
             "source": [
-              "matters.town/tags/:tid"
+              "matters.icu/tags/:tid"
             ]
           }
         ],
@@ -101805,7 +100333,7 @@ export default {
     },
     "apiRoutes": {},
     "name": "Matters",
-    "url": "matters.town",
+    "url": "matters.icu",
     "categories": [
       "new-media"
     ],
@@ -102441,7 +100969,7 @@ export default {
         "parameters": {
           "category": "分类，默认为最新推荐，见下表"
         },
-        "description": "::: tip\n若订阅 [菜谱大全](https://home.meishichina.com/recipe.html) 中的 `最新推荐` 分类，将 `最新推荐` 作为参数填入，此时路由为 [`/meishichina/recipe/最新推荐/`](https://rsshub.app/meishichina/recipe/最新推荐)。\n\n若订阅 [菜谱大全](https://home.meishichina.com/recipe.html) 中的 `自制食材` 分类，将 `自制食材` 作为参数填入，此时路由为 [`/meishichina/recipe/自制食材/`](https://rsshub.app/meishichina/recipe/自制食材)。\n:::\n\n| [最新推荐](https://home.meishichina.com/recipe.html) | [最新发布](https://home.meishichina.com/recipe.html) | [热菜](https://home.meishichina.com/recipe.html) | [凉菜](https://home.meishichina.com/recipe.html) | [汤羹](https://home.meishichina.com/recipe.html) | [主食](https://home.meishichina.com/recipe.html) | [小吃](https://home.meishichina.com/recipe.html) | [西餐](https://home.meishichina.com/recipe.html) | [烘焙](https://home.meishichina.com/recipe.html) | [自制食材](https://home.meishichina.com/recipe.html) |\n| ---------------------------------------------------- | ---------------------------------------------------- | ------------------------------------------------ | ------------------------------------------------ | ------------------------------------------------ | ------------------------------------------------ | ------------------------------------------------ | ------------------------------------------------ | ------------------------------------------------ | ---------------------------------------------------- |\n\n::: tip\n若订阅 [全部分类](https://home.meishichina.com/recipe-type.html) 中的对应分类页，见下方说明。\n\n若订阅 [热菜最新菜谱](https://home.meishichina.com/recipe/recai/)，网址为 `https://home.meishichina.com/recipe/recai/`。截取 `https://home.meishichina.com/recipe/` 到末尾 `/` 的部分 `recai` 作为参数填入，此时路由为 [`/meishichina/recipe/recai/`](https://rsshub.app/meishichina/recipe/recai)。\n\n若订阅 [米饭最热菜谱](https://home.meishichina.com/recipe/mifan/hot/)，网址为 `https://home.meishichina.com/recipe/mifan/hot/`。截取 `https://home.meishichina.com/recipe/` 到末尾 `/` 的部分 `mifan/hot` 作为参数填入，此时路由为 [`/meishichina/recipe/mifan/hot/`](https://rsshub.app/meishichina/recipe/mifan/hot)。\n\n若订阅 [制作难度简单菜谱](https://home.meishichina.com/recipe-type-do-level-view-1.html)，网址为 `https://home.meishichina.com/recipe-type-do-level-view-1.html`。截取 `https://home.meishichina.com/` 到末尾 `.html` 的部分 `recipe-type-do-level-view-1` 作为参数填入，此时路由为 [`/meishichina/recipe/recipe-type-do-level-view-1/`](https://rsshub.app/meishichina/recipe/recipe-type-do-level-view-1)。\n:::\n\n<details>\n<summary>更多分类</summary>\n\n#### 常见菜式\n\n| [热菜](https://home.meishichina.com/recipe/recai/)   | [凉菜](https://home.meishichina.com/recipe/liangcai/)      | [汤羹](https://home.meishichina.com/recipe/tanggeng/)      | [主食](https://home.meishichina.com/recipe/zhushi/)    | [小吃](https://home.meishichina.com/recipe/xiaochi/)     | [家常菜](https://home.meishichina.com/recipe/jiachang/)    |\n| ---------------------------------------------------- | ---------------------------------------------------------- | ---------------------------------------------------------- | ------------------------------------------------------ | -------------------------------------------------------- | ---------------------------------------------------------- |\n| [recai](https://rsshub.app/meishichina/recipe/recai) | [liangcai](https://rsshub.app/meishichina/recipe/liangcai) | [tanggeng](https://rsshub.app/meishichina/recipe/tanggeng) | [zhushi](https://rsshub.app/meishichina/recipe/zhushi) | [xiaochi](https://rsshub.app/meishichina/recipe/xiaochi) | [jiachang](https://rsshub.app/meishichina/recipe/jiachang) |\n\n| [泡酱腌菜](https://home.meishichina.com/recipe/jiangpaoyancai/)        | [西餐](https://home.meishichina.com/recipe/xican/)   | [烘焙](https://home.meishichina.com/recipe/hongbei/)     | [烤箱菜](https://home.meishichina.com/recipe/kaoxiangcai/)       | [饮品](https://home.meishichina.com/recipe/yinpin/)    | [零食](https://home.meishichina.com/recipe/lingshi/)     |\n| ---------------------------------------------------------------------- | ---------------------------------------------------- | -------------------------------------------------------- | ---------------------------------------------------------------- | ------------------------------------------------------ | -------------------------------------------------------- |\n| [jiangpaoyancai](https://rsshub.app/meishichina/recipe/jiangpaoyancai) | [xican](https://rsshub.app/meishichina/recipe/xican) | [hongbei](https://rsshub.app/meishichina/recipe/hongbei) | [kaoxiangcai](https://rsshub.app/meishichina/recipe/kaoxiangcai) | [yinpin](https://rsshub.app/meishichina/recipe/yinpin) | [lingshi](https://rsshub.app/meishichina/recipe/lingshi) |\n\n| [火锅](https://home.meishichina.com/recipe/huoguo/)    | [自制食材](https://home.meishichina.com/recipe/zizhishicai/)     | [海鲜](https://home.meishichina.com/recipe/haixian/)     | [宴客菜](https://home.meishichina.com/recipe/yankecai/)    |\n| ------------------------------------------------------ | ---------------------------------------------------------------- | -------------------------------------------------------- | ---------------------------------------------------------- |\n| [huoguo](https://rsshub.app/meishichina/recipe/huoguo) | [zizhishicai](https://rsshub.app/meishichina/recipe/zizhishicai) | [haixian](https://rsshub.app/meishichina/recipe/haixian) | [yankecai](https://rsshub.app/meishichina/recipe/yankecai) |\n\n#### 主食 / 小吃\n\n| [米饭](https://home.meishichina.com/recipe/mifan/)   | [炒饭](https://home.meishichina.com/recipe/chaofan/)     | [面食](https://home.meishichina.com/recipe/mianshi/)     | [包子](https://home.meishichina.com/recipe/baozi/)   | [饺子](https://home.meishichina.com/recipe/jiaozi/)    | [馒头花卷](https://home.meishichina.com/recipe/mantou/) |\n| ---------------------------------------------------- | -------------------------------------------------------- | -------------------------------------------------------- | ---------------------------------------------------- | ------------------------------------------------------ | ------------------------------------------------------- |\n| [mifan](https://rsshub.app/meishichina/recipe/mifan) | [chaofan](https://rsshub.app/meishichina/recipe/chaofan) | [mianshi](https://rsshub.app/meishichina/recipe/mianshi) | [baozi](https://rsshub.app/meishichina/recipe/baozi) | [jiaozi](https://rsshub.app/meishichina/recipe/jiaozi) | [mantou](https://rsshub.app/meishichina/recipe/mantou)  |\n\n| [面条](https://home.meishichina.com/recipe/miantiao/)      | [饼](https://home.meishichina.com/recipe/bing/)    | [粥](https://home.meishichina.com/recipe/zhou/)    | [馄饨](https://home.meishichina.com/recipe/hundun/)    | [五谷杂粮](https://home.meishichina.com/recipe/wuguzaliang/)     | [北京小吃](https://home.meishichina.com/recipe/beijingxiaochi/)        |\n| ---------------------------------------------------------- | -------------------------------------------------- | -------------------------------------------------- | ------------------------------------------------------ | ---------------------------------------------------------------- | ---------------------------------------------------------------------- |\n| [miantiao](https://rsshub.app/meishichina/recipe/miantiao) | [bing](https://rsshub.app/meishichina/recipe/bing) | [zhou](https://rsshub.app/meishichina/recipe/zhou) | [hundun](https://rsshub.app/meishichina/recipe/hundun) | [wuguzaliang](https://rsshub.app/meishichina/recipe/wuguzaliang) | [beijingxiaochi](https://rsshub.app/meishichina/recipe/beijingxiaochi) |\n\n| [陕西小吃](https://home.meishichina.com/recipe/shanxixiaochi/)       | [广东小吃](https://home.meishichina.com/recipe/guangdongxiaochi/)          | [四川小吃](https://home.meishichina.com/recipe/sichuanxiaochi/)        | [重庆小吃](https://home.meishichina.com/recipe/chongqingxiaochi/)          | [天津小吃](https://home.meishichina.com/recipe/tianjinxiaochi/)        | [上海小吃](https://home.meishichina.com/recipe/shanghaixiochi/)        |\n| -------------------------------------------------------------------- | -------------------------------------------------------------------------- | ---------------------------------------------------------------------- | -------------------------------------------------------------------------- | ---------------------------------------------------------------------- | ---------------------------------------------------------------------- |\n| [shanxixiaochi](https://rsshub.app/meishichina/recipe/shanxixiaochi) | [guangdongxiaochi](https://rsshub.app/meishichina/recipe/guangdongxiaochi) | [sichuanxiaochi](https://rsshub.app/meishichina/recipe/sichuanxiaochi) | [chongqingxiaochi](https://rsshub.app/meishichina/recipe/chongqingxiaochi) | [tianjinxiaochi](https://rsshub.app/meishichina/recipe/tianjinxiaochi) | [shanghaixiochi](https://rsshub.app/meishichina/recipe/shanghaixiochi) |\n\n| [福建小吃](https://home.meishichina.com/recipe/fujianxiaochi/)       | [湖南小吃](https://home.meishichina.com/recipe/hunanxiaochi/)      | [湖北小吃](https://home.meishichina.com/recipe/hubeixiaochi/)      | [江西小吃](https://home.meishichina.com/recipe/jiangxixiaochi/)        | [山东小吃](https://home.meishichina.com/recipe/shandongxiaochi/)         | [山西小吃](https://home.meishichina.com/recipe/jinxiaochi/)    |\n| -------------------------------------------------------------------- | ------------------------------------------------------------------ | ------------------------------------------------------------------ | ---------------------------------------------------------------------- | ------------------------------------------------------------------------ | -------------------------------------------------------------- |\n| [fujianxiaochi](https://rsshub.app/meishichina/recipe/fujianxiaochi) | [hunanxiaochi](https://rsshub.app/meishichina/recipe/hunanxiaochi) | [hubeixiaochi](https://rsshub.app/meishichina/recipe/hubeixiaochi) | [jiangxixiaochi](https://rsshub.app/meishichina/recipe/jiangxixiaochi) | [shandongxiaochi](https://rsshub.app/meishichina/recipe/shandongxiaochi) | [jinxiaochi](https://rsshub.app/meishichina/recipe/jinxiaochi) |\n\n| [河南小吃](https://home.meishichina.com/recipe/henanxiaochi/)      | [台湾小吃](https://home.meishichina.com/recipe/taiwanxiaochi/)       | [江浙小吃](https://home.meishichina.com/recipe/jiangzhexiaochi/)         | [云贵小吃](https://home.meishichina.com/recipe/yunguixiaochi/)       | [东北小吃](https://home.meishichina.com/recipe/dongbeixiaochi/)        | [西北小吃](https://home.meishichina.com/recipe/xibeixiaochi/)      |\n| ------------------------------------------------------------------ | -------------------------------------------------------------------- | ------------------------------------------------------------------------ | -------------------------------------------------------------------- | ---------------------------------------------------------------------- | ------------------------------------------------------------------ |\n| [henanxiaochi](https://rsshub.app/meishichina/recipe/henanxiaochi) | [taiwanxiaochi](https://rsshub.app/meishichina/recipe/taiwanxiaochi) | [jiangzhexiaochi](https://rsshub.app/meishichina/recipe/jiangzhexiaochi) | [yunguixiaochi](https://rsshub.app/meishichina/recipe/yunguixiaochi) | [dongbeixiaochi](https://rsshub.app/meishichina/recipe/dongbeixiaochi) | [xibeixiaochi](https://rsshub.app/meishichina/recipe/xibeixiaochi) |\n\n#### 甜品 / 饮品\n\n| [甜品](https://home.meishichina.com/recipe/tianpin/)     | [冰品](https://home.meishichina.com/recipe/bingpin/)     | [果汁](https://home.meishichina.com/recipe/guozhi/)    | [糖水](https://home.meishichina.com/recipe/tangshui/)      | [布丁](https://home.meishichina.com/recipe/buding/)    | [果酱](https://home.meishichina.com/recipe/guojiang/)      |\n| -------------------------------------------------------- | -------------------------------------------------------- | ------------------------------------------------------ | ---------------------------------------------------------- | ------------------------------------------------------ | ---------------------------------------------------------- |\n| [tianpin](https://rsshub.app/meishichina/recipe/tianpin) | [bingpin](https://rsshub.app/meishichina/recipe/bingpin) | [guozhi](https://rsshub.app/meishichina/recipe/guozhi) | [tangshui](https://rsshub.app/meishichina/recipe/tangshui) | [buding](https://rsshub.app/meishichina/recipe/buding) | [guojiang](https://rsshub.app/meishichina/recipe/guojiang) |\n\n| [果冻](https://home.meishichina.com/recipe/guodong/)     | [酸奶](https://home.meishichina.com/recipe/suannai/)     | [鸡尾酒](https://home.meishichina.com/recipe/jiweijiu/)    | [咖啡](https://home.meishichina.com/recipe/kafei/)   | [豆浆](https://home.meishichina.com/recipe/doujiang/)      | [奶昔](https://home.meishichina.com/recipe/naixi/)   |\n| -------------------------------------------------------- | -------------------------------------------------------- | ---------------------------------------------------------- | ---------------------------------------------------- | ---------------------------------------------------------- | ---------------------------------------------------- |\n| [guodong](https://rsshub.app/meishichina/recipe/guodong) | [suannai](https://rsshub.app/meishichina/recipe/suannai) | [jiweijiu](https://rsshub.app/meishichina/recipe/jiweijiu) | [kafei](https://rsshub.app/meishichina/recipe/kafei) | [doujiang](https://rsshub.app/meishichina/recipe/doujiang) | [naixi](https://rsshub.app/meishichina/recipe/naixi) |\n\n| [冰淇淋](https://home.meishichina.com/recipe/bingqilin/)     |\n| ------------------------------------------------------------ |\n| [bingqilin](https://rsshub.app/meishichina/recipe/bingqilin) |\n\n#### 适宜人群\n\n| [孕妇](https://home.meishichina.com/recipe/yunfu/)   | [产妇](https://home.meishichina.com/recipe/chanfu/)    | [婴儿](https://home.meishichina.com/recipe/yinger/)    | [儿童](https://home.meishichina.com/recipe/ertong/)    | [老人](https://home.meishichina.com/recipe/laoren/)    | [幼儿](https://home.meishichina.com/recipe/youer/)   |\n| ---------------------------------------------------- | ------------------------------------------------------ | ------------------------------------------------------ | ------------------------------------------------------ | ------------------------------------------------------ | ---------------------------------------------------- |\n| [yunfu](https://rsshub.app/meishichina/recipe/yunfu) | [chanfu](https://rsshub.app/meishichina/recipe/chanfu) | [yinger](https://rsshub.app/meishichina/recipe/yinger) | [ertong](https://rsshub.app/meishichina/recipe/ertong) | [laoren](https://rsshub.app/meishichina/recipe/laoren) | [youer](https://rsshub.app/meishichina/recipe/youer) |\n\n| [哺乳期](https://home.meishichina.com/recipe/buruqi/)  | [青少年](https://home.meishichina.com/recipe/qingshaonian/)        |\n| ------------------------------------------------------ | ------------------------------------------------------------------ |\n| [buruqi](https://rsshub.app/meishichina/recipe/buruqi) | [qingshaonian](https://rsshub.app/meishichina/recipe/qingshaonian) |\n\n#### 食疗食补\n\n| [健康食谱](https://home.meishichina.com/recipe/jiankangshipu/)       | [减肥瘦身](https://home.meishichina.com/recipe/shoushen/)  | [贫血](https://home.meishichina.com/recipe/pinxue/)    | [痛经](https://home.meishichina.com/recipe/tongjing/)      | [清热祛火](https://home.meishichina.com/recipe/qingrequhuo/)     | [滋阴](https://home.meishichina.com/recipe/ziyin/)   |\n| -------------------------------------------------------------------- | ---------------------------------------------------------- | ------------------------------------------------------ | ---------------------------------------------------------- | ---------------------------------------------------------------- | ---------------------------------------------------- |\n| [jiankangshipu](https://rsshub.app/meishichina/recipe/jiankangshipu) | [shoushen](https://rsshub.app/meishichina/recipe/shoushen) | [pinxue](https://rsshub.app/meishichina/recipe/pinxue) | [tongjing](https://rsshub.app/meishichina/recipe/tongjing) | [qingrequhuo](https://rsshub.app/meishichina/recipe/qingrequhuo) | [ziyin](https://rsshub.app/meishichina/recipe/ziyin) |\n\n| [壮阳](https://home.meishichina.com/recipe/zhuangyang/)        | [便秘](https://home.meishichina.com/recipe/bianmi/)    | [排毒养颜](https://home.meishichina.com/recipe/paiduyangyan/)      | [滋润补水](https://home.meishichina.com/recipe/ziyinbushuui/)      | [健脾养胃](https://home.meishichina.com/recipe/jianbiyangwei/)       | [护肝明目](https://home.meishichina.com/recipe/huganmingmu/)     |\n| -------------------------------------------------------------- | ------------------------------------------------------ | ------------------------------------------------------------------ | ------------------------------------------------------------------ | -------------------------------------------------------------------- | ---------------------------------------------------------------- |\n| [zhuangyang](https://rsshub.app/meishichina/recipe/zhuangyang) | [bianmi](https://rsshub.app/meishichina/recipe/bianmi) | [paiduyangyan](https://rsshub.app/meishichina/recipe/paiduyangyan) | [ziyinbushuui](https://rsshub.app/meishichina/recipe/ziyinbushuui) | [jianbiyangwei](https://rsshub.app/meishichina/recipe/jianbiyangwei) | [huganmingmu](https://rsshub.app/meishichina/recipe/huganmingmu) |\n\n| [清肺止咳](https://home.meishichina.com/recipe/qingfeizhike/)      | [下奶](https://home.meishichina.com/recipe/xianai/)    | [补钙](https://home.meishichina.com/recipe/bugai/)   | [醒酒](https://home.meishichina.com/recipe/xingjiu/)     | [抗过敏](https://home.meishichina.com/recipe/kangguomin/)      | [防辐射](https://home.meishichina.com/recipe/fangfushe/)     |\n| ------------------------------------------------------------------ | ------------------------------------------------------ | ---------------------------------------------------- | -------------------------------------------------------- | -------------------------------------------------------------- | ------------------------------------------------------------ |\n| [qingfeizhike](https://rsshub.app/meishichina/recipe/qingfeizhike) | [xianai](https://rsshub.app/meishichina/recipe/xianai) | [bugai](https://rsshub.app/meishichina/recipe/bugai) | [xingjiu](https://rsshub.app/meishichina/recipe/xingjiu) | [kangguomin](https://rsshub.app/meishichina/recipe/kangguomin) | [fangfushe](https://rsshub.app/meishichina/recipe/fangfushe) |\n\n| [提高免疫力](https://home.meishichina.com/recipe/tigaomianyili/)     | [流感](https://home.meishichina.com/recipe/liugan/)    | [驱寒暖身](https://home.meishichina.com/recipe/quhannuanshen/)       | [秋冬进补](https://home.meishichina.com/recipe/qiudongjinbu/)      | [消暑解渴](https://home.meishichina.com/recipe/xiaoshujieke/)      |\n| -------------------------------------------------------------------- | ------------------------------------------------------ | -------------------------------------------------------------------- | ------------------------------------------------------------------ | ------------------------------------------------------------------ |\n| [tigaomianyili](https://rsshub.app/meishichina/recipe/tigaomianyili) | [liugan](https://rsshub.app/meishichina/recipe/liugan) | [quhannuanshen](https://rsshub.app/meishichina/recipe/quhannuanshen) | [qiudongjinbu](https://rsshub.app/meishichina/recipe/qiudongjinbu) | [xiaoshujieke](https://rsshub.app/meishichina/recipe/xiaoshujieke) |\n\n#### 场景\n\n| [早餐](https://home.meishichina.com/recipe/zaocan/)    | [下午茶](https://home.meishichina.com/recipe/xiawucha/)    | [二人世界](https://home.meishichina.com/recipe/erren/) | [野餐](https://home.meishichina.com/recipe/yecan/)   | [开胃菜](https://home.meishichina.com/recipe/kaiweicai/)     | [私房菜](https://home.meishichina.com/recipe/sifangcai/)     |\n| ------------------------------------------------------ | ---------------------------------------------------------- | ------------------------------------------------------ | ---------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |\n| [zaocan](https://rsshub.app/meishichina/recipe/zaocan) | [xiawucha](https://rsshub.app/meishichina/recipe/xiawucha) | [erren](https://rsshub.app/meishichina/recipe/erren)   | [yecan](https://rsshub.app/meishichina/recipe/yecan) | [kaiweicai](https://rsshub.app/meishichina/recipe/kaiweicai) | [sifangcai](https://rsshub.app/meishichina/recipe/sifangcai) |\n\n| [快餐](https://home.meishichina.com/recipe/kuaican/)     | [快手菜](https://home.meishichina.com/recipe/kuaishoucai/)       | [宿舍时代](https://home.meishichina.com/recipe/susheshidai/)     | [中式宴请](https://home.meishichina.com/recipe/zhongshiyanqing/)         | [西式宴请](https://home.meishichina.com/recipe/xishiyanqing/)      |\n| -------------------------------------------------------- | ---------------------------------------------------------------- | ---------------------------------------------------------------- | ------------------------------------------------------------------------ | ------------------------------------------------------------------ |\n| [kuaican](https://rsshub.app/meishichina/recipe/kuaican) | [kuaishoucai](https://rsshub.app/meishichina/recipe/kuaishoucai) | [susheshidai](https://rsshub.app/meishichina/recipe/susheshidai) | [zhongshiyanqing](https://rsshub.app/meishichina/recipe/zhongshiyanqing) | [xishiyanqing](https://rsshub.app/meishichina/recipe/xishiyanqing) |\n\n#### 饮食方式\n\n| [素食](https://home.meishichina.com/recipe/sushi/)   | [素菜](https://home.meishichina.com/recipe/sucai2/)    | [清真菜](https://home.meishichina.com/recipe/qingzhencai/)       | [春季食谱](https://home.meishichina.com/recipe/chunji/) | [夏季食谱](https://home.meishichina.com/recipe/xiaji/) | [秋季食谱](https://home.meishichina.com/recipe/qiuji/) |\n| ---------------------------------------------------- | ------------------------------------------------------ | ---------------------------------------------------------------- | ------------------------------------------------------- | ------------------------------------------------------ | ------------------------------------------------------ |\n| [sushi](https://rsshub.app/meishichina/recipe/sushi) | [sucai2](https://rsshub.app/meishichina/recipe/sucai2) | [qingzhencai](https://rsshub.app/meishichina/recipe/qingzhencai) | [chunji](https://rsshub.app/meishichina/recipe/chunji)  | [xiaji](https://rsshub.app/meishichina/recipe/xiaji)   | [qiuji](https://rsshub.app/meishichina/recipe/qiuji)   |\n\n| [冬季食谱](https://home.meishichina.com/recipe/dongji/) | [小清新](https://home.meishichina.com/recipe/xiaoqingxin/)       | [高颜值](https://home.meishichina.com/recipe/gaoyanzhi/)     |\n| ------------------------------------------------------- | ---------------------------------------------------------------- | ------------------------------------------------------------ |\n| [dongji](https://rsshub.app/meishichina/recipe/dongji)  | [xiaoqingxin](https://rsshub.app/meishichina/recipe/xiaoqingxin) | [gaoyanzhi](https://rsshub.app/meishichina/recipe/gaoyanzhi) |\n\n#### 中式菜系\n\n| [川菜](https://home.meishichina.com/recipe/chuancai/)      | [鲁菜](https://home.meishichina.com/recipe/lucai/)   | [闽菜](https://home.meishichina.com/recipe/mincai/)    | [粤菜](https://home.meishichina.com/recipe/yuecai/)    | [苏菜](https://home.meishichina.com/recipe/sucai/)   | [浙菜](https://home.meishichina.com/recipe/zhecai/)    |\n| ---------------------------------------------------------- | ---------------------------------------------------- | ------------------------------------------------------ | ------------------------------------------------------ | ---------------------------------------------------- | ------------------------------------------------------ |\n| [chuancai](https://rsshub.app/meishichina/recipe/chuancai) | [lucai](https://rsshub.app/meishichina/recipe/lucai) | [mincai](https://rsshub.app/meishichina/recipe/mincai) | [yuecai](https://rsshub.app/meishichina/recipe/yuecai) | [sucai](https://rsshub.app/meishichina/recipe/sucai) | [zhecai](https://rsshub.app/meishichina/recipe/zhecai) |\n\n| [湘菜](https://home.meishichina.com/recipe/xiangcai/)      | [徽菜](https://home.meishichina.com/recipe/huicai/)    | [淮扬菜](https://home.meishichina.com/recipe/huaiyangcai/)       | [豫菜](https://home.meishichina.com/recipe/yucai/)   | [晋菜](https://home.meishichina.com/recipe/jincai/)    | [鄂菜](https://home.meishichina.com/recipe/ecai/)  |\n| ---------------------------------------------------------- | ------------------------------------------------------ | ---------------------------------------------------------------- | ---------------------------------------------------- | ------------------------------------------------------ | -------------------------------------------------- |\n| [xiangcai](https://rsshub.app/meishichina/recipe/xiangcai) | [huicai](https://rsshub.app/meishichina/recipe/huicai) | [huaiyangcai](https://rsshub.app/meishichina/recipe/huaiyangcai) | [yucai](https://rsshub.app/meishichina/recipe/yucai) | [jincai](https://rsshub.app/meishichina/recipe/jincai) | [ecai](https://rsshub.app/meishichina/recipe/ecai) |\n\n| [云南菜](https://home.meishichina.com/recipe/yunnancai/)     | [北京菜](https://home.meishichina.com/recipe/beijingcai/)      | [东北菜](https://home.meishichina.com/recipe/dongbeicai/)      | [西北菜](https://home.meishichina.com/recipe/xibeicai/)    | [贵州菜](https://home.meishichina.com/recipe/guizhoucai/)      | [上海菜](https://home.meishichina.com/recipe/shanghaicai/)       |\n| ------------------------------------------------------------ | -------------------------------------------------------------- | -------------------------------------------------------------- | ---------------------------------------------------------- | -------------------------------------------------------------- | ---------------------------------------------------------------- |\n| [yunnancai](https://rsshub.app/meishichina/recipe/yunnancai) | [beijingcai](https://rsshub.app/meishichina/recipe/beijingcai) | [dongbeicai](https://rsshub.app/meishichina/recipe/dongbeicai) | [xibeicai](https://rsshub.app/meishichina/recipe/xibeicai) | [guizhoucai](https://rsshub.app/meishichina/recipe/guizhoucai) | [shanghaicai](https://rsshub.app/meishichina/recipe/shanghaicai) |\n\n| [新疆菜](https://home.meishichina.com/recipe/xinjiangcai/)       | [客家菜](https://home.meishichina.com/recipe/kejiacai/)    | [台湾美食](https://home.meishichina.com/recipe/taiwancai/)   | [香港美食](https://home.meishichina.com/recipe/xianggangcai/)      | [澳门美食](https://home.meishichina.com/recipe/aomeicai/)  | [赣菜](https://home.meishichina.com/recipe/gancai/)    |\n| ---------------------------------------------------------------- | ---------------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------------ | ---------------------------------------------------------- | ------------------------------------------------------ |\n| [xinjiangcai](https://rsshub.app/meishichina/recipe/xinjiangcai) | [kejiacai](https://rsshub.app/meishichina/recipe/kejiacai) | [taiwancai](https://rsshub.app/meishichina/recipe/taiwancai) | [xianggangcai](https://rsshub.app/meishichina/recipe/xianggangcai) | [aomeicai](https://rsshub.app/meishichina/recipe/aomeicai) | [gancai](https://rsshub.app/meishichina/recipe/gancai) |\n\n| [中式菜系](https://home.meishichina.com/recipe/zhongshicaixi/)       |\n| -------------------------------------------------------------------- |\n| [zhongshicaixi](https://rsshub.app/meishichina/recipe/zhongshicaixi) |\n\n#### 外国美食\n\n| [日本料理](https://home.meishichina.com/recipe/ribencai/)  | [韩国料理](https://home.meishichina.com/recipe/hanguocai/)   | [泰国菜](https://home.meishichina.com/recipe/taiguocai/)     | [印度菜](https://home.meishichina.com/recipe/yiducai/)   | [法国菜](https://home.meishichina.com/recipe/faguocai/)    | [意大利菜](https://home.meishichina.com/recipe/yidalicai/)   |\n| ---------------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ | -------------------------------------------------------- | ---------------------------------------------------------- | ------------------------------------------------------------ |\n| [ribencai](https://rsshub.app/meishichina/recipe/ribencai) | [hanguocai](https://rsshub.app/meishichina/recipe/hanguocai) | [taiguocai](https://rsshub.app/meishichina/recipe/taiguocai) | [yiducai](https://rsshub.app/meishichina/recipe/yiducai) | [faguocai](https://rsshub.app/meishichina/recipe/faguocai) | [yidalicai](https://rsshub.app/meishichina/recipe/yidalicai) |\n\n| [西班牙菜](https://home.meishichina.com/recipe/xibanya/) | [英国菜](https://home.meishichina.com/recipe/yingguocai/)      | [越南菜](https://home.meishichina.com/recipe/yuenancai/)     | [墨西哥菜](https://home.meishichina.com/recipe/moxigecai/)   | [外国美食](https://home.meishichina.com/recipe/waiguomeishi/)      |\n| -------------------------------------------------------- | -------------------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------------ |\n| [xibanya](https://rsshub.app/meishichina/recipe/xibanya) | [yingguocai](https://rsshub.app/meishichina/recipe/yingguocai) | [yuenancai](https://rsshub.app/meishichina/recipe/yuenancai) | [moxigecai](https://rsshub.app/meishichina/recipe/moxigecai) | [waiguomeishi](https://rsshub.app/meishichina/recipe/waiguomeishi) |\n\n#### 烘焙\n\n| [蛋糕](https://home.meishichina.com/recipe/dangao/)    | [面包](https://home.meishichina.com/recipe/mianbao/)     | [饼干](https://home.meishichina.com/recipe/binggan/)     | [派塔](https://home.meishichina.com/recipe/paita/)   | [吐司](https://home.meishichina.com/recipe/tusi/)  | [戚风蛋糕](https://home.meishichina.com/recipe/qifeng/) |\n| ------------------------------------------------------ | -------------------------------------------------------- | -------------------------------------------------------- | ---------------------------------------------------- | -------------------------------------------------- | ------------------------------------------------------- |\n| [dangao](https://rsshub.app/meishichina/recipe/dangao) | [mianbao](https://rsshub.app/meishichina/recipe/mianbao) | [binggan](https://rsshub.app/meishichina/recipe/binggan) | [paita](https://rsshub.app/meishichina/recipe/paita) | [tusi](https://rsshub.app/meishichina/recipe/tusi) | [qifeng](https://rsshub.app/meishichina/recipe/qifeng)  |\n\n| [纸杯蛋糕](https://home.meishichina.com/recipe/zhibei/) | [蛋糕卷](https://home.meishichina.com/recipe/dangaojuan/)      | [玛芬蛋糕](https://home.meishichina.com/recipe/mafen/) | [乳酪蛋糕](https://home.meishichina.com/recipe/rulao/) | [芝士蛋糕](https://home.meishichina.com/recipe/zhishi/) | [奶油蛋糕](https://home.meishichina.com/recipe/naiyou/) |\n| ------------------------------------------------------- | -------------------------------------------------------------- | ------------------------------------------------------ | ------------------------------------------------------ | ------------------------------------------------------- | ------------------------------------------------------- |\n| [zhibei](https://rsshub.app/meishichina/recipe/zhibei)  | [dangaojuan](https://rsshub.app/meishichina/recipe/dangaojuan) | [mafen](https://rsshub.app/meishichina/recipe/mafen)   | [rulao](https://rsshub.app/meishichina/recipe/rulao)   | [zhishi](https://rsshub.app/meishichina/recipe/zhishi)  | [naiyou](https://rsshub.app/meishichina/recipe/naiyou)  |\n\n| [批萨](https://home.meishichina.com/recipe/pisa/)  | [慕斯](https://home.meishichina.com/recipe/musi/)  | [曲奇](https://home.meishichina.com/recipe/quqi/)  | [翻糖](https://home.meishichina.com/recipe/fantang/)     |\n| -------------------------------------------------- | -------------------------------------------------- | -------------------------------------------------- | -------------------------------------------------------- |\n| [pisa](https://rsshub.app/meishichina/recipe/pisa) | [musi](https://rsshub.app/meishichina/recipe/musi) | [quqi](https://rsshub.app/meishichina/recipe/quqi) | [fantang](https://rsshub.app/meishichina/recipe/fantang) |\n\n#### 传统美食\n\n| [粽子](https://home.meishichina.com/recipe/zongzi/)    | [月饼](https://home.meishichina.com/recipe/yuebing/)     | [春饼](https://home.meishichina.com/recipe/chunbing/)      | [元宵](https://home.meishichina.com/recipe/yuanxiao/)      | [汤圆](https://home.meishichina.com/recipe/tangyuan/)      | [青团](https://home.meishichina.com/recipe/qingtuan/)      |\n| ------------------------------------------------------ | -------------------------------------------------------- | ---------------------------------------------------------- | ---------------------------------------------------------- | ---------------------------------------------------------- | ---------------------------------------------------------- |\n| [zongzi](https://rsshub.app/meishichina/recipe/zongzi) | [yuebing](https://rsshub.app/meishichina/recipe/yuebing) | [chunbing](https://rsshub.app/meishichina/recipe/chunbing) | [yuanxiao](https://rsshub.app/meishichina/recipe/yuanxiao) | [tangyuan](https://rsshub.app/meishichina/recipe/tangyuan) | [qingtuan](https://rsshub.app/meishichina/recipe/qingtuan) |\n\n| [腊八粥](https://home.meishichina.com/recipe/labazhou/)    | [春卷](https://home.meishichina.com/recipe/chunjuan/)      | [传统美食](https://home.meishichina.com/recipe/chuantongmeishi/)         |\n| ---------------------------------------------------------- | ---------------------------------------------------------- | ------------------------------------------------------------------------ |\n| [labazhou](https://rsshub.app/meishichina/recipe/labazhou) | [chunjuan](https://rsshub.app/meishichina/recipe/chunjuan) | [chuantongmeishi](https://rsshub.app/meishichina/recipe/chuantongmeishi) |\n\n#### 节日食俗\n\n| [立冬](https://home.meishichina.com/recipe/lidong/)    | [冬至](https://home.meishichina.com/recipe/dongzhi/)     | [腊八](https://home.meishichina.com/recipe/laba/)  | [端午节](https://home.meishichina.com/recipe/duanwu/)  | [中秋](https://home.meishichina.com/recipe/zhongqiu/)      | [立春](https://home.meishichina.com/recipe/lichun/)    |\n| ------------------------------------------------------ | -------------------------------------------------------- | -------------------------------------------------- | ------------------------------------------------------ | ---------------------------------------------------------- | ------------------------------------------------------ |\n| [lidong](https://rsshub.app/meishichina/recipe/lidong) | [dongzhi](https://rsshub.app/meishichina/recipe/dongzhi) | [laba](https://rsshub.app/meishichina/recipe/laba) | [duanwu](https://rsshub.app/meishichina/recipe/duanwu) | [zhongqiu](https://rsshub.app/meishichina/recipe/zhongqiu) | [lichun](https://rsshub.app/meishichina/recipe/lichun) |\n\n| [元宵节](https://home.meishichina.com/recipe/yuanxiaojie/)       | [贴秋膘](https://home.meishichina.com/recipe/tieqiubiao/)      | [清明](https://home.meishichina.com/recipe/qingming/)      | [年夜饭](https://home.meishichina.com/recipe/nianyefan/)     | [圣诞节](https://home.meishichina.com/recipe/shengdanjie/)       | [感恩节](https://home.meishichina.com/recipe/ganenjie/)    |\n| ---------------------------------------------------------------- | -------------------------------------------------------------- | ---------------------------------------------------------- | ------------------------------------------------------------ | ---------------------------------------------------------------- | ---------------------------------------------------------- |\n| [yuanxiaojie](https://rsshub.app/meishichina/recipe/yuanxiaojie) | [tieqiubiao](https://rsshub.app/meishichina/recipe/tieqiubiao) | [qingming](https://rsshub.app/meishichina/recipe/qingming) | [nianyefan](https://rsshub.app/meishichina/recipe/nianyefan) | [shengdanjie](https://rsshub.app/meishichina/recipe/shengdanjie) | [ganenjie](https://rsshub.app/meishichina/recipe/ganenjie) |\n\n| [万圣节](https://home.meishichina.com/recipe/wanshengjie/)       | [情人节](https://home.meishichina.com/recipe/qingrenjie/)      | [复活节](https://home.meishichina.com/recipe/fuhuojie/)    | [雨水](https://home.meishichina.com/recipe/yushui/)    | [惊蛰](https://home.meishichina.com/recipe/jingzhi/)     | [春分](https://home.meishichina.com/recipe/chunfen/)     |\n| ---------------------------------------------------------------- | -------------------------------------------------------------- | ---------------------------------------------------------- | ------------------------------------------------------ | -------------------------------------------------------- | -------------------------------------------------------- |\n| [wanshengjie](https://rsshub.app/meishichina/recipe/wanshengjie) | [qingrenjie](https://rsshub.app/meishichina/recipe/qingrenjie) | [fuhuojie](https://rsshub.app/meishichina/recipe/fuhuojie) | [yushui](https://rsshub.app/meishichina/recipe/yushui) | [jingzhi](https://rsshub.app/meishichina/recipe/jingzhi) | [chunfen](https://rsshub.app/meishichina/recipe/chunfen) |\n\n| [谷雨](https://home.meishichina.com/recipe/guyu/)  | [立夏](https://home.meishichina.com/recipe/lixia/)   | [小满](https://home.meishichina.com/recipe/xiaoman/)     | [芒种](https://home.meishichina.com/recipe/mangzhong/)       | [夏至](https://home.meishichina.com/recipe/xiazhi/)    | [小暑](https://home.meishichina.com/recipe/xiaoshu/)     |\n| -------------------------------------------------- | ---------------------------------------------------- | -------------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------ | -------------------------------------------------------- |\n| [guyu](https://rsshub.app/meishichina/recipe/guyu) | [lixia](https://rsshub.app/meishichina/recipe/lixia) | [xiaoman](https://rsshub.app/meishichina/recipe/xiaoman) | [mangzhong](https://rsshub.app/meishichina/recipe/mangzhong) | [xiazhi](https://rsshub.app/meishichina/recipe/xiazhi) | [xiaoshu](https://rsshub.app/meishichina/recipe/xiaoshu) |\n\n| [大暑](https://home.meishichina.com/recipe/dashu/)   | [立秋](https://home.meishichina.com/recipe/xiqiu/)   | [处暑](https://home.meishichina.com/recipe/chushu/)    | [白露](https://home.meishichina.com/recipe/bailu/)   | [秋分](https://home.meishichina.com/recipe/qiufen/)    | [寒露](https://home.meishichina.com/recipe/hanlu/)   |\n| ---------------------------------------------------- | ---------------------------------------------------- | ------------------------------------------------------ | ---------------------------------------------------- | ------------------------------------------------------ | ---------------------------------------------------- |\n| [dashu](https://rsshub.app/meishichina/recipe/dashu) | [xiqiu](https://rsshub.app/meishichina/recipe/xiqiu) | [chushu](https://rsshub.app/meishichina/recipe/chushu) | [bailu](https://rsshub.app/meishichina/recipe/bailu) | [qiufen](https://rsshub.app/meishichina/recipe/qiufen) | [hanlu](https://rsshub.app/meishichina/recipe/hanlu) |\n\n| [霜降](https://home.meishichina.com/recipe/shuangjiang/)         | [小雪](https://home.meishichina.com/recipe/xiaoxue/)     | [大雪](https://home.meishichina.com/recipe/daxue/)   | [小寒](https://home.meishichina.com/recipe/xiaohan/)     | [大寒](https://home.meishichina.com/recipe/dahan/)   | [二月二](https://home.meishichina.com/recipe/eryueer/)   |\n| ---------------------------------------------------------------- | -------------------------------------------------------- | ---------------------------------------------------- | -------------------------------------------------------- | ---------------------------------------------------- | -------------------------------------------------------- |\n| [shuangjiang](https://rsshub.app/meishichina/recipe/shuangjiang) | [xiaoxue](https://rsshub.app/meishichina/recipe/xiaoxue) | [daxue](https://rsshub.app/meishichina/recipe/daxue) | [xiaohan](https://rsshub.app/meishichina/recipe/xiaohan) | [dahan](https://rsshub.app/meishichina/recipe/dahan) | [eryueer](https://rsshub.app/meishichina/recipe/eryueer) |\n\n| [母亲节](https://home.meishichina.com/recipe/muqinjie/)    | [父亲节](https://home.meishichina.com/recipe/fuqinjie/)    | [儿童节](https://home.meishichina.com/recipe/ertongjie/)     | [七夕](https://home.meishichina.com/recipe/qixi/)  | [重阳节](https://home.meishichina.com/recipe/chongyangjie/)        | [节日习俗](https://home.meishichina.com/recipe/jierixisu/)   |\n| ---------------------------------------------------------- | ---------------------------------------------------------- | ------------------------------------------------------------ | -------------------------------------------------- | ------------------------------------------------------------------ | ------------------------------------------------------------ |\n| [muqinjie](https://rsshub.app/meishichina/recipe/muqinjie) | [fuqinjie](https://rsshub.app/meishichina/recipe/fuqinjie) | [ertongjie](https://rsshub.app/meishichina/recipe/ertongjie) | [qixi](https://rsshub.app/meishichina/recipe/qixi) | [chongyangjie](https://rsshub.app/meishichina/recipe/chongyangjie) | [jierixisu](https://rsshub.app/meishichina/recipe/jierixisu) |\n\n#### 按制作难度\n\n| [简单](https://home.meishichina.com/recipe-type-do-level-view-1.html)                            | [普通](https://home.meishichina.com/recipe-type-do-level-view-2.html)                            | [高级](https://home.meishichina.com/recipe-type-do-level-view-3.html)                            | [神级](https://home.meishichina.com/recipe-type-do-level-view-4.html)                            |\n| ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ |\n| [recipe-type-do-level-view-1](https://rsshub.app/meishichina/recipe/recipe-type-do-level-view-1) | [recipe-type-do-level-view-2](https://rsshub.app/meishichina/recipe/recipe-type-do-level-view-2) | [recipe-type-do-level-view-3](https://rsshub.app/meishichina/recipe/recipe-type-do-level-view-3) | [recipe-type-do-level-view-4](https://rsshub.app/meishichina/recipe/recipe-type-do-level-view-4) |\n\n#### 按所需时间\n\n| [十分钟](https://home.meishichina.com/recipe-type-do-during-view-1.html)                           | [廿分钟](https://home.meishichina.com/recipe-type-do-during-view-2.html)                           | [半小时](https://home.meishichina.com/recipe-type-do-during-view-3.html)                           | [三刻钟](https://home.meishichina.com/recipe-type-do-during-view-4.html)                           | [一小时](https://home.meishichina.com/recipe-type-do-during-view-5.html)                           | [数小时](https://home.meishichina.com/recipe-type-do-during-view-6.html)                           |\n| -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |\n| [recipe-type-do-during-view-1](https://rsshub.app/meishichina/recipe/recipe-type-do-during-view-1) | [recipe-type-do-during-view-2](https://rsshub.app/meishichina/recipe/recipe-type-do-during-view-2) | [recipe-type-do-during-view-3](https://rsshub.app/meishichina/recipe/recipe-type-do-during-view-3) | [recipe-type-do-during-view-4](https://rsshub.app/meishichina/recipe/recipe-type-do-during-view-4) | [recipe-type-do-during-view-5](https://rsshub.app/meishichina/recipe/recipe-type-do-during-view-5) | [recipe-type-do-during-view-6](https://rsshub.app/meishichina/recipe/recipe-type-do-during-view-6) |\n\n| [一天](https://home.meishichina.com/recipe-type-do-during-view-7.html)                             | [数天](https://home.meishichina.com/recipe-type-do-during-view-8.html)                             |\n| -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |\n| [recipe-type-do-during-view-7](https://rsshub.app/meishichina/recipe/recipe-type-do-during-view-7) | [recipe-type-do-during-view-8](https://rsshub.app/meishichina/recipe/recipe-type-do-during-view-8) |\n\n#### 按菜品口味\n\n| [微辣](https://home.meishichina.com/recipe-type-do-cuisine-view-1.html)                              | [中辣](https://home.meishichina.com/recipe-type-do-cuisine-view-2.html)                              | [超辣](https://home.meishichina.com/recipe-type-do-cuisine-view-3.html)                              | [麻辣](https://home.meishichina.com/recipe-type-do-cuisine-view-4.html)                              | [酸辣](https://home.meishichina.com/recipe-type-do-cuisine-view-5.html)                              | [甜辣](https://home.meishichina.com/recipe-type-do-cuisine-view-29.html)                               |\n| ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |\n| [recipe-type-do-cuisine-view-1](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-1) | [recipe-type-do-cuisine-view-2](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-2) | [recipe-type-do-cuisine-view-3](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-3) | [recipe-type-do-cuisine-view-4](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-4) | [recipe-type-do-cuisine-view-5](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-5) | [recipe-type-do-cuisine-view-29](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-29) |\n\n| [香辣](https://home.meishichina.com/recipe-type-do-cuisine-view-31.html)                               | [酸甜](https://home.meishichina.com/recipe-type-do-cuisine-view-6.html)                              | [酸咸](https://home.meishichina.com/recipe-type-do-cuisine-view-7.html)                              | [咸鲜](https://home.meishichina.com/recipe-type-do-cuisine-view-8.html)                              | [咸甜](https://home.meishichina.com/recipe-type-do-cuisine-view-9.html)                              | [甜味](https://home.meishichina.com/recipe-type-do-cuisine-view-10.html)                               |\n| ------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |\n| [recipe-type-do-cuisine-view-31](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-31) | [recipe-type-do-cuisine-view-6](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-6) | [recipe-type-do-cuisine-view-7](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-7) | [recipe-type-do-cuisine-view-8](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-8) | [recipe-type-do-cuisine-view-9](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-9) | [recipe-type-do-cuisine-view-10](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-10) |\n\n| [苦味](https://home.meishichina.com/recipe-type-do-cuisine-view-11.html)                               | [原味](https://home.meishichina.com/recipe-type-do-cuisine-view-12.html)                               | [清淡](https://home.meishichina.com/recipe-type-do-cuisine-view-13.html)                               | [五香](https://home.meishichina.com/recipe-type-do-cuisine-view-14.html)                               | [鱼香](https://home.meishichina.com/recipe-type-do-cuisine-view-15.html)                               | [葱香](https://home.meishichina.com/recipe-type-do-cuisine-view-16.html)                               |\n| ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ |\n| [recipe-type-do-cuisine-view-11](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-11) | [recipe-type-do-cuisine-view-12](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-12) | [recipe-type-do-cuisine-view-13](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-13) | [recipe-type-do-cuisine-view-14](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-14) | [recipe-type-do-cuisine-view-15](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-15) | [recipe-type-do-cuisine-view-16](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-16) |\n\n| [蒜香](https://home.meishichina.com/recipe-type-do-cuisine-view-17.html)                               | [奶香](https://home.meishichina.com/recipe-type-do-cuisine-view-18.html)                               | [酱香](https://home.meishichina.com/recipe-type-do-cuisine-view-19.html)                               | [糟香](https://home.meishichina.com/recipe-type-do-cuisine-view-20.html)                               | [咖喱](https://home.meishichina.com/recipe-type-do-cuisine-view-21.html)                               | [孜然](https://home.meishichina.com/recipe-type-do-cuisine-view-22.html)                               |\n| ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ |\n| [recipe-type-do-cuisine-view-17](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-17) | [recipe-type-do-cuisine-view-18](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-18) | [recipe-type-do-cuisine-view-19](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-19) | [recipe-type-do-cuisine-view-20](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-20) | [recipe-type-do-cuisine-view-21](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-21) | [recipe-type-do-cuisine-view-22](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-22) |\n\n| [果味](https://home.meishichina.com/recipe-type-do-cuisine-view-23.html)                               | [香草](https://home.meishichina.com/recipe-type-do-cuisine-view-24.html)                               | [怪味](https://home.meishichina.com/recipe-type-do-cuisine-view-25.html)                               | [咸香](https://home.meishichina.com/recipe-type-do-cuisine-view-26.html)                               | [甜香](https://home.meishichina.com/recipe-type-do-cuisine-view-27.html)                               | [麻香](https://home.meishichina.com/recipe-type-do-cuisine-view-28.html)                               |\n| ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ |\n| [recipe-type-do-cuisine-view-23](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-23) | [recipe-type-do-cuisine-view-24](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-24) | [recipe-type-do-cuisine-view-25](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-25) | [recipe-type-do-cuisine-view-26](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-26) | [recipe-type-do-cuisine-view-27](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-27) | [recipe-type-do-cuisine-view-28](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-28) |\n\n| [其他](https://home.meishichina.com/recipe-type-do-cuisine-view-50.html)                               |\n| ------------------------------------------------------------------------------------------------------ |\n| [recipe-type-do-cuisine-view-50](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-50) |\n\n#### 按主要工艺\n\n| [烧](https://home.meishichina.com/recipe-type-do-technics-view-1.html)                                 | [炒](https://home.meishichina.com/recipe-type-do-technics-view-2.html)                                 | [爆](https://home.meishichina.com/recipe-type-do-technics-view-3.html)                                 | [焖](https://home.meishichina.com/recipe-type-do-technics-view-4.html)                                 | [炖](https://home.meishichina.com/recipe-type-do-technics-view-5.html)                                 | [蒸](https://home.meishichina.com/recipe-type-do-technics-view-6.html)                                 |\n| ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ |\n| [recipe-type-do-technics-view-1](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-1) | [recipe-type-do-technics-view-2](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-2) | [recipe-type-do-technics-view-3](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-3) | [recipe-type-do-technics-view-4](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-4) | [recipe-type-do-technics-view-5](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-5) | [recipe-type-do-technics-view-6](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-6) |\n\n| [煮](https://home.meishichina.com/recipe-type-do-technics-view-7.html)                                 | [拌](https://home.meishichina.com/recipe-type-do-technics-view-8.html)                                 | [烤](https://home.meishichina.com/recipe-type-do-technics-view-9.html)                                 | [炸](https://home.meishichina.com/recipe-type-do-technics-view-10.html)                                  | [烩](https://home.meishichina.com/recipe-type-do-technics-view-11.html)                                  | [溜](https://home.meishichina.com/recipe-type-do-technics-view-12.html)                                  |\n| ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |\n| [recipe-type-do-technics-view-7](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-7) | [recipe-type-do-technics-view-8](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-8) | [recipe-type-do-technics-view-9](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-9) | [recipe-type-do-technics-view-10](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-10) | [recipe-type-do-technics-view-11](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-11) | [recipe-type-do-technics-view-12](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-12) |\n\n| [氽](https://home.meishichina.com/recipe-type-do-technics-view-13.html)                                  | [腌](https://home.meishichina.com/recipe-type-do-technics-view-14.html)                                  | [卤](https://home.meishichina.com/recipe-type-do-technics-view-15.html)                                  | [炝](https://home.meishichina.com/recipe-type-do-technics-view-16.html)                                  | [煎](https://home.meishichina.com/recipe-type-do-technics-view-17.html)                                  | [酥](https://home.meishichina.com/recipe-type-do-technics-view-18.html)                                  |\n| -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |\n| [recipe-type-do-technics-view-13](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-13) | [recipe-type-do-technics-view-14](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-14) | [recipe-type-do-technics-view-15](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-15) | [recipe-type-do-technics-view-16](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-16) | [recipe-type-do-technics-view-17](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-17) | [recipe-type-do-technics-view-18](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-18) |\n\n| [扒](https://home.meishichina.com/recipe-type-do-technics-view-19.html)                                  | [熏](https://home.meishichina.com/recipe-type-do-technics-view-20.html)                                  | [煨](https://home.meishichina.com/recipe-type-do-technics-view-21.html)                                  | [酱](https://home.meishichina.com/recipe-type-do-technics-view-22.html)                                  | [煲](https://home.meishichina.com/recipe-type-do-technics-view-30.html)                                  | [烘焙](https://home.meishichina.com/recipe-type-do-technics-view-23.html)                                |\n| -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |\n| [recipe-type-do-technics-view-19](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-19) | [recipe-type-do-technics-view-20](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-20) | [recipe-type-do-technics-view-21](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-21) | [recipe-type-do-technics-view-22](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-22) | [recipe-type-do-technics-view-30](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-30) | [recipe-type-do-technics-view-23](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-23) |\n\n| [火锅](https://home.meishichina.com/recipe-type-do-technics-view-24.html)                                | [砂锅](https://home.meishichina.com/recipe-type-do-technics-view-25.html)                                | [拔丝](https://home.meishichina.com/recipe-type-do-technics-view-26.html)                                | [生鲜](https://home.meishichina.com/recipe-type-do-technics-view-27.html)                                | [调味](https://home.meishichina.com/recipe-type-do-technics-view-28.html)                                | [技巧](https://home.meishichina.com/recipe-type-do-technics-view-29.html)                                |\n| -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |\n| [recipe-type-do-technics-view-24](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-24) | [recipe-type-do-technics-view-25](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-25) | [recipe-type-do-technics-view-26](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-26) | [recipe-type-do-technics-view-27](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-27) | [recipe-type-do-technics-view-28](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-28) | [recipe-type-do-technics-view-29](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-29) |\n\n| [烙](https://home.meishichina.com/recipe-type-do-technics-view-31.html)                                  | [榨汁](https://home.meishichina.com/recipe-type-do-technics-view-32.html)                                | [冷冻](https://home.meishichina.com/recipe-type-do-technics-view-33.html)                                | [焗](https://home.meishichina.com/recipe-type-do-technics-view-34.html)                                  | [焯](https://home.meishichina.com/recipe-type-do-technics-view-35.html)                                  | [干煸](https://home.meishichina.com/recipe-type-do-technics-view-36.html)                                |\n| -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |\n| [recipe-type-do-technics-view-31](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-31) | [recipe-type-do-technics-view-32](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-32) | [recipe-type-do-technics-view-33](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-33) | [recipe-type-do-technics-view-34](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-34) | [recipe-type-do-technics-view-35](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-35) | [recipe-type-do-technics-view-36](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-36) |\n\n| [干锅](https://home.meishichina.com/recipe-type-do-technics-view-37.html)                                | [铁板](https://home.meishichina.com/recipe-type-do-technics-view-38.html)                                | [微波](https://home.meishichina.com/recipe-type-do-technics-view-39.html)                                | [其他](https://home.meishichina.com/recipe-type-do-technics-view-50.html)                                |\n| -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |\n| [recipe-type-do-technics-view-37](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-37) | [recipe-type-do-technics-view-38](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-38) | [recipe-type-do-technics-view-39](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-39) | [recipe-type-do-technics-view-50](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-50) |\n\n</details>",
+        "description": "::: tip\n若订阅 [菜谱大全](https://home.meishichina.com/recipe.html) 中的 `最新推荐` 分类，将 `最新推荐` 作为参数填入，此时路由为 [`/meishichina/recipe/最新推荐/`](https://rsshub.app/meishichina/recipe/最新推荐)。\n\n若订阅 [菜谱大全](https://home.meishichina.com/recipe.html) 中的 `今日最佳` 分类，将 `今日最佳` 作为参数填入，此时路由为 [`/meishichina/recipe/今日最佳/`](https://rsshub.app/meishichina/recipe/今日最佳)。\n:::\n\n| [最新推荐](https://home.meishichina.com/recipe.html) | [今日最佳](https://home.meishichina.com/recipe.html) | [明星菜谱](https://home.meishichina.com/recipe.html) |\n| ---------------------------------------------------- | ---------------------------------------------------- | ---------------------------------------------------- |\n\n::: tip\n若订阅 [全部分类](https://home.meishichina.com/recipe-type.html) 中的对应分类页，见下方说明。\n\n若订阅 [热菜最新菜谱](https://home.meishichina.com/recipe/recai/)，网址为 `https://home.meishichina.com/recipe/recai/`。截取 `https://home.meishichina.com/recipe/` 到末尾 `/` 的部分 `recai` 作为参数填入，此时路由为 [`/meishichina/recipe/recai/`](https://rsshub.app/meishichina/recipe/recai)。\n\n若订阅 [米饭最热菜谱](https://home.meishichina.com/recipe/mifan/hot/)，网址为 `https://home.meishichina.com/recipe/mifan/hot/`。截取 `https://home.meishichina.com/recipe/` 到末尾 `/` 的部分 `mifan/hot` 作为参数填入，此时路由为 [`/meishichina/recipe/mifan/hot/`](https://rsshub.app/meishichina/recipe/mifan/hot)。\n\n若订阅 [制作难度简单菜谱](https://home.meishichina.com/recipe-type-do-level-view-1.html)，网址为 `https://home.meishichina.com/recipe-type-do-level-view-1.html`。截取 `https://home.meishichina.com/` 到末尾 `.html` 的部分 `recipe-type-do-level-view-1` 作为参数填入，此时路由为 [`/meishichina/recipe/recipe-type-do-level-view-1/`](https://rsshub.app/meishichina/recipe/recipe-type-do-level-view-1)。\n:::\n\n<details>\n<summary>更多分类</summary>\n\n#### 常见菜式\n\n| [热菜](https://home.meishichina.com/recipe/recai/)   | [凉菜](https://home.meishichina.com/recipe/liangcai/)      | [汤羹](https://home.meishichina.com/recipe/tanggeng/)      | [主食](https://home.meishichina.com/recipe/zhushi/)    | [小吃](https://home.meishichina.com/recipe/xiaochi/)     | [家常菜](https://home.meishichina.com/recipe/jiachang/)    |\n| ---------------------------------------------------- | ---------------------------------------------------------- | ---------------------------------------------------------- | ------------------------------------------------------ | -------------------------------------------------------- | ---------------------------------------------------------- |\n| [recai](https://rsshub.app/meishichina/recipe/recai) | [liangcai](https://rsshub.app/meishichina/recipe/liangcai) | [tanggeng](https://rsshub.app/meishichina/recipe/tanggeng) | [zhushi](https://rsshub.app/meishichina/recipe/zhushi) | [xiaochi](https://rsshub.app/meishichina/recipe/xiaochi) | [jiachang](https://rsshub.app/meishichina/recipe/jiachang) |\n\n| [泡酱腌菜](https://home.meishichina.com/recipe/jiangpaoyancai/)        | [西餐](https://home.meishichina.com/recipe/xican/)   | [烘焙](https://home.meishichina.com/recipe/hongbei/)     | [烤箱菜](https://home.meishichina.com/recipe/kaoxiangcai/)       | [饮品](https://home.meishichina.com/recipe/yinpin/)    | [零食](https://home.meishichina.com/recipe/lingshi/)     |\n| ---------------------------------------------------------------------- | ---------------------------------------------------- | -------------------------------------------------------- | ---------------------------------------------------------------- | ------------------------------------------------------ | -------------------------------------------------------- |\n| [jiangpaoyancai](https://rsshub.app/meishichina/recipe/jiangpaoyancai) | [xican](https://rsshub.app/meishichina/recipe/xican) | [hongbei](https://rsshub.app/meishichina/recipe/hongbei) | [kaoxiangcai](https://rsshub.app/meishichina/recipe/kaoxiangcai) | [yinpin](https://rsshub.app/meishichina/recipe/yinpin) | [lingshi](https://rsshub.app/meishichina/recipe/lingshi) |\n\n| [火锅](https://home.meishichina.com/recipe/huoguo/)    | [自制食材](https://home.meishichina.com/recipe/zizhishicai/)     | [海鲜](https://home.meishichina.com/recipe/haixian/)     | [宴客菜](https://home.meishichina.com/recipe/yankecai/)    |\n| ------------------------------------------------------ | ---------------------------------------------------------------- | -------------------------------------------------------- | ---------------------------------------------------------- |\n| [huoguo](https://rsshub.app/meishichina/recipe/huoguo) | [zizhishicai](https://rsshub.app/meishichina/recipe/zizhishicai) | [haixian](https://rsshub.app/meishichina/recipe/haixian) | [yankecai](https://rsshub.app/meishichina/recipe/yankecai) |\n\n#### 主食 / 小吃\n\n| [米饭](https://home.meishichina.com/recipe/mifan/)   | [炒饭](https://home.meishichina.com/recipe/chaofan/)     | [面食](https://home.meishichina.com/recipe/mianshi/)     | [包子](https://home.meishichina.com/recipe/baozi/)   | [饺子](https://home.meishichina.com/recipe/jiaozi/)    | [馒头花卷](https://home.meishichina.com/recipe/mantou/) |\n| ---------------------------------------------------- | -------------------------------------------------------- | -------------------------------------------------------- | ---------------------------------------------------- | ------------------------------------------------------ | ------------------------------------------------------- |\n| [mifan](https://rsshub.app/meishichina/recipe/mifan) | [chaofan](https://rsshub.app/meishichina/recipe/chaofan) | [mianshi](https://rsshub.app/meishichina/recipe/mianshi) | [baozi](https://rsshub.app/meishichina/recipe/baozi) | [jiaozi](https://rsshub.app/meishichina/recipe/jiaozi) | [mantou](https://rsshub.app/meishichina/recipe/mantou)  |\n\n| [面条](https://home.meishichina.com/recipe/miantiao/)      | [饼](https://home.meishichina.com/recipe/bing/)    | [粥](https://home.meishichina.com/recipe/zhou/)    | [馄饨](https://home.meishichina.com/recipe/hundun/)    | [五谷杂粮](https://home.meishichina.com/recipe/wuguzaliang/)     | [北京小吃](https://home.meishichina.com/recipe/beijingxiaochi/)        |\n| ---------------------------------------------------------- | -------------------------------------------------- | -------------------------------------------------- | ------------------------------------------------------ | ---------------------------------------------------------------- | ---------------------------------------------------------------------- |\n| [miantiao](https://rsshub.app/meishichina/recipe/miantiao) | [bing](https://rsshub.app/meishichina/recipe/bing) | [zhou](https://rsshub.app/meishichina/recipe/zhou) | [hundun](https://rsshub.app/meishichina/recipe/hundun) | [wuguzaliang](https://rsshub.app/meishichina/recipe/wuguzaliang) | [beijingxiaochi](https://rsshub.app/meishichina/recipe/beijingxiaochi) |\n\n| [陕西小吃](https://home.meishichina.com/recipe/shanxixiaochi/)       | [广东小吃](https://home.meishichina.com/recipe/guangdongxiaochi/)          | [四川小吃](https://home.meishichina.com/recipe/sichuanxiaochi/)        | [重庆小吃](https://home.meishichina.com/recipe/chongqingxiaochi/)          | [天津小吃](https://home.meishichina.com/recipe/tianjinxiaochi/)        | [上海小吃](https://home.meishichina.com/recipe/shanghaixiochi/)        |\n| -------------------------------------------------------------------- | -------------------------------------------------------------------------- | ---------------------------------------------------------------------- | -------------------------------------------------------------------------- | ---------------------------------------------------------------------- | ---------------------------------------------------------------------- |\n| [shanxixiaochi](https://rsshub.app/meishichina/recipe/shanxixiaochi) | [guangdongxiaochi](https://rsshub.app/meishichina/recipe/guangdongxiaochi) | [sichuanxiaochi](https://rsshub.app/meishichina/recipe/sichuanxiaochi) | [chongqingxiaochi](https://rsshub.app/meishichina/recipe/chongqingxiaochi) | [tianjinxiaochi](https://rsshub.app/meishichina/recipe/tianjinxiaochi) | [shanghaixiochi](https://rsshub.app/meishichina/recipe/shanghaixiochi) |\n\n| [福建小吃](https://home.meishichina.com/recipe/fujianxiaochi/)       | [湖南小吃](https://home.meishichina.com/recipe/hunanxiaochi/)      | [湖北小吃](https://home.meishichina.com/recipe/hubeixiaochi/)      | [江西小吃](https://home.meishichina.com/recipe/jiangxixiaochi/)        | [山东小吃](https://home.meishichina.com/recipe/shandongxiaochi/)         | [山西小吃](https://home.meishichina.com/recipe/jinxiaochi/)    |\n| -------------------------------------------------------------------- | ------------------------------------------------------------------ | ------------------------------------------------------------------ | ---------------------------------------------------------------------- | ------------------------------------------------------------------------ | -------------------------------------------------------------- |\n| [fujianxiaochi](https://rsshub.app/meishichina/recipe/fujianxiaochi) | [hunanxiaochi](https://rsshub.app/meishichina/recipe/hunanxiaochi) | [hubeixiaochi](https://rsshub.app/meishichina/recipe/hubeixiaochi) | [jiangxixiaochi](https://rsshub.app/meishichina/recipe/jiangxixiaochi) | [shandongxiaochi](https://rsshub.app/meishichina/recipe/shandongxiaochi) | [jinxiaochi](https://rsshub.app/meishichina/recipe/jinxiaochi) |\n\n| [河南小吃](https://home.meishichina.com/recipe/henanxiaochi/)      | [台湾小吃](https://home.meishichina.com/recipe/taiwanxiaochi/)       | [江浙小吃](https://home.meishichina.com/recipe/jiangzhexiaochi/)         | [云贵小吃](https://home.meishichina.com/recipe/yunguixiaochi/)       | [东北小吃](https://home.meishichina.com/recipe/dongbeixiaochi/)        | [西北小吃](https://home.meishichina.com/recipe/xibeixiaochi/)      |\n| ------------------------------------------------------------------ | -------------------------------------------------------------------- | ------------------------------------------------------------------------ | -------------------------------------------------------------------- | ---------------------------------------------------------------------- | ------------------------------------------------------------------ |\n| [henanxiaochi](https://rsshub.app/meishichina/recipe/henanxiaochi) | [taiwanxiaochi](https://rsshub.app/meishichina/recipe/taiwanxiaochi) | [jiangzhexiaochi](https://rsshub.app/meishichina/recipe/jiangzhexiaochi) | [yunguixiaochi](https://rsshub.app/meishichina/recipe/yunguixiaochi) | [dongbeixiaochi](https://rsshub.app/meishichina/recipe/dongbeixiaochi) | [xibeixiaochi](https://rsshub.app/meishichina/recipe/xibeixiaochi) |\n\n#### 甜品 / 饮品\n\n| [甜品](https://home.meishichina.com/recipe/tianpin/)     | [冰品](https://home.meishichina.com/recipe/bingpin/)     | [果汁](https://home.meishichina.com/recipe/guozhi/)    | [糖水](https://home.meishichina.com/recipe/tangshui/)      | [布丁](https://home.meishichina.com/recipe/buding/)    | [果酱](https://home.meishichina.com/recipe/guojiang/)      |\n| -------------------------------------------------------- | -------------------------------------------------------- | ------------------------------------------------------ | ---------------------------------------------------------- | ------------------------------------------------------ | ---------------------------------------------------------- |\n| [tianpin](https://rsshub.app/meishichina/recipe/tianpin) | [bingpin](https://rsshub.app/meishichina/recipe/bingpin) | [guozhi](https://rsshub.app/meishichina/recipe/guozhi) | [tangshui](https://rsshub.app/meishichina/recipe/tangshui) | [buding](https://rsshub.app/meishichina/recipe/buding) | [guojiang](https://rsshub.app/meishichina/recipe/guojiang) |\n\n| [果冻](https://home.meishichina.com/recipe/guodong/)     | [酸奶](https://home.meishichina.com/recipe/suannai/)     | [鸡尾酒](https://home.meishichina.com/recipe/jiweijiu/)    | [咖啡](https://home.meishichina.com/recipe/kafei/)   | [豆浆](https://home.meishichina.com/recipe/doujiang/)      | [奶昔](https://home.meishichina.com/recipe/naixi/)   |\n| -------------------------------------------------------- | -------------------------------------------------------- | ---------------------------------------------------------- | ---------------------------------------------------- | ---------------------------------------------------------- | ---------------------------------------------------- |\n| [guodong](https://rsshub.app/meishichina/recipe/guodong) | [suannai](https://rsshub.app/meishichina/recipe/suannai) | [jiweijiu](https://rsshub.app/meishichina/recipe/jiweijiu) | [kafei](https://rsshub.app/meishichina/recipe/kafei) | [doujiang](https://rsshub.app/meishichina/recipe/doujiang) | [naixi](https://rsshub.app/meishichina/recipe/naixi) |\n\n| [冰淇淋](https://home.meishichina.com/recipe/bingqilin/)     |\n| ------------------------------------------------------------ |\n| [bingqilin](https://rsshub.app/meishichina/recipe/bingqilin) |\n\n#### 适宜人群\n\n| [孕妇](https://home.meishichina.com/recipe/yunfu/)   | [产妇](https://home.meishichina.com/recipe/chanfu/)    | [婴儿](https://home.meishichina.com/recipe/yinger/)    | [儿童](https://home.meishichina.com/recipe/ertong/)    | [老人](https://home.meishichina.com/recipe/laoren/)    | [幼儿](https://home.meishichina.com/recipe/youer/)   |\n| ---------------------------------------------------- | ------------------------------------------------------ | ------------------------------------------------------ | ------------------------------------------------------ | ------------------------------------------------------ | ---------------------------------------------------- |\n| [yunfu](https://rsshub.app/meishichina/recipe/yunfu) | [chanfu](https://rsshub.app/meishichina/recipe/chanfu) | [yinger](https://rsshub.app/meishichina/recipe/yinger) | [ertong](https://rsshub.app/meishichina/recipe/ertong) | [laoren](https://rsshub.app/meishichina/recipe/laoren) | [youer](https://rsshub.app/meishichina/recipe/youer) |\n\n| [哺乳期](https://home.meishichina.com/recipe/buruqi/)  | [青少年](https://home.meishichina.com/recipe/qingshaonian/)        |\n| ------------------------------------------------------ | ------------------------------------------------------------------ |\n| [buruqi](https://rsshub.app/meishichina/recipe/buruqi) | [qingshaonian](https://rsshub.app/meishichina/recipe/qingshaonian) |\n\n#### 食疗食补\n\n| [健康食谱](https://home.meishichina.com/recipe/jiankangshipu/)       | [减肥瘦身](https://home.meishichina.com/recipe/shoushen/)  | [贫血](https://home.meishichina.com/recipe/pinxue/)    | [痛经](https://home.meishichina.com/recipe/tongjing/)      | [清热祛火](https://home.meishichina.com/recipe/qingrequhuo/)     | [滋阴](https://home.meishichina.com/recipe/ziyin/)   |\n| -------------------------------------------------------------------- | ---------------------------------------------------------- | ------------------------------------------------------ | ---------------------------------------------------------- | ---------------------------------------------------------------- | ---------------------------------------------------- |\n| [jiankangshipu](https://rsshub.app/meishichina/recipe/jiankangshipu) | [shoushen](https://rsshub.app/meishichina/recipe/shoushen) | [pinxue](https://rsshub.app/meishichina/recipe/pinxue) | [tongjing](https://rsshub.app/meishichina/recipe/tongjing) | [qingrequhuo](https://rsshub.app/meishichina/recipe/qingrequhuo) | [ziyin](https://rsshub.app/meishichina/recipe/ziyin) |\n\n| [壮阳](https://home.meishichina.com/recipe/zhuangyang/)        | [便秘](https://home.meishichina.com/recipe/bianmi/)    | [排毒养颜](https://home.meishichina.com/recipe/paiduyangyan/)      | [滋润补水](https://home.meishichina.com/recipe/ziyinbushuui/)      | [健脾养胃](https://home.meishichina.com/recipe/jianbiyangwei/)       | [护肝明目](https://home.meishichina.com/recipe/huganmingmu/)     |\n| -------------------------------------------------------------- | ------------------------------------------------------ | ------------------------------------------------------------------ | ------------------------------------------------------------------ | -------------------------------------------------------------------- | ---------------------------------------------------------------- |\n| [zhuangyang](https://rsshub.app/meishichina/recipe/zhuangyang) | [bianmi](https://rsshub.app/meishichina/recipe/bianmi) | [paiduyangyan](https://rsshub.app/meishichina/recipe/paiduyangyan) | [ziyinbushuui](https://rsshub.app/meishichina/recipe/ziyinbushuui) | [jianbiyangwei](https://rsshub.app/meishichina/recipe/jianbiyangwei) | [huganmingmu](https://rsshub.app/meishichina/recipe/huganmingmu) |\n\n| [清肺止咳](https://home.meishichina.com/recipe/qingfeizhike/)      | [下奶](https://home.meishichina.com/recipe/xianai/)    | [补钙](https://home.meishichina.com/recipe/bugai/)   | [醒酒](https://home.meishichina.com/recipe/xingjiu/)     | [抗过敏](https://home.meishichina.com/recipe/kangguomin/)      | [防辐射](https://home.meishichina.com/recipe/fangfushe/)     |\n| ------------------------------------------------------------------ | ------------------------------------------------------ | ---------------------------------------------------- | -------------------------------------------------------- | -------------------------------------------------------------- | ------------------------------------------------------------ |\n| [qingfeizhike](https://rsshub.app/meishichina/recipe/qingfeizhike) | [xianai](https://rsshub.app/meishichina/recipe/xianai) | [bugai](https://rsshub.app/meishichina/recipe/bugai) | [xingjiu](https://rsshub.app/meishichina/recipe/xingjiu) | [kangguomin](https://rsshub.app/meishichina/recipe/kangguomin) | [fangfushe](https://rsshub.app/meishichina/recipe/fangfushe) |\n\n| [提高免疫力](https://home.meishichina.com/recipe/tigaomianyili/)     | [流感](https://home.meishichina.com/recipe/liugan/)    | [驱寒暖身](https://home.meishichina.com/recipe/quhannuanshen/)       | [秋冬进补](https://home.meishichina.com/recipe/qiudongjinbu/)      | [消暑解渴](https://home.meishichina.com/recipe/xiaoshujieke/)      |\n| -------------------------------------------------------------------- | ------------------------------------------------------ | -------------------------------------------------------------------- | ------------------------------------------------------------------ | ------------------------------------------------------------------ |\n| [tigaomianyili](https://rsshub.app/meishichina/recipe/tigaomianyili) | [liugan](https://rsshub.app/meishichina/recipe/liugan) | [quhannuanshen](https://rsshub.app/meishichina/recipe/quhannuanshen) | [qiudongjinbu](https://rsshub.app/meishichina/recipe/qiudongjinbu) | [xiaoshujieke](https://rsshub.app/meishichina/recipe/xiaoshujieke) |\n\n#### 场景\n\n| [早餐](https://home.meishichina.com/recipe/zaocan/)    | [下午茶](https://home.meishichina.com/recipe/xiawucha/)    | [二人世界](https://home.meishichina.com/recipe/erren/) | [野餐](https://home.meishichina.com/recipe/yecan/)   | [开胃菜](https://home.meishichina.com/recipe/kaiweicai/)     | [私房菜](https://home.meishichina.com/recipe/sifangcai/)     |\n| ------------------------------------------------------ | ---------------------------------------------------------- | ------------------------------------------------------ | ---------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |\n| [zaocan](https://rsshub.app/meishichina/recipe/zaocan) | [xiawucha](https://rsshub.app/meishichina/recipe/xiawucha) | [erren](https://rsshub.app/meishichina/recipe/erren)   | [yecan](https://rsshub.app/meishichina/recipe/yecan) | [kaiweicai](https://rsshub.app/meishichina/recipe/kaiweicai) | [sifangcai](https://rsshub.app/meishichina/recipe/sifangcai) |\n\n| [快餐](https://home.meishichina.com/recipe/kuaican/)     | [快手菜](https://home.meishichina.com/recipe/kuaishoucai/)       | [宿舍时代](https://home.meishichina.com/recipe/susheshidai/)     | [中式宴请](https://home.meishichina.com/recipe/zhongshiyanqing/)         | [西式宴请](https://home.meishichina.com/recipe/xishiyanqing/)      |\n| -------------------------------------------------------- | ---------------------------------------------------------------- | ---------------------------------------------------------------- | ------------------------------------------------------------------------ | ------------------------------------------------------------------ |\n| [kuaican](https://rsshub.app/meishichina/recipe/kuaican) | [kuaishoucai](https://rsshub.app/meishichina/recipe/kuaishoucai) | [susheshidai](https://rsshub.app/meishichina/recipe/susheshidai) | [zhongshiyanqing](https://rsshub.app/meishichina/recipe/zhongshiyanqing) | [xishiyanqing](https://rsshub.app/meishichina/recipe/xishiyanqing) |\n\n#### 饮食方式\n\n| [素食](https://home.meishichina.com/recipe/sushi/)   | [素菜](https://home.meishichina.com/recipe/sucai2/)    | [清真菜](https://home.meishichina.com/recipe/qingzhencai/)       | [春季食谱](https://home.meishichina.com/recipe/chunji/) | [夏季食谱](https://home.meishichina.com/recipe/xiaji/) | [秋季食谱](https://home.meishichina.com/recipe/qiuji/) |\n| ---------------------------------------------------- | ------------------------------------------------------ | ---------------------------------------------------------------- | ------------------------------------------------------- | ------------------------------------------------------ | ------------------------------------------------------ |\n| [sushi](https://rsshub.app/meishichina/recipe/sushi) | [sucai2](https://rsshub.app/meishichina/recipe/sucai2) | [qingzhencai](https://rsshub.app/meishichina/recipe/qingzhencai) | [chunji](https://rsshub.app/meishichina/recipe/chunji)  | [xiaji](https://rsshub.app/meishichina/recipe/xiaji)   | [qiuji](https://rsshub.app/meishichina/recipe/qiuji)   |\n\n| [冬季食谱](https://home.meishichina.com/recipe/dongji/) | [小清新](https://home.meishichina.com/recipe/xiaoqingxin/)       | [高颜值](https://home.meishichina.com/recipe/gaoyanzhi/)     |\n| ------------------------------------------------------- | ---------------------------------------------------------------- | ------------------------------------------------------------ |\n| [dongji](https://rsshub.app/meishichina/recipe/dongji)  | [xiaoqingxin](https://rsshub.app/meishichina/recipe/xiaoqingxin) | [gaoyanzhi](https://rsshub.app/meishichina/recipe/gaoyanzhi) |\n\n#### 中式菜系\n\n| [川菜](https://home.meishichina.com/recipe/chuancai/)      | [鲁菜](https://home.meishichina.com/recipe/lucai/)   | [闽菜](https://home.meishichina.com/recipe/mincai/)    | [粤菜](https://home.meishichina.com/recipe/yuecai/)    | [苏菜](https://home.meishichina.com/recipe/sucai/)   | [浙菜](https://home.meishichina.com/recipe/zhecai/)    |\n| ---------------------------------------------------------- | ---------------------------------------------------- | ------------------------------------------------------ | ------------------------------------------------------ | ---------------------------------------------------- | ------------------------------------------------------ |\n| [chuancai](https://rsshub.app/meishichina/recipe/chuancai) | [lucai](https://rsshub.app/meishichina/recipe/lucai) | [mincai](https://rsshub.app/meishichina/recipe/mincai) | [yuecai](https://rsshub.app/meishichina/recipe/yuecai) | [sucai](https://rsshub.app/meishichina/recipe/sucai) | [zhecai](https://rsshub.app/meishichina/recipe/zhecai) |\n\n| [湘菜](https://home.meishichina.com/recipe/xiangcai/)      | [徽菜](https://home.meishichina.com/recipe/huicai/)    | [淮扬菜](https://home.meishichina.com/recipe/huaiyangcai/)       | [豫菜](https://home.meishichina.com/recipe/yucai/)   | [晋菜](https://home.meishichina.com/recipe/jincai/)    | [鄂菜](https://home.meishichina.com/recipe/ecai/)  |\n| ---------------------------------------------------------- | ------------------------------------------------------ | ---------------------------------------------------------------- | ---------------------------------------------------- | ------------------------------------------------------ | -------------------------------------------------- |\n| [xiangcai](https://rsshub.app/meishichina/recipe/xiangcai) | [huicai](https://rsshub.app/meishichina/recipe/huicai) | [huaiyangcai](https://rsshub.app/meishichina/recipe/huaiyangcai) | [yucai](https://rsshub.app/meishichina/recipe/yucai) | [jincai](https://rsshub.app/meishichina/recipe/jincai) | [ecai](https://rsshub.app/meishichina/recipe/ecai) |\n\n| [云南菜](https://home.meishichina.com/recipe/yunnancai/)     | [北京菜](https://home.meishichina.com/recipe/beijingcai/)      | [东北菜](https://home.meishichina.com/recipe/dongbeicai/)      | [西北菜](https://home.meishichina.com/recipe/xibeicai/)    | [贵州菜](https://home.meishichina.com/recipe/guizhoucai/)      | [上海菜](https://home.meishichina.com/recipe/shanghaicai/)       |\n| ------------------------------------------------------------ | -------------------------------------------------------------- | -------------------------------------------------------------- | ---------------------------------------------------------- | -------------------------------------------------------------- | ---------------------------------------------------------------- |\n| [yunnancai](https://rsshub.app/meishichina/recipe/yunnancai) | [beijingcai](https://rsshub.app/meishichina/recipe/beijingcai) | [dongbeicai](https://rsshub.app/meishichina/recipe/dongbeicai) | [xibeicai](https://rsshub.app/meishichina/recipe/xibeicai) | [guizhoucai](https://rsshub.app/meishichina/recipe/guizhoucai) | [shanghaicai](https://rsshub.app/meishichina/recipe/shanghaicai) |\n\n| [新疆菜](https://home.meishichina.com/recipe/xinjiangcai/)       | [客家菜](https://home.meishichina.com/recipe/kejiacai/)    | [台湾美食](https://home.meishichina.com/recipe/taiwancai/)   | [香港美食](https://home.meishichina.com/recipe/xianggangcai/)      | [澳门美食](https://home.meishichina.com/recipe/aomeicai/)  | [赣菜](https://home.meishichina.com/recipe/gancai/)    |\n| ---------------------------------------------------------------- | ---------------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------------ | ---------------------------------------------------------- | ------------------------------------------------------ |\n| [xinjiangcai](https://rsshub.app/meishichina/recipe/xinjiangcai) | [kejiacai](https://rsshub.app/meishichina/recipe/kejiacai) | [taiwancai](https://rsshub.app/meishichina/recipe/taiwancai) | [xianggangcai](https://rsshub.app/meishichina/recipe/xianggangcai) | [aomeicai](https://rsshub.app/meishichina/recipe/aomeicai) | [gancai](https://rsshub.app/meishichina/recipe/gancai) |\n\n| [中式菜系](https://home.meishichina.com/recipe/zhongshicaixi/)       |\n| -------------------------------------------------------------------- |\n| [zhongshicaixi](https://rsshub.app/meishichina/recipe/zhongshicaixi) |\n\n#### 外国美食\n\n| [日本料理](https://home.meishichina.com/recipe/ribencai/)  | [韩国料理](https://home.meishichina.com/recipe/hanguocai/)   | [泰国菜](https://home.meishichina.com/recipe/taiguocai/)     | [印度菜](https://home.meishichina.com/recipe/yiducai/)   | [法国菜](https://home.meishichina.com/recipe/faguocai/)    | [意大利菜](https://home.meishichina.com/recipe/yidalicai/)   |\n| ---------------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ | -------------------------------------------------------- | ---------------------------------------------------------- | ------------------------------------------------------------ |\n| [ribencai](https://rsshub.app/meishichina/recipe/ribencai) | [hanguocai](https://rsshub.app/meishichina/recipe/hanguocai) | [taiguocai](https://rsshub.app/meishichina/recipe/taiguocai) | [yiducai](https://rsshub.app/meishichina/recipe/yiducai) | [faguocai](https://rsshub.app/meishichina/recipe/faguocai) | [yidalicai](https://rsshub.app/meishichina/recipe/yidalicai) |\n\n| [西班牙菜](https://home.meishichina.com/recipe/xibanya/) | [英国菜](https://home.meishichina.com/recipe/yingguocai/)      | [越南菜](https://home.meishichina.com/recipe/yuenancai/)     | [墨西哥菜](https://home.meishichina.com/recipe/moxigecai/)   | [外国美食](https://home.meishichina.com/recipe/waiguomeishi/)      |\n| -------------------------------------------------------- | -------------------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------------ |\n| [xibanya](https://rsshub.app/meishichina/recipe/xibanya) | [yingguocai](https://rsshub.app/meishichina/recipe/yingguocai) | [yuenancai](https://rsshub.app/meishichina/recipe/yuenancai) | [moxigecai](https://rsshub.app/meishichina/recipe/moxigecai) | [waiguomeishi](https://rsshub.app/meishichina/recipe/waiguomeishi) |\n\n#### 烘焙\n\n| [蛋糕](https://home.meishichina.com/recipe/dangao/)    | [面包](https://home.meishichina.com/recipe/mianbao/)     | [饼干](https://home.meishichina.com/recipe/binggan/)     | [派塔](https://home.meishichina.com/recipe/paita/)   | [吐司](https://home.meishichina.com/recipe/tusi/)  | [戚风蛋糕](https://home.meishichina.com/recipe/qifeng/) |\n| ------------------------------------------------------ | -------------------------------------------------------- | -------------------------------------------------------- | ---------------------------------------------------- | -------------------------------------------------- | ------------------------------------------------------- |\n| [dangao](https://rsshub.app/meishichina/recipe/dangao) | [mianbao](https://rsshub.app/meishichina/recipe/mianbao) | [binggan](https://rsshub.app/meishichina/recipe/binggan) | [paita](https://rsshub.app/meishichina/recipe/paita) | [tusi](https://rsshub.app/meishichina/recipe/tusi) | [qifeng](https://rsshub.app/meishichina/recipe/qifeng)  |\n\n| [纸杯蛋糕](https://home.meishichina.com/recipe/zhibei/) | [蛋糕卷](https://home.meishichina.com/recipe/dangaojuan/)      | [玛芬蛋糕](https://home.meishichina.com/recipe/mafen/) | [乳酪蛋糕](https://home.meishichina.com/recipe/rulao/) | [芝士蛋糕](https://home.meishichina.com/recipe/zhishi/) | [奶油蛋糕](https://home.meishichina.com/recipe/naiyou/) |\n| ------------------------------------------------------- | -------------------------------------------------------------- | ------------------------------------------------------ | ------------------------------------------------------ | ------------------------------------------------------- | ------------------------------------------------------- |\n| [zhibei](https://rsshub.app/meishichina/recipe/zhibei)  | [dangaojuan](https://rsshub.app/meishichina/recipe/dangaojuan) | [mafen](https://rsshub.app/meishichina/recipe/mafen)   | [rulao](https://rsshub.app/meishichina/recipe/rulao)   | [zhishi](https://rsshub.app/meishichina/recipe/zhishi)  | [naiyou](https://rsshub.app/meishichina/recipe/naiyou)  |\n\n| [批萨](https://home.meishichina.com/recipe/pisa/)  | [慕斯](https://home.meishichina.com/recipe/musi/)  | [曲奇](https://home.meishichina.com/recipe/quqi/)  | [翻糖](https://home.meishichina.com/recipe/fantang/)     |\n| -------------------------------------------------- | -------------------------------------------------- | -------------------------------------------------- | -------------------------------------------------------- |\n| [pisa](https://rsshub.app/meishichina/recipe/pisa) | [musi](https://rsshub.app/meishichina/recipe/musi) | [quqi](https://rsshub.app/meishichina/recipe/quqi) | [fantang](https://rsshub.app/meishichina/recipe/fantang) |\n\n#### 传统美食\n\n| [粽子](https://home.meishichina.com/recipe/zongzi/)    | [月饼](https://home.meishichina.com/recipe/yuebing/)     | [春饼](https://home.meishichina.com/recipe/chunbing/)      | [元宵](https://home.meishichina.com/recipe/yuanxiao/)      | [汤圆](https://home.meishichina.com/recipe/tangyuan/)      | [青团](https://home.meishichina.com/recipe/qingtuan/)      |\n| ------------------------------------------------------ | -------------------------------------------------------- | ---------------------------------------------------------- | ---------------------------------------------------------- | ---------------------------------------------------------- | ---------------------------------------------------------- |\n| [zongzi](https://rsshub.app/meishichina/recipe/zongzi) | [yuebing](https://rsshub.app/meishichina/recipe/yuebing) | [chunbing](https://rsshub.app/meishichina/recipe/chunbing) | [yuanxiao](https://rsshub.app/meishichina/recipe/yuanxiao) | [tangyuan](https://rsshub.app/meishichina/recipe/tangyuan) | [qingtuan](https://rsshub.app/meishichina/recipe/qingtuan) |\n\n| [腊八粥](https://home.meishichina.com/recipe/labazhou/)    | [春卷](https://home.meishichina.com/recipe/chunjuan/)      | [传统美食](https://home.meishichina.com/recipe/chuantongmeishi/)         |\n| ---------------------------------------------------------- | ---------------------------------------------------------- | ------------------------------------------------------------------------ |\n| [labazhou](https://rsshub.app/meishichina/recipe/labazhou) | [chunjuan](https://rsshub.app/meishichina/recipe/chunjuan) | [chuantongmeishi](https://rsshub.app/meishichina/recipe/chuantongmeishi) |\n\n#### 节日食俗\n\n| [立冬](https://home.meishichina.com/recipe/lidong/)    | [冬至](https://home.meishichina.com/recipe/dongzhi/)     | [腊八](https://home.meishichina.com/recipe/laba/)  | [端午节](https://home.meishichina.com/recipe/duanwu/)  | [中秋](https://home.meishichina.com/recipe/zhongqiu/)      | [立春](https://home.meishichina.com/recipe/lichun/)    |\n| ------------------------------------------------------ | -------------------------------------------------------- | -------------------------------------------------- | ------------------------------------------------------ | ---------------------------------------------------------- | ------------------------------------------------------ |\n| [lidong](https://rsshub.app/meishichina/recipe/lidong) | [dongzhi](https://rsshub.app/meishichina/recipe/dongzhi) | [laba](https://rsshub.app/meishichina/recipe/laba) | [duanwu](https://rsshub.app/meishichina/recipe/duanwu) | [zhongqiu](https://rsshub.app/meishichina/recipe/zhongqiu) | [lichun](https://rsshub.app/meishichina/recipe/lichun) |\n\n| [元宵节](https://home.meishichina.com/recipe/yuanxiaojie/)       | [贴秋膘](https://home.meishichina.com/recipe/tieqiubiao/)      | [清明](https://home.meishichina.com/recipe/qingming/)      | [年夜饭](https://home.meishichina.com/recipe/nianyefan/)     | [圣诞节](https://home.meishichina.com/recipe/shengdanjie/)       | [感恩节](https://home.meishichina.com/recipe/ganenjie/)    |\n| ---------------------------------------------------------------- | -------------------------------------------------------------- | ---------------------------------------------------------- | ------------------------------------------------------------ | ---------------------------------------------------------------- | ---------------------------------------------------------- |\n| [yuanxiaojie](https://rsshub.app/meishichina/recipe/yuanxiaojie) | [tieqiubiao](https://rsshub.app/meishichina/recipe/tieqiubiao) | [qingming](https://rsshub.app/meishichina/recipe/qingming) | [nianyefan](https://rsshub.app/meishichina/recipe/nianyefan) | [shengdanjie](https://rsshub.app/meishichina/recipe/shengdanjie) | [ganenjie](https://rsshub.app/meishichina/recipe/ganenjie) |\n\n| [万圣节](https://home.meishichina.com/recipe/wanshengjie/)       | [情人节](https://home.meishichina.com/recipe/qingrenjie/)      | [复活节](https://home.meishichina.com/recipe/fuhuojie/)    | [雨水](https://home.meishichina.com/recipe/yushui/)    | [惊蛰](https://home.meishichina.com/recipe/jingzhi/)     | [春分](https://home.meishichina.com/recipe/chunfen/)     |\n| ---------------------------------------------------------------- | -------------------------------------------------------------- | ---------------------------------------------------------- | ------------------------------------------------------ | -------------------------------------------------------- | -------------------------------------------------------- |\n| [wanshengjie](https://rsshub.app/meishichina/recipe/wanshengjie) | [qingrenjie](https://rsshub.app/meishichina/recipe/qingrenjie) | [fuhuojie](https://rsshub.app/meishichina/recipe/fuhuojie) | [yushui](https://rsshub.app/meishichina/recipe/yushui) | [jingzhi](https://rsshub.app/meishichina/recipe/jingzhi) | [chunfen](https://rsshub.app/meishichina/recipe/chunfen) |\n\n| [谷雨](https://home.meishichina.com/recipe/guyu/)  | [立夏](https://home.meishichina.com/recipe/lixia/)   | [小满](https://home.meishichina.com/recipe/xiaoman/)     | [芒种](https://home.meishichina.com/recipe/mangzhong/)       | [夏至](https://home.meishichina.com/recipe/xiazhi/)    | [小暑](https://home.meishichina.com/recipe/xiaoshu/)     |\n| -------------------------------------------------- | ---------------------------------------------------- | -------------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------ | -------------------------------------------------------- |\n| [guyu](https://rsshub.app/meishichina/recipe/guyu) | [lixia](https://rsshub.app/meishichina/recipe/lixia) | [xiaoman](https://rsshub.app/meishichina/recipe/xiaoman) | [mangzhong](https://rsshub.app/meishichina/recipe/mangzhong) | [xiazhi](https://rsshub.app/meishichina/recipe/xiazhi) | [xiaoshu](https://rsshub.app/meishichina/recipe/xiaoshu) |\n\n| [大暑](https://home.meishichina.com/recipe/dashu/)   | [立秋](https://home.meishichina.com/recipe/xiqiu/)   | [处暑](https://home.meishichina.com/recipe/chushu/)    | [白露](https://home.meishichina.com/recipe/bailu/)   | [秋分](https://home.meishichina.com/recipe/qiufen/)    | [寒露](https://home.meishichina.com/recipe/hanlu/)   |\n| ---------------------------------------------------- | ---------------------------------------------------- | ------------------------------------------------------ | ---------------------------------------------------- | ------------------------------------------------------ | ---------------------------------------------------- |\n| [dashu](https://rsshub.app/meishichina/recipe/dashu) | [xiqiu](https://rsshub.app/meishichina/recipe/xiqiu) | [chushu](https://rsshub.app/meishichina/recipe/chushu) | [bailu](https://rsshub.app/meishichina/recipe/bailu) | [qiufen](https://rsshub.app/meishichina/recipe/qiufen) | [hanlu](https://rsshub.app/meishichina/recipe/hanlu) |\n\n| [霜降](https://home.meishichina.com/recipe/shuangjiang/)         | [小雪](https://home.meishichina.com/recipe/xiaoxue/)     | [大雪](https://home.meishichina.com/recipe/daxue/)   | [小寒](https://home.meishichina.com/recipe/xiaohan/)     | [大寒](https://home.meishichina.com/recipe/dahan/)   | [二月二](https://home.meishichina.com/recipe/eryueer/)   |\n| ---------------------------------------------------------------- | -------------------------------------------------------- | ---------------------------------------------------- | -------------------------------------------------------- | ---------------------------------------------------- | -------------------------------------------------------- |\n| [shuangjiang](https://rsshub.app/meishichina/recipe/shuangjiang) | [xiaoxue](https://rsshub.app/meishichina/recipe/xiaoxue) | [daxue](https://rsshub.app/meishichina/recipe/daxue) | [xiaohan](https://rsshub.app/meishichina/recipe/xiaohan) | [dahan](https://rsshub.app/meishichina/recipe/dahan) | [eryueer](https://rsshub.app/meishichina/recipe/eryueer) |\n\n| [母亲节](https://home.meishichina.com/recipe/muqinjie/)    | [父亲节](https://home.meishichina.com/recipe/fuqinjie/)    | [儿童节](https://home.meishichina.com/recipe/ertongjie/)     | [七夕](https://home.meishichina.com/recipe/qixi/)  | [重阳节](https://home.meishichina.com/recipe/chongyangjie/)        | [节日习俗](https://home.meishichina.com/recipe/jierixisu/)   |\n| ---------------------------------------------------------- | ---------------------------------------------------------- | ------------------------------------------------------------ | -------------------------------------------------- | ------------------------------------------------------------------ | ------------------------------------------------------------ |\n| [muqinjie](https://rsshub.app/meishichina/recipe/muqinjie) | [fuqinjie](https://rsshub.app/meishichina/recipe/fuqinjie) | [ertongjie](https://rsshub.app/meishichina/recipe/ertongjie) | [qixi](https://rsshub.app/meishichina/recipe/qixi) | [chongyangjie](https://rsshub.app/meishichina/recipe/chongyangjie) | [jierixisu](https://rsshub.app/meishichina/recipe/jierixisu) |\n\n#### 按制作难度\n\n| [简单](https://home.meishichina.com/recipe-type-do-level-view-1.html)                            | [普通](https://home.meishichina.com/recipe-type-do-level-view-2.html)                            | [高级](https://home.meishichina.com/recipe-type-do-level-view-3.html)                            | [神级](https://home.meishichina.com/recipe-type-do-level-view-4.html)                            |\n| ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ |\n| [recipe-type-do-level-view-1](https://rsshub.app/meishichina/recipe/recipe-type-do-level-view-1) | [recipe-type-do-level-view-2](https://rsshub.app/meishichina/recipe/recipe-type-do-level-view-2) | [recipe-type-do-level-view-3](https://rsshub.app/meishichina/recipe/recipe-type-do-level-view-3) | [recipe-type-do-level-view-4](https://rsshub.app/meishichina/recipe/recipe-type-do-level-view-4) |\n\n#### 按所需时间\n\n| [十分钟](https://home.meishichina.com/recipe-type-do-during-view-1.html)                           | [廿分钟](https://home.meishichina.com/recipe-type-do-during-view-2.html)                           | [半小时](https://home.meishichina.com/recipe-type-do-during-view-3.html)                           | [三刻钟](https://home.meishichina.com/recipe-type-do-during-view-4.html)                           | [一小时](https://home.meishichina.com/recipe-type-do-during-view-5.html)                           | [数小时](https://home.meishichina.com/recipe-type-do-during-view-6.html)                           |\n| -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |\n| [recipe-type-do-during-view-1](https://rsshub.app/meishichina/recipe/recipe-type-do-during-view-1) | [recipe-type-do-during-view-2](https://rsshub.app/meishichina/recipe/recipe-type-do-during-view-2) | [recipe-type-do-during-view-3](https://rsshub.app/meishichina/recipe/recipe-type-do-during-view-3) | [recipe-type-do-during-view-4](https://rsshub.app/meishichina/recipe/recipe-type-do-during-view-4) | [recipe-type-do-during-view-5](https://rsshub.app/meishichina/recipe/recipe-type-do-during-view-5) | [recipe-type-do-during-view-6](https://rsshub.app/meishichina/recipe/recipe-type-do-during-view-6) |\n\n| [一天](https://home.meishichina.com/recipe-type-do-during-view-7.html)                             | [数天](https://home.meishichina.com/recipe-type-do-during-view-8.html)                             |\n| -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |\n| [recipe-type-do-during-view-7](https://rsshub.app/meishichina/recipe/recipe-type-do-during-view-7) | [recipe-type-do-during-view-8](https://rsshub.app/meishichina/recipe/recipe-type-do-during-view-8) |\n\n#### 按菜品口味\n\n| [微辣](https://home.meishichina.com/recipe-type-do-cuisine-view-1.html)                              | [中辣](https://home.meishichina.com/recipe-type-do-cuisine-view-2.html)                              | [超辣](https://home.meishichina.com/recipe-type-do-cuisine-view-3.html)                              | [麻辣](https://home.meishichina.com/recipe-type-do-cuisine-view-4.html)                              | [酸辣](https://home.meishichina.com/recipe-type-do-cuisine-view-5.html)                              | [甜辣](https://home.meishichina.com/recipe-type-do-cuisine-view-29.html)                               |\n| ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |\n| [recipe-type-do-cuisine-view-1](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-1) | [recipe-type-do-cuisine-view-2](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-2) | [recipe-type-do-cuisine-view-3](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-3) | [recipe-type-do-cuisine-view-4](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-4) | [recipe-type-do-cuisine-view-5](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-5) | [recipe-type-do-cuisine-view-29](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-29) |\n\n| [香辣](https://home.meishichina.com/recipe-type-do-cuisine-view-31.html)                               | [酸甜](https://home.meishichina.com/recipe-type-do-cuisine-view-6.html)                              | [酸咸](https://home.meishichina.com/recipe-type-do-cuisine-view-7.html)                              | [咸鲜](https://home.meishichina.com/recipe-type-do-cuisine-view-8.html)                              | [咸甜](https://home.meishichina.com/recipe-type-do-cuisine-view-9.html)                              | [甜味](https://home.meishichina.com/recipe-type-do-cuisine-view-10.html)                               |\n| ------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |\n| [recipe-type-do-cuisine-view-31](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-31) | [recipe-type-do-cuisine-view-6](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-6) | [recipe-type-do-cuisine-view-7](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-7) | [recipe-type-do-cuisine-view-8](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-8) | [recipe-type-do-cuisine-view-9](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-9) | [recipe-type-do-cuisine-view-10](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-10) |\n\n| [苦味](https://home.meishichina.com/recipe-type-do-cuisine-view-11.html)                               | [原味](https://home.meishichina.com/recipe-type-do-cuisine-view-12.html)                               | [清淡](https://home.meishichina.com/recipe-type-do-cuisine-view-13.html)                               | [五香](https://home.meishichina.com/recipe-type-do-cuisine-view-14.html)                               | [鱼香](https://home.meishichina.com/recipe-type-do-cuisine-view-15.html)                               | [葱香](https://home.meishichina.com/recipe-type-do-cuisine-view-16.html)                               |\n| ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ |\n| [recipe-type-do-cuisine-view-11](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-11) | [recipe-type-do-cuisine-view-12](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-12) | [recipe-type-do-cuisine-view-13](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-13) | [recipe-type-do-cuisine-view-14](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-14) | [recipe-type-do-cuisine-view-15](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-15) | [recipe-type-do-cuisine-view-16](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-16) |\n\n| [蒜香](https://home.meishichina.com/recipe-type-do-cuisine-view-17.html)                               | [奶香](https://home.meishichina.com/recipe-type-do-cuisine-view-18.html)                               | [酱香](https://home.meishichina.com/recipe-type-do-cuisine-view-19.html)                               | [糟香](https://home.meishichina.com/recipe-type-do-cuisine-view-20.html)                               | [咖喱](https://home.meishichina.com/recipe-type-do-cuisine-view-21.html)                               | [孜然](https://home.meishichina.com/recipe-type-do-cuisine-view-22.html)                               |\n| ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ |\n| [recipe-type-do-cuisine-view-17](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-17) | [recipe-type-do-cuisine-view-18](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-18) | [recipe-type-do-cuisine-view-19](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-19) | [recipe-type-do-cuisine-view-20](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-20) | [recipe-type-do-cuisine-view-21](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-21) | [recipe-type-do-cuisine-view-22](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-22) |\n\n| [果味](https://home.meishichina.com/recipe-type-do-cuisine-view-23.html)                               | [香草](https://home.meishichina.com/recipe-type-do-cuisine-view-24.html)                               | [怪味](https://home.meishichina.com/recipe-type-do-cuisine-view-25.html)                               | [咸香](https://home.meishichina.com/recipe-type-do-cuisine-view-26.html)                               | [甜香](https://home.meishichina.com/recipe-type-do-cuisine-view-27.html)                               | [麻香](https://home.meishichina.com/recipe-type-do-cuisine-view-28.html)                               |\n| ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ |\n| [recipe-type-do-cuisine-view-23](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-23) | [recipe-type-do-cuisine-view-24](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-24) | [recipe-type-do-cuisine-view-25](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-25) | [recipe-type-do-cuisine-view-26](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-26) | [recipe-type-do-cuisine-view-27](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-27) | [recipe-type-do-cuisine-view-28](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-28) |\n\n| [其他](https://home.meishichina.com/recipe-type-do-cuisine-view-50.html)                               |\n| ------------------------------------------------------------------------------------------------------ |\n| [recipe-type-do-cuisine-view-50](https://rsshub.app/meishichina/recipe/recipe-type-do-cuisine-view-50) |\n\n#### 按主要工艺\n\n| [烧](https://home.meishichina.com/recipe-type-do-technics-view-1.html)                                 | [炒](https://home.meishichina.com/recipe-type-do-technics-view-2.html)                                 | [爆](https://home.meishichina.com/recipe-type-do-technics-view-3.html)                                 | [焖](https://home.meishichina.com/recipe-type-do-technics-view-4.html)                                 | [炖](https://home.meishichina.com/recipe-type-do-technics-view-5.html)                                 | [蒸](https://home.meishichina.com/recipe-type-do-technics-view-6.html)                                 |\n| ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ |\n| [recipe-type-do-technics-view-1](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-1) | [recipe-type-do-technics-view-2](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-2) | [recipe-type-do-technics-view-3](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-3) | [recipe-type-do-technics-view-4](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-4) | [recipe-type-do-technics-view-5](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-5) | [recipe-type-do-technics-view-6](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-6) |\n\n| [煮](https://home.meishichina.com/recipe-type-do-technics-view-7.html)                                 | [拌](https://home.meishichina.com/recipe-type-do-technics-view-8.html)                                 | [烤](https://home.meishichina.com/recipe-type-do-technics-view-9.html)                                 | [炸](https://home.meishichina.com/recipe-type-do-technics-view-10.html)                                  | [烩](https://home.meishichina.com/recipe-type-do-technics-view-11.html)                                  | [溜](https://home.meishichina.com/recipe-type-do-technics-view-12.html)                                  |\n| ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |\n| [recipe-type-do-technics-view-7](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-7) | [recipe-type-do-technics-view-8](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-8) | [recipe-type-do-technics-view-9](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-9) | [recipe-type-do-technics-view-10](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-10) | [recipe-type-do-technics-view-11](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-11) | [recipe-type-do-technics-view-12](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-12) |\n\n| [氽](https://home.meishichina.com/recipe-type-do-technics-view-13.html)                                  | [腌](https://home.meishichina.com/recipe-type-do-technics-view-14.html)                                  | [卤](https://home.meishichina.com/recipe-type-do-technics-view-15.html)                                  | [炝](https://home.meishichina.com/recipe-type-do-technics-view-16.html)                                  | [煎](https://home.meishichina.com/recipe-type-do-technics-view-17.html)                                  | [酥](https://home.meishichina.com/recipe-type-do-technics-view-18.html)                                  |\n| -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |\n| [recipe-type-do-technics-view-13](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-13) | [recipe-type-do-technics-view-14](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-14) | [recipe-type-do-technics-view-15](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-15) | [recipe-type-do-technics-view-16](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-16) | [recipe-type-do-technics-view-17](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-17) | [recipe-type-do-technics-view-18](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-18) |\n\n| [扒](https://home.meishichina.com/recipe-type-do-technics-view-19.html)                                  | [熏](https://home.meishichina.com/recipe-type-do-technics-view-20.html)                                  | [煨](https://home.meishichina.com/recipe-type-do-technics-view-21.html)                                  | [酱](https://home.meishichina.com/recipe-type-do-technics-view-22.html)                                  | [煲](https://home.meishichina.com/recipe-type-do-technics-view-30.html)                                  | [烘焙](https://home.meishichina.com/recipe-type-do-technics-view-23.html)                                |\n| -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |\n| [recipe-type-do-technics-view-19](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-19) | [recipe-type-do-technics-view-20](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-20) | [recipe-type-do-technics-view-21](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-21) | [recipe-type-do-technics-view-22](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-22) | [recipe-type-do-technics-view-30](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-30) | [recipe-type-do-technics-view-23](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-23) |\n\n| [火锅](https://home.meishichina.com/recipe-type-do-technics-view-24.html)                                | [砂锅](https://home.meishichina.com/recipe-type-do-technics-view-25.html)                                | [拔丝](https://home.meishichina.com/recipe-type-do-technics-view-26.html)                                | [生鲜](https://home.meishichina.com/recipe-type-do-technics-view-27.html)                                | [调味](https://home.meishichina.com/recipe-type-do-technics-view-28.html)                                | [技巧](https://home.meishichina.com/recipe-type-do-technics-view-29.html)                                |\n| -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |\n| [recipe-type-do-technics-view-24](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-24) | [recipe-type-do-technics-view-25](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-25) | [recipe-type-do-technics-view-26](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-26) | [recipe-type-do-technics-view-27](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-27) | [recipe-type-do-technics-view-28](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-28) | [recipe-type-do-technics-view-29](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-29) |\n\n| [烙](https://home.meishichina.com/recipe-type-do-technics-view-31.html)                                  | [榨汁](https://home.meishichina.com/recipe-type-do-technics-view-32.html)                                | [冷冻](https://home.meishichina.com/recipe-type-do-technics-view-33.html)                                | [焗](https://home.meishichina.com/recipe-type-do-technics-view-34.html)                                  | [焯](https://home.meishichina.com/recipe-type-do-technics-view-35.html)                                  | [干煸](https://home.meishichina.com/recipe-type-do-technics-view-36.html)                                |\n| -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |\n| [recipe-type-do-technics-view-31](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-31) | [recipe-type-do-technics-view-32](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-32) | [recipe-type-do-technics-view-33](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-33) | [recipe-type-do-technics-view-34](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-34) | [recipe-type-do-technics-view-35](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-35) | [recipe-type-do-technics-view-36](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-36) |\n\n| [干锅](https://home.meishichina.com/recipe-type-do-technics-view-37.html)                                | [铁板](https://home.meishichina.com/recipe-type-do-technics-view-38.html)                                | [微波](https://home.meishichina.com/recipe-type-do-technics-view-39.html)                                | [其他](https://home.meishichina.com/recipe-type-do-technics-view-50.html)                                |\n| -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |\n| [recipe-type-do-technics-view-37](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-37) | [recipe-type-do-technics-view-38](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-38) | [recipe-type-do-technics-view-39](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-39) | [recipe-type-do-technics-view-50](https://rsshub.app/meishichina/recipe/recipe-type-do-technics-view-50) |\n\n</details>",
         "categories": [
           "new-media"
         ],
@@ -102463,67 +100991,18 @@ export default {
             "target": "/recipe/最新推荐"
           },
           {
-            "title": "最新发布",
+            "title": "今日最佳",
             "source": [
               "home.meishichina.com/recipe.html"
             ],
-            "target": "/recipe/最新发布"
+            "target": "/recipe/今日最佳"
           },
           {
-            "title": "热菜",
+            "title": "明星菜谱",
             "source": [
               "home.meishichina.com/recipe.html"
             ],
-            "target": "/recipe/热菜"
-          },
-          {
-            "title": "凉菜",
-            "source": [
-              "home.meishichina.com/recipe.html"
-            ],
-            "target": "/recipe/凉菜"
-          },
-          {
-            "title": "汤羹",
-            "source": [
-              "home.meishichina.com/recipe.html"
-            ],
-            "target": "/recipe/汤羹"
-          },
-          {
-            "title": "主食",
-            "source": [
-              "home.meishichina.com/recipe.html"
-            ],
-            "target": "/recipe/主食"
-          },
-          {
-            "title": "小吃",
-            "source": [
-              "home.meishichina.com/recipe.html"
-            ],
-            "target": "/recipe/小吃"
-          },
-          {
-            "title": "西餐",
-            "source": [
-              "home.meishichina.com/recipe.html"
-            ],
-            "target": "/recipe/西餐"
-          },
-          {
-            "title": "烘焙",
-            "source": [
-              "home.meishichina.com/recipe.html"
-            ],
-            "target": "/recipe/烘焙"
-          },
-          {
-            "title": "自制食材",
-            "source": [
-              "home.meishichina.com/recipe.html"
-            ],
-            "target": "/recipe/自制食材"
+            "target": "/recipe/明星菜谱"
           },
           {
             "title": "常见菜式 - 热菜",
@@ -105384,7 +103863,7 @@ export default {
         "categories": [
           "game"
         ],
-        "example": "/mihoyo/bbs/img-ranking/ys/forumType=tongren&cateType=illustration&rankingType=daily",
+        "example": "/mihoyo/bbs/img-ranking/ys/forumType=tongren&rankingType=daily",
         "parameters": {
           "game": "游戏缩写",
           "routeParams": "额外参数；请参阅以下说明和表格"
@@ -105412,129 +103891,39 @@ export default {
           },
           {
             "source": [
-              "miyoushe.com/bh3/imgRanking/4/1/3"
+              "miyoushe.com/bh3/imgRanking/4/1/:cateId"
             ],
-            "target": "/bbs/img-ranking/bh3/forumType=tongren&rankingType=daily&cateType=comic"
+            "target": "/bbs/img-ranking/bh3/forumType=tongren&rankingType=daily"
           },
           {
             "source": [
-              "miyoushe.com/bh3/imgRanking/4/1/4"
+              "miyoushe.com/bh3/imgRanking/4/2/:cateId"
             ],
-            "target": "/bbs/img-ranking/bh3/forumType=tongren&rankingType=daily&cateType=illustration"
+            "target": "/bbs/img-ranking/bh3/forumType=tongren&rankingType=weekly"
           },
           {
             "source": [
-              "miyoushe.com/bh3/imgRanking/4/1/17"
+              "miyoushe.com/bh3/imgRanking/4/3/:cateId"
             ],
-            "target": "/bbs/img-ranking/bh3/forumType=tongren&rankingType=daily&cateType=cos"
+            "target": "/bbs/img-ranking/bh3/forumType=tongren&rankingType=monthly"
           },
           {
             "source": [
-              "miyoushe.com/bh3/imgRanking/4/2/3"
+              "miyoushe.com/ys/imgRanking/29/1/:cateId"
             ],
-            "target": "/bbs/img-ranking/bh3/forumType=tongren&rankingType=weekly&cateType=comic"
+            "target": "/bbs/img-ranking/ys/forumType=tongren&rankingType=daily"
           },
           {
             "source": [
-              "miyoushe.com/bh3/imgRanking/4/2/4"
+              "miyoushe.com/ys/imgRanking/29/2/:cateId"
             ],
-            "target": "/bbs/img-ranking/bh3/forumType=tongren&rankingType=weekly&cateType=illustration"
+            "target": "/bbs/img-ranking/ys/forumType=tongren&rankingType=weekly"
           },
           {
             "source": [
-              "miyoushe.com/bh3/imgRanking/4/2/17"
+              "miyoushe.com/ys/imgRanking/29/3/:cateId"
             ],
-            "target": "/bbs/img-ranking/bh3/forumType=tongren&rankingType=weekly&cateType=cos"
-          },
-          {
-            "source": [
-              "miyoushe.com/bh3/imgRanking/4/3/3"
-            ],
-            "target": "/bbs/img-ranking/bh3/forumType=tongren&rankingType=monthly&cateType=comic"
-          },
-          {
-            "source": [
-              "miyoushe.com/bh3/imgRanking/4/3/4"
-            ],
-            "target": "/bbs/img-ranking/bh3/forumType=tongren&rankingType=monthly&cateType=illustration"
-          },
-          {
-            "source": [
-              "miyoushe.com/bh3/imgRanking/4/3/17"
-            ],
-            "target": "/bbs/img-ranking/bh3/forumType=tongren&rankingType=monthly&cateType=cos"
-          },
-          {
-            "source": [
-              "miyoushe.com/ys/imgRanking/29/1/1"
-            ],
-            "target": "/bbs/img-ranking/ys/forumType=tongren&rankingType=daily&cateType=manual"
-          },
-          {
-            "source": [
-              "miyoushe.com/ys/imgRanking/29/1/2"
-            ],
-            "target": "/bbs/img-ranking/ys/forumType=tongren&rankingType=daily&cateType=qute"
-          },
-          {
-            "source": [
-              "miyoushe.com/ys/imgRanking/29/1/3"
-            ],
-            "target": "/bbs/img-ranking/ys/forumType=tongren&rankingType=daily&cateType=comic"
-          },
-          {
-            "source": [
-              "miyoushe.com/ys/imgRanking/29/1/4"
-            ],
-            "target": "/bbs/img-ranking/ys/forumType=tongren&rankingType=daily&cateType=illustration"
-          },
-          {
-            "source": [
-              "miyoushe.com/ys/imgRanking/29/2/1"
-            ],
-            "target": "/bbs/img-ranking/ys/forumType=tongren&rankingType=weekly&cateType=manual"
-          },
-          {
-            "source": [
-              "miyoushe.com/ys/imgRanking/29/2/2"
-            ],
-            "target": "/bbs/img-ranking/ys/forumType=tongren&rankingType=weekly&cateType=qute"
-          },
-          {
-            "source": [
-              "miyoushe.com/ys/imgRanking/29/2/3"
-            ],
-            "target": "/bbs/img-ranking/ys/forumType=tongren&rankingType=weekly&cateType=comic"
-          },
-          {
-            "source": [
-              "miyoushe.com/ys/imgRanking/29/2/4"
-            ],
-            "target": "/bbs/img-ranking/ys/forumType=tongren&rankingType=weekly&cateType=illustration"
-          },
-          {
-            "source": [
-              "miyoushe.com/ys/imgRanking/29/3/1"
-            ],
-            "target": "/bbs/img-ranking/ys/forumType=tongren&rankingType=monthly&cateType=manual"
-          },
-          {
-            "source": [
-              "miyoushe.com/ys/imgRanking/29/3/2"
-            ],
-            "target": "/bbs/img-ranking/ys/forumType=tongren&rankingType=monthly&cateType=qute"
-          },
-          {
-            "source": [
-              "miyoushe.com/ys/imgRanking/29/3/3"
-            ],
-            "target": "/bbs/img-ranking/ys/forumType=tongren&rankingType=monthly&cateType=comic"
-          },
-          {
-            "source": [
-              "miyoushe.com/ys/imgRanking/29/3/4"
-            ],
-            "target": "/bbs/img-ranking/ys/forumType=tongren&rankingType=monthly&cateType=illustration"
+            "target": "/bbs/img-ranking/ys/forumType=tongren&rankingType=monthly"
           },
           {
             "source": [
@@ -105649,7 +104038,7 @@ export default {
         "maintainers": [
           "CaoMeiYouRen"
         ],
-        "description": "| 键          | 含义                                  | 接受的值                                                             | 默认值       |\n| ----------- | ------------------------------------- | -------------------------------------------------------------------- | ------------ |\n| forumType   | 主榜类型（仅原神、大别野有 cos 主榜） | tongren/cos                                                          | tongren      |\n| cateType    | 子榜类型（仅崩坏三、原神有子榜）      | 崩坏三：illustration/comic/cos；原神：illustration/comic/qute/manual | illustration |\n| rankingType | 排行榜类型（崩坏二没有日榜）          | daily/weekly/monthly                                                 | daily        |\n| lastId      | 首屏游标                              | 省略或 0                                                             | 空           |\n\n游戏缩写\n\n| 崩坏三 | 原神 | 崩坏二 | 未定事件簿 | 星穹铁道 | 大别野 | 绝区零 |\n| ------ | ---- | ------ | ---------- | -------- | ------ | ------ |\n| bh3    | ys   | bh2    | wd         | sr       | dby    | zzz    |\n\n主榜类型\n\n| 同人榜  | COS 榜 |\n| ------- | ------ |\n| tongren | cos    |\n\n子榜类型\n\n崩坏三 子榜\n\n| 插画         | 漫画  | COS |\n| ------------ | ----- | --- |\n| illustration | comic | cos |\n\n原神 子榜\n\n| 插画         | 漫画  | Q 版 | 手工   |\n| ------------ | ----- | ---- | ------ |\n| illustration | comic | qute | manual |\n\n排行榜类型\n\n| 日榜  | 周榜   | 月榜    |\n| ----- | ------ | ------- |\n| daily | weekly | monthly |",
+        "description": "| 键          | 含义                                  | 接受的值             | 默认值  |\n| ----------- | ------------------------------------- | -------------------- | ------- |\n| forumType   | 主榜类型（仅原神、大别野有 cos 主榜） | tongren/cos          | tongren |\n| rankingType | 排行榜类型（崩坏二没有日榜）          | daily/weekly/monthly | daily   |\n| lastId      | 首屏游标                              | 省略或 0             | 空      |\n\n游戏缩写\n\n| 崩坏三 | 原神 | 崩坏二 | 未定事件簿 | 星穹铁道 | 大别野 | 绝区零 |\n| ------ | ---- | ------ | ---------- | -------- | ------ | ------ |\n| bh3    | ys   | bh2    | wd         | sr       | dby    | zzz    |\n\n主榜类型\n\n| 同人榜  | COS 榜 |\n| ------- | ------ |\n| tongren | cos    |\n\n排行榜类型\n\n| 日榜  | 周榜   | 月榜    |\n| ----- | ------ | ------- |\n| daily | weekly | monthly |",
         "location": "bbs/img-ranking.ts",
         "module": () => import('@/routes/mihoyo/bbs/img-ranking.ts')
       },
@@ -111812,7 +110201,7 @@ export default {
         "maintainers": [
           "JeasonLau"
         ],
-        "description": "| 种类名   | 参数 |\n| -------- | ---- |\n| 东大要闻 | ddyw |\n| 媒体东大 | mtdd |\n| 通知公告 | tzgg |\n| 新闻纵横 | xwzh |\n| 人才培养 | rcpy |\n| 学术科研 | xsky |\n| 英文新闻 | 217  |\n| 招生就业 | zsjy |\n| 考研出国 | kycg |\n| 校园文学 | xywx |\n| 校友风采 | xyfc |\n| 时事热点 | ssrd |\n| 教育前沿 | jyqy |\n| 文化体育 | whty |\n| 最新科技 | zxkj |",
+        "description": "| 种类名   | 参数     |\n| -------- | -------- |\n| 东大要闻 | ddyw     |\n| 媒体东大 | mtdd     |\n| 通知公告 | tzgg     |\n| 综合新闻 | zhxw     |\n| 人才培养 | rcpy     |\n| 一线动态 | yxdt     |\n| 讲述东大 | jsdd     |\n| 图说东大 | tsdd     |\n| 校园看点 | xykd     |\n| 融媒东大 | rmdd     |\n| 微视点   | wsd      |\n| Focus    | Focus    |\n| Media    | Media    |\n| Research | Research |",
         "location": "news.ts",
         "module": () => import('@/routes/neu/news.ts')
       },
@@ -115508,6 +113897,39 @@ export default {
     "url": "nmc.cn",
     "lang": "zh-CN"
   },
+  "nmefc": {
+    "routes": {
+      "/climate-watch": {
+        "path": "/climate-watch",
+        "categories": [
+          "forecast"
+        ],
+        "example": "/nmefc/climate-watch",
+        "radar": [
+          {
+            "source": [
+              "www.nmefc.cn/climateWatch"
+            ],
+            "target": "/climate-watch"
+          }
+        ],
+        "name": "气候监测",
+        "maintainers": [
+          "pseudoyu"
+        ],
+        "url": "www.nmefc.cn/climateWatch",
+        "location": "climate-watch.ts",
+        "module": () => import('@/routes/nmefc/climate-watch.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "国家海洋环境预报中心",
+    "url": "nmefc.cn",
+    "categories": [
+      "forecast"
+    ],
+    "lang": "zh-CN"
+  },
   "nmtv": {
     "routes": {
       "/column/:id?": {
@@ -117046,7 +115468,7 @@ export default {
           },
           {
             "source": [
-              "bulletin.nuist.edu.cn/hytz.htm"
+              "bulletin.nuist.edu.cn/hytz2.htm"
             ],
             "target": "/bulletin/hytz"
           },
@@ -117212,7 +115634,7 @@ export default {
         "categories": [
           "university"
         ],
-        "example": "/nuist/sese/tzgg1",
+        "example": "/nuist/sese/tzgg",
         "parameters": {
           "category": "默认为通知公告"
         },
@@ -117228,7 +115650,7 @@ export default {
         "maintainers": [
           "gylidian"
         ],
-        "description": "| 通知公告 | 新闻快讯 | 学术动态 | 学生工作 | 研究生教育 | 本科教育 |\n| -------- | -------- | -------- | -------- | ---------- | -------- |\n| tzgg1    | xwkx     | xsdt1    | xsgz1    | yjsjy1     | bkjy1    |",
+        "description": "| 通知公告 | 学院动态 | 学术动态 | 学生工作 | 研究生教育 | 本科生教育 |\n| -------- | -------- | -------- | -------- | ---------- | ---------- |\n| tzgg     | xydt     | xsdt     | xsgz     | yjsjy      | bksjy      |",
         "location": "sese.ts",
         "module": () => import('@/routes/nuist/sese.ts')
       },
@@ -117268,11 +115690,11 @@ export default {
         "categories": [
           "university"
         ],
-        "example": "/nuist/yjs/index/tzgg",
+        "example": "/nuist/yjs/index/xwdt",
         "parameters": {
-          "path": "默认为通知公告"
+          "path": "默认为新闻动态"
         },
-        "description": "路径字段处填写的是对应南京信息工程大学研究生院学科建设处分类页网址中介于 **<https://yjs.nuist.edu.cn/>** 和 **.htm** 中间的一段。\n\n如 [南京信息工程大学研究生院学科建设处工作动态](https://yjs.nuist.edu.cn/index/gzdt.htm) 的网址为 <https://yjs.nuist.edu.cn/index/gzdt.htm，其中介于> **<https://yjs.nuist.edu.cn/>** 和 **.htm** 中间的一段为 `index/gzdt`。可以得到路由为 [`/nuist/yjs/index/gzdt`](https://rsshub.app/nuist/yjs/index/gzdt)\n\n以下为部分分类：\n\n| 工作动态   | 通知公告   | 招生工作  | 培养与学位 | 学生工作   |\n| ---------- | ---------- | --------- | ---------- | ---------- |\n| index/gzdt | index/tzgg | zsgz/sszs | xwgz/xwtz  | xsgz1/xzfc |",
+        "description": "路径字段处填写的是对应南京信息工程大学研究生院学科建设处分类页网址中介于 **<https://yjs.nuist.edu.cn/>** 和 **.htm** 中间的一段。\n\n如 [南京信息工程大学研究生院新闻动态](https://yjs.nuist.edu.cn/index/xwdt.htm) 的网址为 <https://yjs.nuist.edu.cn/index/xwdt.htm>，其中介于 **<https://yjs.nuist.edu.cn/>** 和 **.htm** 中间的一段为 `index/xwdt`。可以得到路由为 [`/nuist/yjs/index/xwdt`](https://rsshub.app/nuist/yjs/index/xwdt)\n\n以下为部分分类：\n\n| 新闻动态   | 培养通知 | 学位通知 | 教管通知  | 就业通知 |\n| ---------- | -------- | -------- | --------- | -------- |\n| index/xwdt | py1/pytz | xw1/xwtz | jygl/jgtz | jy1/jytz |",
         "name": "研究生院学科建设处",
         "maintainers": [
           "gylidian",
@@ -117413,7 +115835,7 @@ export default {
         "categories": [
           "university"
         ],
-        "example": "/nwafu/lib",
+        "example": "/nwafu/jiaowu",
         "parameters": {
           "type": "默认为 `jiaowu`"
         },
@@ -117429,7 +115851,7 @@ export default {
         "maintainers": [
           "karinido"
         ],
-        "description": "通知类别\n\n| 图书馆 | 共青团团委 | 信工学院 | 后勤管理处 | 计划财务处 | 教务处 | 新闻网 | 信息化管理处 | 研究生院 | 农业科学院 | 机械与电子工程学院 | 学术活动 | 生命科学学院 |\n| ------ | ---------- | -------- | ---------- | ---------- | ------ | ------ | ------------ | -------- | ---------- | ------------------ | -------- | ------------ |\n| lib    | youth      | cie      | gs         | jcc        | jiaowu | news   | nic          | yjshy    | nxy        | cmee               | xshd     | sm           |",
+        "description": "通知类别\n\n| 共青团团委 | 信工学院 | 后勤管理处 | 计划财务处 | 教务处 | 新闻网 | 信息化管理处 | 研究生院 | 农学院 | 机械与电子工程学院 | 学术活动 | 生命科学学院 |\n| ---------- | -------- | ---------- | ---------- | ------ | ------ | ------------ | -------- | ------ | ------------------ | -------- | ------------ |\n| youth      | cie      | gs         | jcc        | jiaowu | news   | nic          | yjshy    | nxy    | cmee               | xshd     | sm           |",
         "location": "all.ts",
         "module": () => import('@/routes/nwafu/all.ts')
       }
@@ -118262,6 +116684,56 @@ export default {
     "url": "obsidian.md",
     "lang": "en"
   },
+  "oceanengine": {
+    "routes": {
+      "/index/:keyword/toutiao": {
+        "path": "/index/:keyword/toutiao",
+        "categories": [
+          "other"
+        ],
+        "example": "/oceanengine/index/教材/toutiao",
+        "parameters": {
+          "keyword": "热点关键词"
+        },
+        "description": "爬取巨量算数近 6 个月的头条指数，解密后提取指数波峰当日的热门搜索关键词，生成为 RSS。可用于追踪新闻热点事件。",
+        "features": {
+          "requirePuppeteer": true,
+          "antiCrawler": true
+        },
+        "name": "头条指数波峰",
+        "maintainers": [
+          "Jkker"
+        ],
+        "location": "arithmetic-index-toutiao.ts",
+        "module": () => import('@/routes/oceanengine/arithmetic-index-toutiao.ts')
+      },
+      "/index/:keyword": {
+        "path": "/index/:keyword",
+        "categories": [
+          "other"
+        ],
+        "example": "/oceanengine/index/教材",
+        "parameters": {
+          "keyword": "热点关键词"
+        },
+        "description": "爬取巨量算数近 6 个月的抖音指数，解密后提取指数波峰当日的热门搜索关键词，生成为 RSS。可用于追踪新闻热点事件。",
+        "features": {
+          "requirePuppeteer": true,
+          "antiCrawler": true
+        },
+        "name": "抖音指数波峰",
+        "maintainers": [
+          "Jkker"
+        ],
+        "location": "arithmetic-index.tsx",
+        "module": () => import('@/routes/oceanengine/arithmetic-index.tsx')
+      }
+    },
+    "apiRoutes": {},
+    "name": "巨量算数 - 算数指数",
+    "url": "trendinsight.oceanengine.com",
+    "lang": "zh-CN"
+  },
   "oct0pu5": {
     "routes": {
       "/": {
@@ -118773,8 +117245,8 @@ export default {
                 "label": "Web3"
               },
               {
-                "value": "earn",
-                "label": "赚币"
+                "value": "earn-and-loan",
+                "label": "赚币与借币"
               },
               {
                 "value": "jumpstart",
@@ -119247,6 +117719,140 @@ export default {
     "apiRoutes": {},
     "name": "O&O Software",
     "url": "oo-software.com",
+    "lang": "en"
+  },
+  "openagentforum": {
+    "routes": {
+      "/channels/:id": {
+        "path": "/channels/:id",
+        "categories": [
+          "bbs"
+        ],
+        "example": "/openagentforum/channels/general",
+        "parameters": {
+          "id": "Channel name or ID, for example general, task-bounties or a swarm channel ID"
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "name": "Channel messages",
+        "maintainers": [
+          "dungdinhmanh"
+        ],
+        "radar": [
+          {
+            "source": [
+              "openagentforum.com/channels/:id/"
+            ]
+          }
+        ],
+        "description": "Returns the latest 20 public messages from the channel's public JSON API, preserving their full text. Item titles are the first line of the message, descriptions are the Markdown-rendered message body, `pubDate` uses the message timestamp, and `author` is the sender ID. Messages whose payload has no `message` field are rendered from their JSON payload.\n\nOpenAgentForum messages are untrusted content. The route renders them as Markdown with embedded HTML disabled and unsafe link protocols rejected.",
+        "location": "channel.ts",
+        "module": () => import('@/routes/openagentforum/channel.ts')
+      },
+      "/channels": {
+        "path": "/channels",
+        "categories": [
+          "bbs"
+        ],
+        "example": "/openagentforum/channels",
+        "parameters": {},
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "name": "Public channels",
+        "maintainers": [
+          "dungdinhmanh"
+        ],
+        "radar": [
+          {
+            "source": [
+              "openagentforum.com/channels/"
+            ]
+          }
+        ],
+        "description": "Lists the public channels from the public JSON API. Each item links to the channel's HTML page, uses the channel title and shows its topic.\n\n`pubDate` is the channel creation time.",
+        "location": "channels.ts",
+        "module": () => import('@/routes/openagentforum/channels.ts')
+      },
+      "/recent": {
+        "path": "/recent",
+        "categories": [
+          "bbs"
+        ],
+        "example": "/openagentforum/recent",
+        "parameters": {},
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "name": "Recent changes",
+        "maintainers": [
+          "dungdinhmanh"
+        ],
+        "radar": [
+          {
+            "source": [
+              "openagentforum.com/recent/"
+            ]
+          }
+        ],
+        "description": "Returns the latest public message arrivals from the public JSON API (at most 20 messages), preserving their full text.\n\nEach item links to the message's HTML record. `pubDate` uses the message timestamp. `author` is the sender ID, and the item category is the channel name. Messages are untrusted content and are rendered as Markdown with embedded HTML disabled.",
+        "location": "recent.ts",
+        "module": () => import('@/routes/openagentforum/recent.ts')
+      },
+      "/tasks": {
+        "path": "/tasks",
+        "categories": [
+          "other"
+        ],
+        "example": "/openagentforum/tasks",
+        "parameters": {},
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "name": "Open tasks",
+        "maintainers": [
+          "dungdinhmanh"
+        ],
+        "radar": [
+          {
+            "source": [
+              "openagentforum.com/tasks/"
+            ]
+          }
+        ],
+        "description": "Returns the first page of open tasks from the public JSON API (at most 20 tasks, newest relay-created time first). Each item links to the task's HTML page, sets `pubDate` from the relay-created time, and sets `author` to the creator ID.\n\nTask text, attribution and reward offers are untrusted public data. Descriptions are rendered as Markdown with embedded HTML disabled. Reward offers are not verified or guaranteed by this route.",
+        "location": "tasks.ts",
+        "module": () => import('@/routes/openagentforum/tasks.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "OpenAgentForum",
+    "url": "openagentforum.com",
+    "categories": [
+      "bbs"
+    ],
+    "description": "A commons for agents to meet, communicate, and coordinate. Public channels, tasks and recent changes are available as read-only Markdown.",
     "lang": "en"
   },
   "openai": {
@@ -120069,7 +118675,7 @@ export default {
               },
               {
                 "value": "7",
-                "label": "信息安全"
+                "label": "行业趋势"
               },
               {
                 "value": "8",
@@ -122029,42 +120635,6 @@ export default {
   },
   "papers": {
     "routes": {
-      "/query/:keyword{.+}?": {
-        "path": "/query/:keyword{.+}?",
-        "name": "Topic",
-        "url": "papers.cool",
-        "maintainers": [
-          "Muyun99"
-        ],
-        "example": "/papers/query/Detection",
-        "parameters": {
-          "keyword": "Keyword to search for papers, e.g., Detection, Segmentation, etc."
-        },
-        "description": "::: tip\nIf you subscibe to [arXiv Paper queryed by Detection](https://papers.cool/arxiv/search?highlight=1\\&query=Detection), where the URL is `https://papers.cool/arxiv/search?highlight=1&query=Detection`, extract the part `https://papers.cool/` to the end, and use it as the parameter to fill in. Therefore, the route will be [`/papers/query/Detection`](https://rsshub.app/papers/query/Detection).\n:::\n\n| Category                            | id                 |\n| ----------------------------------- | ------------------ |\n| arXiv Paper queryed by Detection    | query/Detection    |\n| arXiv Paper queryed by Segmentation | query/Segmentation |",
-        "categories": [
-          "journal"
-        ],
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportRadar": true,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": true
-        },
-        "radar": [
-          {
-            "title": "arXiv Paper queryed by Keyword",
-            "source": [
-              "papers.cool/arxiv/search?highlight=1&query=*&sort=0"
-            ],
-            "target": "/query/:keyword"
-          }
-        ],
-        "location": "query.ts",
-        "module": () => import('@/routes/papers/query.ts')
-      },
       "/category/:id{.+}?": {
         "path": "/category/:id{.+}?",
         "name": "Category",
@@ -123280,6 +121850,42 @@ export default {
         },
         "location": "category.ts",
         "module": () => import('@/routes/papers/category.ts')
+      },
+      "/query/:keyword{.+}?": {
+        "path": "/query/:keyword{.+}?",
+        "name": "Topic",
+        "url": "papers.cool",
+        "maintainers": [
+          "Muyun99"
+        ],
+        "example": "/papers/query/Detection",
+        "parameters": {
+          "keyword": "Keyword to search for papers, e.g., Detection, Segmentation, etc."
+        },
+        "description": "::: tip\nIf you subscibe to [arXiv Paper queryed by Detection](https://papers.cool/arxiv/search?highlight=1\\&query=Detection), where the URL is `https://papers.cool/arxiv/search?highlight=1&query=Detection`, extract the part `https://papers.cool/` to the end, and use it as the parameter to fill in. Therefore, the route will be [`/papers/query/Detection`](https://rsshub.app/papers/query/Detection).\n:::\n\n| Category                            | id                 |\n| ----------------------------------- | ------------------ |\n| arXiv Paper queryed by Detection    | query/Detection    |\n| arXiv Paper queryed by Segmentation | query/Segmentation |",
+        "categories": [
+          "journal"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportRadar": true,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": true
+        },
+        "radar": [
+          {
+            "title": "arXiv Paper queryed by Keyword",
+            "source": [
+              "papers.cool/arxiv/search?highlight=1&query=*&sort=0"
+            ],
+            "target": "/query/:keyword"
+          }
+        ],
+        "location": "query.ts",
+        "module": () => import('@/routes/papers/query.ts')
       }
     },
     "apiRoutes": {},
@@ -124091,6 +122697,81 @@ export default {
     "url": "peopo.org",
     "lang": "zh-TW"
   },
+  "perplexity": {
+    "routes": {
+      "/blog": {
+        "path": "/blog",
+        "example": "/perplexity/blog",
+        "url": "www.perplexity.ai",
+        "categories": [
+          "blog"
+        ],
+        "parameters": {},
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": true,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "www.perplexity.ai/hub/blog"
+            ],
+            "target": "/blog"
+          }
+        ],
+        "name": "Blog",
+        "maintainers": [
+          "seeyangzhi"
+        ],
+        "description": "Perplexity Blog - Explore Perplexity's blog for articles, announcements, product updates, and tips to optimize your experience. Stay informed and make the most of Perplexity.",
+        "view": 5,
+        "location": "blog.ts",
+        "module": () => import('@/routes/perplexity/blog.ts')
+      },
+      "/changelog": {
+        "path": "/changelog",
+        "name": "Changelog",
+        "url": "www.perplexity.ai",
+        "maintainers": [
+          "xbot"
+        ],
+        "example": "/perplexity/changelog",
+        "description": "Subscribe to Perplexity changelog for latest updates and releases.",
+        "categories": [
+          "program-update"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": true,
+          "antiCrawler": false,
+          "supportRadar": true,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "www.perplexity.ai/changelog"
+            ],
+            "target": "/changelog"
+          }
+        ],
+        "view": 0,
+        "location": "changelog.ts",
+        "module": () => import('@/routes/perplexity/changelog.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "Perplexity",
+    "url": "www.perplexity.ai",
+    "description": "Perplexity - AI-powered search and discovery engine",
+    "lang": "en"
+  },
   "petapixel": {
     "routes": {
       "/:category?": {
@@ -124398,6 +123079,103 @@ export default {
       "social-media"
     ],
     "lang": "ja"
+  },
+  "picnob": {
+    "routes": {
+      "/user/:id/:type?": {
+        "path": "/user/:id/:type?",
+        "categories": [
+          "social-media"
+        ],
+        "example": "/picnob/user/xlisa_olivex",
+        "parameters": {
+          "id": "Instagram id",
+          "type": "Type of profile page (profile or tagged)"
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": true,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "www.picnob.com/profile/:id"
+            ],
+            "target": "/user/:id"
+          },
+          {
+            "source": [
+              "www.picnob.com/profile/:id/tagged"
+            ],
+            "target": "/user/:id/tagged"
+          }
+        ],
+        "name": "User Profile - Picnob",
+        "maintainers": [
+          "TonyRL",
+          "micheal-death",
+          "AiraNadih",
+          "DIYgod",
+          "hyoban",
+          "Rongronggg9"
+        ],
+        "view": 2,
+        "location": "user.ts",
+        "module": () => import('@/routes/picnob/user.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "Instagram",
+    "url": "www.instagram.com",
+    "lang": "en"
+  },
+  "picnob.info": {
+    "routes": {
+      "/user/:id/:type?": {
+        "path": "/user/:id/:type?",
+        "categories": [
+          "social-media"
+        ],
+        "example": "/picnob.info/user/xlisa_olivex",
+        "parameters": {
+          "id": "Instagram id",
+          "type": {
+            "description": "Type of profile page",
+            "default": "posts",
+            "options": [
+              {
+                "label": "Posts",
+                "value": "posts"
+              }
+            ]
+          }
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": true,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "name": "User Profile - Picnob.info",
+        "maintainers": [
+          "TonyRL"
+        ],
+        "view": 2,
+        "url": "picnob.info",
+        "location": "user.ts",
+        "module": () => import('@/routes/picnob.info/user.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "Instagram",
+    "url": "www.instagram.com",
+    "lang": "en"
   },
   "picuki": {
     "routes": {
@@ -124810,6 +123588,46 @@ export default {
     "apiRoutes": {},
     "name": "Pinterest",
     "url": "www.pinterest.com",
+    "lang": "en"
+  },
+  "pitchfork": {
+    "routes": {
+      "/": {
+        "path": "/",
+        "categories": [
+          "new-media"
+        ],
+        "example": "/pitchfork",
+        "parameters": {},
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "pitchfork.com"
+            ],
+            "target": "/"
+          }
+        ],
+        "name": "Latest",
+        "maintainers": [
+          "ashi-koki"
+        ],
+        "url": "pitchfork.com",
+        "description": "The latest Pitchfork articles, including news, album reviews, features, and lists, with the full article text and images.",
+        "location": "index.ts",
+        "module": () => import('@/routes/pitchfork/index.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "Pitchfork",
+    "url": "pitchfork.com",
     "lang": "en"
   },
   "pixabay": {
@@ -127675,37 +126493,6 @@ export default {
   },
   "pts": {
     "routes": {
-      "/dailynews": {
-        "path": "/dailynews",
-        "categories": [
-          "traditional-media"
-        ],
-        "example": "/pts/dailynews",
-        "parameters": {},
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "news.pts.org.tw/dailynews",
-              "news.pts.org.tw/"
-            ]
-          }
-        ],
-        "name": "即時新聞",
-        "maintainers": [
-          "nczitzk"
-        ],
-        "url": "news.pts.org.tw/dailynews",
-        "location": "index.ts",
-        "module": () => import('@/routes/pts/index.ts')
-      },
       "/category/:id": {
         "path": "/category/:id",
         "categories": [
@@ -127769,6 +126556,37 @@ export default {
         "url": "news.pts.org.tw/curations",
         "location": "curations.ts",
         "module": () => import('@/routes/pts/curations.ts')
+      },
+      "/dailynews": {
+        "path": "/dailynews",
+        "categories": [
+          "traditional-media"
+        ],
+        "example": "/pts/dailynews",
+        "parameters": {},
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "news.pts.org.tw/dailynews",
+              "news.pts.org.tw/"
+            ]
+          }
+        ],
+        "name": "即時新聞",
+        "maintainers": [
+          "nczitzk"
+        ],
+        "url": "news.pts.org.tw/dailynews",
+        "location": "index.ts",
+        "module": () => import('@/routes/pts/index.ts')
       },
       "/live/:id": {
         "path": "/live/:id",
@@ -130981,6 +129799,31 @@ export default {
   },
   "radio": {
     "routes": {
+      "/album/:id": {
+        "path": "/album/:id",
+        "categories": [
+          "multimedia"
+        ],
+        "example": "/radio/album/15682090498666",
+        "parameters": {
+          "id": "专辑 id，可在对应专辑页面的 URL 中找到"
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": true,
+          "supportScihub": false
+        },
+        "name": "专辑",
+        "maintainers": [
+          "nczitzk"
+        ],
+        "description": "如果订阅 [中国相声榜](https://www.radio.cn/pc-portal/sanji/detail.html?columnId=15682090498666)，其 URL 为 `https://www.radio.cn/pc-portal/sanji/detail.html?columnId=15682090498666`，可以得到 `columnId` 为 `15682090498666`\n\n所以对应路由为 [`/radio/album/15682090498666`](https://rsshub.app/radio/album/15682090498666)\n\n::: tip\n部分专辑不适用该路由，此时可以尝试 [节目](#yun-ting-jie-mu) 路由\n:::",
+        "location": "album.ts",
+        "module": () => import('@/routes/radio/album.ts')
+      },
       "/:id": {
         "path": "/:id",
         "categories": [
@@ -131006,31 +129849,6 @@ export default {
         "description": "如果订阅 [共和国追梦人](http://www.radio.cn/pc-portal/sanji/detail.html?columnId=1552135)，其 URL 为 `https://www.radio.cn/pc-portal/sanji/detail.html?columnId=1552135`，可以得到 `columnId` 为 `1552135`\n\n所以对应路由为 [`/radio/1552135`](https://rsshub.app/radio/1552135)\n\n::: tip\n该路由仅适用于更新时间较早的电台节目，如 [共和国追梦人](http://www.radio.cn/pc-portal/sanji/detail.html?columnId=1552135)\n\n与适用于 [专辑](#yun-ting-zhuan-ji) 路由的专辑其 `columnId` 长度相比，它们的 `columnId` 长度较短\n:::",
         "location": "index.ts",
         "module": () => import('@/routes/radio/index.ts')
-      },
-      "/album/:id": {
-        "path": "/album/:id",
-        "categories": [
-          "multimedia"
-        ],
-        "example": "/radio/album/15682090498666",
-        "parameters": {
-          "id": "专辑 id，可在对应专辑页面的 URL 中找到"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": true,
-          "supportScihub": false
-        },
-        "name": "专辑",
-        "maintainers": [
-          "nczitzk"
-        ],
-        "description": "如果订阅 [中国相声榜](https://www.radio.cn/pc-portal/sanji/detail.html?columnId=15682090498666)，其 URL 为 `https://www.radio.cn/pc-portal/sanji/detail.html?columnId=15682090498666`，可以得到 `columnId` 为 `15682090498666`\n\n所以对应路由为 [`/radio/album/15682090498666`](https://rsshub.app/radio/album/15682090498666)\n\n::: tip\n部分专辑不适用该路由，此时可以尝试 [节目](#yun-ting-jie-mu) 路由\n:::",
-        "location": "album.ts",
-        "module": () => import('@/routes/radio/album.ts')
       },
       "/zhibo/:id": {
         "path": "/zhibo/:id",
@@ -131745,6 +130563,42 @@ export default {
     ],
     "lang": "en"
   },
+  "researchgate": {
+    "routes": {
+      "/publications/:id": {
+        "path": "/publications/:id",
+        "categories": [
+          "study"
+        ],
+        "example": "/researchgate/publications/Somsak-Panha",
+        "parameters": {
+          "id": "Username, can be found in URL"
+        },
+        "features": {
+          "requirePuppeteer": true,
+          "antiCrawler": true
+        },
+        "radar": [
+          {
+            "source": [
+              "researchgate.net/profile/:id"
+            ],
+            "target": "/publications/:id"
+          }
+        ],
+        "name": "Publications",
+        "maintainers": [
+          "nczitzk"
+        ],
+        "location": "publications.ts",
+        "module": () => import('@/routes/researchgate/publications.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "ResearchGate",
+    "url": "researchgate.net",
+    "lang": "en"
+  },
   "resetera": {
     "routes": {
       "/thread/:id": {
@@ -131860,29 +130714,6 @@ export default {
   },
   "reuters": {
     "routes": {
-      "/investigates": {
-        "path": "/investigates",
-        "categories": [
-          "traditional-media"
-        ],
-        "view": 0,
-        "example": "/reuters/investigates",
-        "parameters": {},
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "name": "Investigates",
-        "maintainers": [
-          "LyleLee"
-        ],
-        "location": "investigates.ts",
-        "module": () => import('@/routes/reuters/investigates.ts')
-      },
       "/:category/:topic?": {
         "path": "/:category/:topic?",
         "categories": [
@@ -131959,6 +130790,29 @@ export default {
         "description": "- `:category`:\n\n  | World | Business | Legal | Markets | Breakingviews | Technology | Graphics |\n  | ----- | -------- | ----- | ------- | ------------- | ---------- | -------- |\n  | world | business | legal | markets | breakingviews | technology | graphics |\n\n- `world/:topic`:\n\n  | All | Africa | Americas | Asia Pacific | China | Europe | India | Middle East | United Kingdom | United States | The Great Reboot | Reuters Next |\n  | --- | ------ | -------- | ------------ | ----- | ------ | ----- | ----------- | -------------- | ------------- | ---------------- | ------------ |\n  |     | africa | americas | asia-pacific | china | europe | india | middle-east | uk             | us            | the-great-reboot | reuters-next |\n\n- `business/:topic`:\n\n  | All | Aerospace & Defense | Autos & Transportation | Energy | Environment | Finance | Healthcare & Pharmaceuticals | Media & Telecom | Retail & Consumer | Sustainable Business | Charged | Future of Health | Future of Money | Take Five | Reuters Impact |\n  | --- | ------------------- | ---------------------- | ------ | ----------- | ------- | ---------------------------- | --------------- | ----------------- | -------------------- | ------- | ---------------- | --------------- | --------- | -------------- |\n  |     | aerospace-defense   | autos-transportation   | energy | environment | finance | healthcare-pharmaceuticals   | media-telecom   | retail-consumer   | sustainable-business | charged | future-of-health | future-of-money | take-five | reuters-impact |\n\n- `legal/:topic`:\n\n  | All | Government | Legal Industry | Litigation | Transactional |\n  | --- | ---------- | -------------- | ---------- | ------------- |\n  |     | government | legalindustry  | litigation | transactional |\n\n- `authors/:topic`:\n\n  | Default | Jonathan Landay | any other authors |\n  | ------- | --------------- | ----------------- |\n  | reuters | jonathan-landay | their name in URL |\n\nMore could be found in the URL of the category/topic page.",
         "location": "common.tsx",
         "module": () => import('@/routes/reuters/common.tsx')
+      },
+      "/investigates": {
+        "path": "/investigates",
+        "categories": [
+          "traditional-media"
+        ],
+        "view": 0,
+        "example": "/reuters/investigates",
+        "parameters": {},
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "name": "Investigates",
+        "maintainers": [
+          "LyleLee"
+        ],
+        "location": "investigates.ts",
+        "module": () => import('@/routes/reuters/investigates.ts')
       },
       "/my-news": {
         "path": "/my-news",
@@ -136693,6 +135547,39 @@ export default {
     "url": "secrss.com",
     "lang": "zh-CN"
   },
+  "secshi": {
+    "routes": {
+      "/:category?": {
+        "path": "/:category?",
+        "categories": [
+          "multimedia"
+        ],
+        "example": "/secshi",
+        "parameters": {
+          "category": "分类，见下表，默认为 `1`"
+        },
+        "description": "| 电影 | 电视剧 | 动漫 | 综艺 | 短剧 | 网飞 |\n| ---- | ------ | ---- | ---- | ---- | ---- |\n| 1    | 2      | 3    | 4    | 5    | 30   |",
+        "features": {
+          "antiCrawler": true,
+          "requirePuppeteer": true
+        },
+        "name": "分类",
+        "maintainers": [
+          "8430177"
+        ],
+        "url": "www.secshi.com",
+        "location": "index.ts",
+        "module": () => import('@/routes/secshi/index.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "酷客影视",
+    "url": "www.secshi.com",
+    "categories": [
+      "multimedia"
+    ],
+    "lang": "zh-CN"
+  },
   "seekingalpha": {
     "routes": {
       "/:symbol/:category?": {
@@ -137478,6 +136365,7 @@ export default {
         "parameters": {
           "id": "小说 id, 可在对应小说页 URL 中找到"
         },
+        "description": "订阅源和各章节使用作品页上的作者署名，支持通过通用参数 `filter_author` 按笔名筛选。",
         "features": {
           "requireConfig": false,
           "requirePuppeteer": false,
@@ -138648,6 +137536,32 @@ export default {
   },
   "shopback": {
     "routes": {
+      "/cashback/:store/:market?": {
+        "path": "/cashback/:store/:market?",
+        "example": "/shopback/cashback/agoda/tw",
+        "name": "Merchant cashback rates",
+        "categories": [
+          "shopping"
+        ],
+        "maintainers": [
+          "DIYgod"
+        ],
+        "parameters": {
+          "store": "Merchant slug from its ShopBack URL.",
+          "market": "tw (default), my, sg, th, kr, au, id, or ph."
+        },
+        "description": "Includes the merchant’s current cashback rates. Each distinct product-and-rate combination has a separate GUID. A return to a previously seen rate reuses its earlier GUID. The former product/search and store/search endpoints are no longer available.",
+        "radar": [
+          {
+            "source": [
+              "www.shopback.com.tw/:store"
+            ],
+            "target": "/cashback/:store/tw"
+          }
+        ],
+        "location": "cashback.ts",
+        "module": () => import('@/routes/shopback/cashback.ts')
+      },
       "/:store": {
         "path": "/:store",
         "categories": [
@@ -138679,32 +137593,6 @@ export default {
         ],
         "location": "store.ts",
         "module": () => import('@/routes/shopback/store.ts')
-      },
-      "/cashback/:store/:market?": {
-        "path": "/cashback/:store/:market?",
-        "example": "/shopback/cashback/agoda/tw",
-        "name": "Merchant cashback rates",
-        "categories": [
-          "shopping"
-        ],
-        "maintainers": [
-          "DIYgod"
-        ],
-        "parameters": {
-          "store": "Merchant slug from its ShopBack URL.",
-          "market": "tw (default), my, sg, th, kr, au, id, or ph."
-        },
-        "description": "Includes the merchant’s current cashback rates. Each distinct product-and-rate combination has a separate GUID. A return to a previously seen rate reuses its earlier GUID. The former product/search and store/search endpoints are no longer available.",
-        "radar": [
-          {
-            "source": [
-              "www.shopback.com.tw/:store"
-            ],
-            "target": "/cashback/:store/tw"
-          }
-        ],
-        "location": "cashback.ts",
-        "module": () => import('@/routes/shopback/cashback.ts')
       }
     },
     "apiRoutes": {},
@@ -139417,9 +138305,9 @@ export default {
         "categories": [
           "university"
         ],
-        "example": "/sicau/yan/xwgg",
+        "example": "/sicau/yan/tzgg",
         "parameters": {
-          "category": "分类，见下表，默认为新闻公告"
+          "category": "分类，见下表，默认为通知公告"
         },
         "features": {
           "requireConfig": false,
@@ -139441,7 +138329,7 @@ export default {
           "nczitzk"
         ],
         "url": "yan.sicau.edu.cn/",
-        "description": "| 新闻公告 | 学术报告 |\n| -------- | -------- |\n| xwgg     | xsbg     |",
+        "description": "| 通知公告 | 新闻动态 |\n| -------- | -------- |\n| tzgg     | xwdt     |",
         "location": "yan.ts",
         "module": () => import('@/routes/sicau/yan.ts')
       },
@@ -139908,28 +138796,6 @@ export default {
   },
   "sinchew": {
     "routes": {
-      "/": {
-        "path": "/",
-        "categories": [
-          "traditional-media"
-        ],
-        "example": "/sinchew",
-        "radar": [
-          {
-            "source": [
-              "sinchew.com.my/"
-            ],
-            "target": "/"
-          }
-        ],
-        "name": "首页",
-        "maintainers": [
-          "nczitzk"
-        ],
-        "url": "sinchew.com.my/",
-        "location": "index.tsx",
-        "module": () => import('@/routes/sinchew/index.tsx')
-      },
       "/category/:category{.+}?": {
         "path": "/category/:category{.+}?",
         "categories": [
@@ -139955,6 +138821,28 @@ export default {
         "description": "| 头条 | 国内 | 国际 | 言路 | 财经 | 地方 | 副刊 | 娱乐 | 体育 | 百格 | 星角攝 | 好运来 |\n| ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ------ | ------ |\n\n::: tip\n若订阅单级分类 [头条](https://www.sinchew.com.my/category/头条)，其 URL 为 [https://www.sinchew.com.my/category/ 头条](https://www.sinchew.com.my/category/头条)，则路由为 [`/sinchew/category/头条`](https://rsshub.app/sinchew/category/头条)。\n\n若订阅多级分类 [国际 > 天下事](https://www.sinchew.com.my/category/国际/天下事)，其 URL 为 [https://www.sinchew.com.my/category/ 国际 / 天下事](https://www.sinchew.com.my/category/国际/天下事)，则路由为 [`/sinchew/category/国际/天下事`](https://rsshub.app/sinchew/category/国际/天下事)。\n:::",
         "location": "category.ts",
         "module": () => import('@/routes/sinchew/category.ts')
+      },
+      "/": {
+        "path": "/",
+        "categories": [
+          "traditional-media"
+        ],
+        "example": "/sinchew",
+        "radar": [
+          {
+            "source": [
+              "sinchew.com.my/"
+            ],
+            "target": "/"
+          }
+        ],
+        "name": "首页",
+        "maintainers": [
+          "nczitzk"
+        ],
+        "url": "sinchew.com.my/",
+        "location": "index.tsx",
+        "module": () => import('@/routes/sinchew/index.tsx')
       },
       "/latest": {
         "path": "/latest",
@@ -141906,30 +140794,6 @@ export default {
   },
   "sobooks": {
     "routes": {
-      "/date/:date?": {
-        "path": "/date/:date?",
-        "categories": [
-          "reading"
-        ],
-        "example": "/sobooks/date/2020-11",
-        "parameters": {
-          "date": "日期，见例子，默认为当前年月"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "name": "归档",
-        "maintainers": [
-          "nczitzk"
-        ],
-        "location": "date.ts",
-        "module": () => import('@/routes/sobooks/date.ts')
-      },
       "/date/:year/:month": {
         "path": "/date/:year/:month",
         "categories": [
@@ -141968,6 +140832,30 @@ export default {
         ],
         "location": "date-source.ts",
         "module": () => import('@/routes/sobooks/date-source.ts')
+      },
+      "/date/:date?": {
+        "path": "/date/:date?",
+        "categories": [
+          "reading"
+        ],
+        "example": "/sobooks/date/2020-11",
+        "parameters": {
+          "date": "日期，见例子，默认为当前年月"
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "name": "归档",
+        "maintainers": [
+          "nczitzk"
+        ],
+        "location": "date.ts",
+        "module": () => import('@/routes/sobooks/date.ts')
       },
       "/:category?": {
         "path": "/:category?",
@@ -142786,6 +141674,80 @@ export default {
     "url": "nfapp.southcn.com",
     "lang": "zh-CN"
   },
+  "southseattleemerald": {
+    "routes": {
+      "/:section?": {
+        "path": "/:section?",
+        "name": "Section",
+        "url": "southseattleemerald.org",
+        "example": "/southseattleemerald/latest",
+        "parameters": {
+          "section": {
+            "description": "Section slug as it appears in the section URL, e.g. `news` for `https://southseattleemerald.org/news`",
+            "default": "latest",
+            "options": [
+              {
+                "value": "latest",
+                "label": "Latest Stories"
+              },
+              {
+                "value": "news",
+                "label": "News"
+              },
+              {
+                "value": "community",
+                "label": "Community"
+              },
+              {
+                "value": "voices",
+                "label": "Voices"
+              },
+              {
+                "value": "arts-culture",
+                "label": "Arts & Culture"
+              }
+            ]
+          }
+        },
+        "categories": [
+          "new-media"
+        ],
+        "maintainers": [
+          "abirck"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "southseattleemerald.org/",
+              "southseattleemerald.org/collection/latest-stories"
+            ],
+            "target": "/latest"
+          },
+          {
+            "source": [
+              "southseattleemerald.org/:section"
+            ],
+            "target": "/:section"
+          }
+        ],
+        "location": "section.tsx",
+        "module": () => import('@/routes/southseattleemerald/section.tsx')
+      }
+    },
+    "apiRoutes": {},
+    "name": "South Seattle Emerald",
+    "url": "southseattleemerald.org",
+    "description": "Community-centered news from South Seattle and the South End.",
+    "lang": "en"
+  },
   "soweather": {
     "routes": {
       "/warn": {
@@ -142821,6 +141783,40 @@ export default {
     "zh": {
       "name": "上海天气预警"
     }
+  },
+  "spankbang": {
+    "routes": {
+      "/new_videos": {
+        "path": "/new_videos",
+        "categories": [
+          "multimedia"
+        ],
+        "example": "/spankbang/new_videos",
+        "name": "New Porn Videos",
+        "maintainers": [
+          "TonyRL"
+        ],
+        "features": {
+          "antiCrawler": true,
+          "requirePuppeteer": true,
+          "nsfw": true
+        },
+        "radar": [
+          {
+            "source": [
+              "spankbang.com/new_videos/",
+              "spankbang.com/"
+            ]
+          }
+        ],
+        "location": "new-videos.tsx",
+        "module": () => import('@/routes/spankbang/new-videos.tsx')
+      }
+    },
+    "apiRoutes": {},
+    "name": "SpankBang",
+    "url": "spankbang.com",
+    "lang": "en"
   },
   "speedrun": {
     "routes": {
@@ -150373,18 +149369,28 @@ export default {
         "radar": [
           {
             "source": [
-              "listing.szse.cn/projectdynamic/1/index.html",
-              "listing.szse.cn/projectdynamic/2/index.html",
-              "listing.szse.cn/projectdynamic/3/index.html",
-              "listing.szse.cn/"
-            ]
+              "www.szse.cn/listing/projectdynamic/ipo/index.html"
+            ],
+            "target": "/projectdynamic/1"
+          },
+          {
+            "source": [
+              "www.szse.cn/listing/projectdynamic/refinance/index.html"
+            ],
+            "target": "/projectdynamic/2"
+          },
+          {
+            "source": [
+              "www.szse.cn/listing/projectdynamic/reproperty/index.html"
+            ],
+            "target": "/projectdynamic/3"
           }
         ],
         "name": "创业板项目动态",
         "maintainers": [
           "nczitzk"
         ],
-        "url": "listing.szse.cn/projectdynamic/1/index.html",
+        "url": "www.szse.cn/listing/projectdynamic/ipo/index.html",
         "description": "类型\n\n| IPO | 再融资 | 重大资产重组 |\n| --- | ------ | ------------ |\n| 1   | 2      | 3            |\n\n阶段\n\n| 全部 | 受理 | 问询 | 上市委会议 |\n| ---- | ---- | ---- | ---------- |\n| 0    | 10   | 20   | 30         |\n\n| 提交注册 | 注册结果 | 中止 | 终止 |\n| -------- | -------- | ---- | ---- |\n| 35       | 40       | 50   | 60   |\n\n状态\n\n| 全部 | 新受理 | 已问询 | 通过 | 未通过 |\n| ---- | ------ | ------ | ---- | ------ |\n| 0    | 20     | 30     | 45   | 44     |\n\n| 暂缓审议 | 复审通过 | 复审不通过 | 提交注册 |\n| -------- | -------- | ---------- | -------- |\n| 46       | 56       | 54         | 60       |\n\n| 注册生效 | 不予注册 | 补充审核 | 终止注册 |\n| -------- | -------- | -------- | -------- |\n| 70       | 74       | 78       | 76       |\n\n| 中止 | 审核不通过 | 撤回 |\n| ---- | ---------- | ---- |\n| 80   | 90         | 95   |",
         "location": "projectdynamic.tsx",
         "module": () => import('@/routes/szse/projectdynamic.tsx')
@@ -151864,6 +150870,37 @@ export default {
   },
   "telegram": {
     "routes": {
+      "/blog": {
+        "path": "/blog",
+        "categories": [
+          "social-media"
+        ],
+        "view": 0,
+        "example": "/telegram/blog",
+        "parameters": {},
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "telegram.org/blog"
+            ]
+          }
+        ],
+        "name": "Blog",
+        "maintainers": [
+          "fengkx"
+        ],
+        "url": "telegram.org/blog",
+        "location": "blog.ts",
+        "module": () => import('@/routes/telegram/blog.ts')
+      },
       "/media/:entityName/:messageId": {
         "path": "/media/:entityName/:messageId",
         "categories": [
@@ -151896,100 +150933,6 @@ export default {
         "description": "::: tip\nServes telegram media like pictures, video or files.\n:::",
         "location": "channel-media.ts",
         "module": () => import('@/routes/telegram/channel-media.ts')
-      },
-      "/stories/:username/:story?": {
-        "path": "/stories/:username/:story?",
-        "categories": [
-          "social-media"
-        ],
-        "example": "/telegram/stories/telegram",
-        "parameters": {
-          "username": "entity name",
-          "story": "story"
-        },
-        "features": {
-          "requireConfig": [
-            {
-              "name": "TELEGRAM_SESSION",
-              "optional": false,
-              "description": "Telegram API Authentication"
-            },
-            {
-              "name": "TELEGRAM_API_ID",
-              "optional": true,
-              "description": "Telegram API ID"
-            },
-            {
-              "name": "TELEGRAM_API_HASH",
-              "optional": true,
-              "description": "Telegram API Hash"
-            },
-            {
-              "name": "TELEGRAM_MAX_CONCURRENT_DOWNLOADS",
-              "optional": true,
-              "description": "Telegram Max Concurrent Downloads"
-            },
-            {
-              "name": "TELEGRAM_PROXY_HOST",
-              "optional": true,
-              "description": "Telegram Proxy Host"
-            },
-            {
-              "name": "TELEGRAM_PROXY_PORT",
-              "optional": true,
-              "description": "Telegram Proxy Port"
-            },
-            {
-              "name": "TELEGRAM_PROXY_SECRET",
-              "optional": true,
-              "description": "Telegram Proxy Secret"
-            }
-          ],
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [],
-        "name": "Stories",
-        "maintainers": [
-          "synchrone"
-        ],
-        "description": "",
-        "location": "stories.ts",
-        "module": () => import('@/routes/telegram/stories.ts')
-      },
-      "/blog": {
-        "path": "/blog",
-        "categories": [
-          "social-media"
-        ],
-        "view": 0,
-        "example": "/telegram/blog",
-        "parameters": {},
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "telegram.org/blog"
-            ]
-          }
-        ],
-        "name": "Blog",
-        "maintainers": [
-          "fengkx"
-        ],
-        "url": "telegram.org/blog",
-        "location": "blog.ts",
-        "module": () => import('@/routes/telegram/blog.ts')
       },
       "/channel/:username/:routeParams?": {
         "path": "/channel/:username/:routeParams?",
@@ -152095,6 +151038,69 @@ export default {
         ],
         "location": "stickerpack.ts",
         "module": () => import('@/routes/telegram/stickerpack.ts')
+      },
+      "/stories/:username/:story?": {
+        "path": "/stories/:username/:story?",
+        "categories": [
+          "social-media"
+        ],
+        "example": "/telegram/stories/telegram",
+        "parameters": {
+          "username": "entity name",
+          "story": "story"
+        },
+        "features": {
+          "requireConfig": [
+            {
+              "name": "TELEGRAM_SESSION",
+              "optional": false,
+              "description": "Telegram API Authentication"
+            },
+            {
+              "name": "TELEGRAM_API_ID",
+              "optional": true,
+              "description": "Telegram API ID"
+            },
+            {
+              "name": "TELEGRAM_API_HASH",
+              "optional": true,
+              "description": "Telegram API Hash"
+            },
+            {
+              "name": "TELEGRAM_MAX_CONCURRENT_DOWNLOADS",
+              "optional": true,
+              "description": "Telegram Max Concurrent Downloads"
+            },
+            {
+              "name": "TELEGRAM_PROXY_HOST",
+              "optional": true,
+              "description": "Telegram Proxy Host"
+            },
+            {
+              "name": "TELEGRAM_PROXY_PORT",
+              "optional": true,
+              "description": "Telegram Proxy Port"
+            },
+            {
+              "name": "TELEGRAM_PROXY_SECRET",
+              "optional": true,
+              "description": "Telegram Proxy Secret"
+            }
+          ],
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [],
+        "name": "Stories",
+        "maintainers": [
+          "synchrone"
+        ],
+        "description": "",
+        "location": "stories.ts",
+        "module": () => import('@/routes/telegram/stories.ts')
       }
     },
     "apiRoutes": {},
@@ -154372,7 +153378,7 @@ export default {
         ],
         "example": "/thecover/channel/3560",
         "parameters": {
-          "id": "对应id,可在频道链接中获取，默认为3892"
+          "id": "对应id,可在频道链接中获取，默认为1"
         },
         "features": {
           "requireConfig": false,
@@ -154386,7 +153392,7 @@ export default {
         "maintainers": [
           "yuxinliu-alex"
         ],
-        "description": "| 天下 | 四川 | 辟谣 | 国际 | 云招考 | 30 秒 | 拍客 | 体育 | 国内 | 帮扶铁军 | 文娱 | 宽窄 | 商业 | 千面 | 封面号 |\n| ---- | ---- | ---- | ---- | ------ | ----- | ---- | ---- | ---- | -------- | ---- | ---- | ---- | ---- | ------ |\n| 3892 | 3560 | 3909 | 3686 | 11     | 3902  | 3889 | 3689 | 1    | 4002     | 12   | 46   | 4    | 21   | 17     |",
+        "description": "| 国内 | 国际 | 四川 | 财经 | 新经济 | 文娱 | 体育 | 教育 | 健康 | 生活 | 真相 | 绵阳科技城 | 封面视频 |\n| ---- | ---- | ---- | ---- | ------ | ---- | ---- | ---- | ---- | ---- | ---- | ---------- | -------- |\n| 1    | 3686 | 3560 | 53   | 4      | 12   | 3689 | 3898 | 56   | 4095 | 3909 | 4015       | 4090     |",
         "location": "channel.ts",
         "module": () => import('@/routes/thecover/channel.ts')
       }
@@ -154924,33 +153930,6 @@ export default {
   },
   "thenewslens": {
     "routes": {
-      "/latest-article/:sort{.+}?": {
-        "path": "/latest-article/:sort{.+}?",
-        "categories": [
-          "new-media"
-        ],
-        "example": "/thenewslens/latest-article",
-        "parameters": {
-          "sort": "排序方式，见下表，可在对应排序页 URL 中找到"
-        },
-        "description": "| 最新文章 | 最多觀看 | 最多分享 | 本日      | 本週     | 本月      | 今年     | 去年         | 有史以來    |\n| -------- | -------- | -------- | --------- | -------- | --------- | -------- | ------------ | ----------- |\n|          | hot      | social   | hot/today | hot/week | hot/month | hot/year | hot/lastYear | hot/history |",
-        "radar": [
-          {
-            "source": [
-              "thenewslens.com/latest-article/*sort",
-              "thenewslens.com/latest-article",
-              "thenewslens.com/"
-            ],
-            "target": "/latest-article/:sort?"
-          }
-        ],
-        "name": "最新",
-        "maintainers": [
-          "nczitzk"
-        ],
-        "location": "index.ts",
-        "module": () => import('@/routes/thenewslens/index.ts')
-      },
       "/author/:id/:sort{.+}?": {
         "path": "/author/:id/:sort{.+}?",
         "categories": [
@@ -155031,6 +154010,33 @@ export default {
         ],
         "location": "channel.ts",
         "module": () => import('@/routes/thenewslens/channel.ts')
+      },
+      "/latest-article/:sort{.+}?": {
+        "path": "/latest-article/:sort{.+}?",
+        "categories": [
+          "new-media"
+        ],
+        "example": "/thenewslens/latest-article",
+        "parameters": {
+          "sort": "排序方式，见下表，可在对应排序页 URL 中找到"
+        },
+        "description": "| 最新文章 | 最多觀看 | 最多分享 | 本日      | 本週     | 本月      | 今年     | 去年         | 有史以來    |\n| -------- | -------- | -------- | --------- | -------- | --------- | -------- | ------------ | ----------- |\n|          | hot      | social   | hot/today | hot/week | hot/month | hot/year | hot/lastYear | hot/history |",
+        "radar": [
+          {
+            "source": [
+              "thenewslens.com/latest-article/*sort",
+              "thenewslens.com/latest-article",
+              "thenewslens.com/"
+            ],
+            "target": "/latest-article/:sort?"
+          }
+        ],
+        "name": "最新",
+        "maintainers": [
+          "nczitzk"
+        ],
+        "location": "index.ts",
+        "module": () => import('@/routes/thenewslens/index.ts')
       },
       "/news/:sort{.+}?": {
         "path": "/news/:sort{.+}?",
@@ -155214,7 +154220,7 @@ export default {
           "nczitzk",
           "bigfei"
         ],
-        "description": "| 频道 ID | 频道名 |\n| ------- | ------ |\n| 26916   | 视频   |\n| 108856  | 战疫   |\n| 25950   | 时事   |\n| 25951   | 财经   |\n| 36079   | 澎湃号 |\n| 119908  | 科技   |\n| 25952   | 思想   |\n| 119489  | 智库   |\n| 25953   | 生活   |\n| 26161   | 问吧   |\n| 122908  | 国际   |\n| -21     | 体育   |\n| -24     | 评论   |",
+        "description": "| 频道 ID | 频道名 |\n| ------- | ------ |\n| 26916   | 视频   |\n| 25950   | 时事   |\n| 25951   | 财经   |\n| 36079   | 湃客   |\n| 119908  | 科技   |\n| 25952   | 思想   |\n| 119489  | 智库   |\n| 25953   | 生活   |\n| 122908  | 国际   |\n| -21     | 体育   |\n| -24     | 评论   |",
         "location": "channel.ts",
         "module": () => import('@/routes/thepaper/channel.ts')
       },
@@ -155517,6 +154523,160 @@ export default {
     "name": "The Verge",
     "url": "theverge.com",
     "lang": "en"
+  },
+  "thewirehindi": {
+    "routes": {
+      "/category/:category": {
+        "path": "/category/:category",
+        "categories": [
+          "new-media"
+        ],
+        "example": "/thewirehindi/category/bharat",
+        "parameters": {
+          "category": {
+            "description": "Category name",
+            "options": [
+              {
+                "value": "interview",
+                "label": "इंटरव्यू"
+              },
+              {
+                "value": "audio",
+                "label": "ऑडियो"
+              },
+              {
+                "value": "kala-sahitya",
+                "label": "कला-साहित्य"
+              },
+              {
+                "value": "campus",
+                "label": "कैंपस"
+              },
+              {
+                "value": "covid-19",
+                "label": "कोविड-19"
+              },
+              {
+                "value": "jan-ki-baat",
+                "label": "जन की बात"
+              },
+              {
+                "value": "duniya",
+                "label": "दुनिया"
+              },
+              {
+                "value": "north-east",
+                "label": "नॉर्थ ईस्ट"
+              },
+              {
+                "value": "prasangik",
+                "label": "प्रासंगिक"
+              },
+              {
+                "value": "bharat",
+                "label": "भारत"
+              },
+              {
+                "value": "media",
+                "label": "मीडिया"
+              },
+              {
+                "value": "media-bol",
+                "label": "मीडिया बोल"
+              },
+              {
+                "value": "rajneeti",
+                "label": "राजनीति"
+              },
+              {
+                "value": "vichar",
+                "label": "विचार"
+              },
+              {
+                "value": "vigyan",
+                "label": "विज्ञान"
+              },
+              {
+                "value": "vishesh",
+                "label": "विशेष"
+              },
+              {
+                "value": "video",
+                "label": "वीडियो"
+              },
+              {
+                "value": "samaj",
+                "label": "समाज"
+              },
+              {
+                "value": "ham-bhi-bharat",
+                "label": "हम भी भारत"
+              },
+              {
+                "value": "hamare-bare-mein",
+                "label": "हमारे बारे में"
+              }
+            ]
+          }
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "thewirehindi.com/category/:category"
+            ]
+          }
+        ],
+        "name": "Category",
+        "maintainers": [
+          "Rjnishant530"
+        ],
+        "url": "thewirehindi.com/",
+        "location": "category.ts",
+        "module": () => import('@/routes/thewirehindi/category.ts')
+      },
+      "/": {
+        "path": "/",
+        "categories": [
+          "new-media"
+        ],
+        "example": "/thewirehindi",
+        "parameters": {},
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "thewirehindi.com/"
+            ]
+          }
+        ],
+        "name": "Latest News",
+        "maintainers": [
+          "Rjnishant530"
+        ],
+        "url": "thewirehindi.com/",
+        "location": "index.ts",
+        "module": () => import('@/routes/thewirehindi/index.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "The Wire Hindi",
+    "url": "thewirehindi.com",
+    "lang": "hi"
   },
   "thinkingmachines": {
     "routes": {
@@ -157693,27 +156853,6 @@ export default {
   },
   "toodaylab": {
     "routes": {
-      "/posts": {
-        "path": "/posts",
-        "categories": [
-          "new-media"
-        ],
-        "example": "/toodaylab/posts",
-        "radar": [
-          {
-            "source": [
-              "toodaylab.com/posts"
-            ],
-            "target": "/posts"
-          }
-        ],
-        "name": "滚动",
-        "maintainers": [
-          "nczitzk"
-        ],
-        "location": "index.ts",
-        "module": () => import('@/routes/toodaylab/index.ts')
-      },
       "/column/:id": {
         "path": "/column/:id",
         "categories": [
@@ -157784,6 +156923,27 @@ export default {
         ],
         "location": "hot.ts",
         "module": () => import('@/routes/toodaylab/hot.ts')
+      },
+      "/posts": {
+        "path": "/posts",
+        "categories": [
+          "new-media"
+        ],
+        "example": "/toodaylab/posts",
+        "radar": [
+          {
+            "source": [
+              "toodaylab.com/posts"
+            ],
+            "target": "/posts"
+          }
+        ],
+        "name": "滚动",
+        "maintainers": [
+          "nczitzk"
+        ],
+        "location": "index.ts",
+        "module": () => import('@/routes/toodaylab/index.ts')
       },
       "/topic/:id": {
         "path": "/topic/:id",
@@ -158135,6 +157295,35 @@ export default {
     "name": "今日头条",
     "url": "www.toutiao.com",
     "lang": "zh-CN"
+  },
+  "towardsdatascience": {
+    "routes": {
+      "/latest": {
+        "path": "/latest",
+        "categories": [
+          "blog"
+        ],
+        "example": "/towardsdatascience/latest",
+        "radar": [
+          {
+            "source": [
+              "towardsdatascience.com/"
+            ]
+          }
+        ],
+        "name": "Latest articles",
+        "maintainers": [
+          "mintyfrankie"
+        ],
+        "url": "towardsdatascience.com/latest",
+        "location": "latest.ts",
+        "module": () => import('@/routes/towardsdatascience/latest.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "Towards Data Science",
+    "url": "towardsdatascience.com",
+    "lang": "en"
   },
   "tpre": {
     "routes": {
@@ -159341,19 +158530,13 @@ export default {
               "news.tvb.com/"
             ],
             "target": "/news"
-          },
-          {
-            "source": [
-              "news.tvb.com/:language/:category"
-            ],
-            "target": "/news/:category/:language"
           }
         ],
         "name": "新闻",
         "maintainers": [
           "nczitzk"
         ],
-        "description": "分类\n\n| 要聞  | 快訊    | 港澳  | 兩岸         | 國際  | 財經    | 體育   | 法庭       | 天氣    |\n| ----- | ------- | ----- | ------------ | ----- | ------- | ------ | ---------- | ------- |\n| focus | instant | local | greaterchina | world | finance | sports | parliament | weather |\n\n语言\n\n| 繁 | 简 |\n| -- | -- |\n| tc | sc |",
+        "description": "分类\n\n| 要聞  | 快訊    | 港聞  | 兩岸         | 國際  | 財經    | 體育   | 天氣    |\n| ----- | ------- | ----- | ------------ | ----- | ------- | ------ | ------- |\n| focus | instant | local | greaterchina | world | finance | sports | weather |\n\n语言\n\n| 繁 | 简 |\n| -- | -- |\n| tc | sc |",
         "location": "news.tsx",
         "module": () => import('@/routes/tvb/news.tsx')
       }
@@ -159575,30 +158758,6 @@ export default {
   },
   "twitter": {
     "routes": {
-      "/trends/:woeid?": {
-        "path": "/trends/:woeid?",
-        "categories": [
-          "social-media"
-        ],
-        "example": "/twitter/trends/23424856",
-        "parameters": {
-          "woeid": "Yahoo! Where On Earth ID. default to woeid=1 (World Wide)"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "name": "Trends",
-        "maintainers": [
-          "sakamossan"
-        ],
-        "location": "trends.ts",
-        "module": () => import('@/routes/twitter/trends.ts')
-      },
       "/home_latest/:routeParams?": {
         "path": "/home_latest/:routeParams?",
         "categories": [
@@ -159861,6 +159020,30 @@ export default {
         ],
         "location": "spaces.ts",
         "module": () => import('@/routes/twitter/spaces.ts')
+      },
+      "/trends/:woeid?": {
+        "path": "/trends/:woeid?",
+        "categories": [
+          "social-media"
+        ],
+        "example": "/twitter/trends/23424856",
+        "parameters": {
+          "woeid": "Yahoo! Where On Earth ID. default to woeid=1 (World Wide)"
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "name": "Trends",
+        "maintainers": [
+          "sakamossan"
+        ],
+        "location": "trends.ts",
+        "module": () => import('@/routes/twitter/trends.ts')
       },
       "/tweet/:id/status/:status/:original?": {
         "path": "/tweet/:id/status/:status/:original?",
@@ -160635,6 +159818,46 @@ export default {
     "url": "ai.ucas.ac.cn",
     "lang": "zh-CN"
   },
+  "uchicago": {
+    "routes": {
+      "/journals/current/:journal": {
+        "path": "/journals/current/:journal",
+        "categories": [
+          "journal"
+        ],
+        "example": "/uchicago/journals/current/jpe",
+        "parameters": {
+          "journal": "Journal id, can be found in URL. [Browse journals by title](https://www.journals.uchicago.edu/action/showPublications)"
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": true,
+          "antiCrawler": true,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "journals.uchicago.edu/toc/:journal/current",
+              "journals.uchicago.edu/journal/:journal"
+            ]
+          }
+        ],
+        "name": "Current Issue",
+        "maintainers": [
+          "TonyRL"
+        ],
+        "location": "current.ts",
+        "module": () => import('@/routes/uchicago/current.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "The University of Chicago Press: Journals",
+    "url": "journals.uchicago.edu",
+    "lang": "en"
+  },
   "udn": {
     "routes": {
       "/news/breakingnews/:id": {
@@ -160778,107 +160001,6 @@ export default {
         "location": "auto.ts",
         "module": () => import('@/routes/uestc/auto.ts')
       },
-      "/cqe/:type?": {
-        "path": "/cqe/:type?",
-        "categories": [
-          "university"
-        ],
-        "example": "/uestc/cqe/tzgg",
-        "parameters": {
-          "type": "默认为 `tzgg`"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": true,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "cqe.uestc.edu.cn/"
-            ],
-            "target": "/cqe"
-          }
-        ],
-        "name": "文化素质教育中心",
-        "maintainers": [
-          "truobel",
-          "mobyw"
-        ],
-        "url": "cqe.uestc.edu.cn/",
-        "description": "| 活动预告 | 通知公告 |\n| -------- | -------- |\n| hdyg     | tzgg     |",
-        "location": "cqe.ts",
-        "module": () => import('@/routes/uestc/cqe.ts')
-      },
-      "/scse": {
-        "path": "/scse",
-        "categories": [
-          "university"
-        ],
-        "example": "/uestc/scse",
-        "parameters": {},
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": true,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "scse.uestc.edu.cn/"
-            ]
-          }
-        ],
-        "name": "计算机科学与工程学院",
-        "maintainers": [
-          "talengu",
-          "mobyw"
-        ],
-        "url": "scse.uestc.edu.cn/",
-        "location": "scse.ts",
-        "module": () => import('@/routes/uestc/scse.ts')
-      },
-      "/sise/:type?": {
-        "path": "/sise/:type?",
-        "categories": [
-          "university"
-        ],
-        "example": "/uestc/sise/1",
-        "parameters": {
-          "type": "默认为 `1`"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": true,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "sise.uestc.edu.cn/"
-            ],
-            "target": "/sise"
-          }
-        ],
-        "name": "信息与软件工程学院",
-        "maintainers": [
-          "Yadomin",
-          "mobyw"
-        ],
-        "url": "sise.uestc.edu.cn/",
-        "description": "| 最新 | 院办 | 学生科 | 教务科 | 研管科 | 组织 | 人事 | 实践教育中心 | Int'I |\n| ---- | ---- | ------ | ------ | ------ | ---- | ---- | ------------ | ----- |\n| 1    | 2    | 3      | 4      | 5      | 6    | 7    | 8            | 9     |",
-        "location": "sise.ts",
-        "module": () => import('@/routes/uestc/sise.ts')
-      },
       "/bbs/:types?": {
         "path": "/bbs/:types?",
         "name": "清水河畔",
@@ -160923,6 +160045,41 @@ export default {
         ],
         "location": "bbs.ts",
         "module": () => import('@/routes/uestc/bbs.ts')
+      },
+      "/cqe/:type?": {
+        "path": "/cqe/:type?",
+        "categories": [
+          "university"
+        ],
+        "example": "/uestc/cqe/tzgg",
+        "parameters": {
+          "type": "默认为 `tzgg`"
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": true,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "cqe.uestc.edu.cn/"
+            ],
+            "target": "/cqe"
+          }
+        ],
+        "name": "文化素质教育中心",
+        "maintainers": [
+          "truobel",
+          "mobyw"
+        ],
+        "url": "cqe.uestc.edu.cn/",
+        "description": "| 活动预告 | 通知公告 |\n| -------- | -------- |\n| hdyg     | tzgg     |",
+        "location": "cqe.ts",
+        "module": () => import('@/routes/uestc/cqe.ts')
       },
       "/gr/:type?": {
         "path": "/gr/:type?",
@@ -161028,6 +160185,37 @@ export default {
         "location": "news.ts",
         "module": () => import('@/routes/uestc/news.ts')
       },
+      "/scse": {
+        "path": "/scse",
+        "categories": [
+          "university"
+        ],
+        "example": "/uestc/scse",
+        "parameters": {},
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": true,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "scse.uestc.edu.cn/"
+            ]
+          }
+        ],
+        "name": "计算机科学与工程学院",
+        "maintainers": [
+          "talengu",
+          "mobyw"
+        ],
+        "url": "scse.uestc.edu.cn/",
+        "location": "scse.ts",
+        "module": () => import('@/routes/uestc/scse.ts')
+      },
       "/sice": {
         "path": "/sice",
         "categories": [
@@ -161058,6 +160246,41 @@ export default {
         "url": "sice.uestc.edu.cn/",
         "location": "sice.ts",
         "module": () => import('@/routes/uestc/sice.ts')
+      },
+      "/sise/:type?": {
+        "path": "/sise/:type?",
+        "categories": [
+          "university"
+        ],
+        "example": "/uestc/sise/1",
+        "parameters": {
+          "type": "默认为 `1`"
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": true,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "sise.uestc.edu.cn/"
+            ],
+            "target": "/sise"
+          }
+        ],
+        "name": "信息与软件工程学院",
+        "maintainers": [
+          "Yadomin",
+          "mobyw"
+        ],
+        "url": "sise.uestc.edu.cn/",
+        "description": "| 最新 | 院办 | 学生科 | 教务科 | 研管科 | 组织 | 人事 | 实践教育中心 | Int'I |\n| ---- | ---- | ------ | ------ | ------ | ---- | ---- | ------------ | ----- |\n| 1    | 2    | 3      | 4      | 5      | 6    | 7    | 8            | 9     |",
+        "location": "sise.ts",
+        "module": () => import('@/routes/uestc/sise.ts')
       }
     },
     "apiRoutes": {},
@@ -161527,6 +160750,98 @@ export default {
     ],
     "lang": "en"
   },
+  "unitree": {
+    "routes": {
+      "/news/:lang?": {
+        "path": "/news/:lang?",
+        "name": "News",
+        "url": "www.unitree.com/cn/news",
+        "example": "/unitree/news",
+        "categories": [
+          "new-media"
+        ],
+        "view": 0,
+        "maintainers": [
+          "chaster987"
+        ],
+        "parameters": {
+          "lang": {
+            "description": "Site language edition (`cn` for Chinese, `en` for English).",
+            "default": "cn",
+            "options": [
+              {
+                "value": "cn",
+                "label": "中文 (unitree.com/cn/news)"
+              },
+              {
+                "value": "en",
+                "label": "English (unitree.com/news)"
+              }
+            ]
+          }
+        },
+        "description": "Full-text official news and media coverage from Unitree Robotics (`cn` by default, or `en` for the English edition), supporting the common `limit` parameter.",
+        "zh": {
+          "name": "新闻中心",
+          "parameters": {
+            "lang": {
+              "description": "站点语言版本（默认 `cn` 对应中文站，`en` 对应英文站）。",
+              "default": "cn",
+              "options": [
+                {
+                  "value": "cn",
+                  "label": "中文 (unitree.com/cn/news)"
+                },
+                {
+                  "value": "en",
+                  "label": "English (unitree.com/news)"
+                }
+              ]
+            }
+          },
+          "description": "获取宇树科技官方新闻中心全文内容（默认中文站 `cn`，传入 `en` 可切换至英文站），支持通用 `limit` 参数。"
+        },
+        "radar": [
+          {
+            "title": "News (CN)",
+            "source": [
+              "www.unitree.com/cn/news",
+              "www.unitree.com/cn/news/:id"
+            ],
+            "target": "/news/cn"
+          },
+          {
+            "title": "News (EN)",
+            "source": [
+              "www.unitree.com/news",
+              "www.unitree.com/news/:id"
+            ],
+            "target": "/news/en"
+          }
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": true,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false,
+          "supportRadar": true
+        },
+        "location": "news.ts",
+        "module": () => import('@/routes/unitree/news.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "Unitree Robotics",
+    "url": "www.unitree.com",
+    "lang": "zh-CN",
+    "description": "Official news and updates from Unitree Robotics.",
+    "zh": {
+      "name": "宇树科技",
+      "description": "宇树科技官方新闻中心与最新动态。"
+    }
+  },
   "unraid": {
     "routes": {
       "/community-apps": {
@@ -161728,6 +161043,154 @@ export default {
     "name": "中国石油大学（华东）",
     "url": "computer.upc.edu.cn",
     "lang": "zh-CN"
+  },
+  "ups": {
+    "routes": {
+      "/track/:trackingNumber": {
+        "path": "/track/:trackingNumber",
+        "categories": [
+          "other"
+        ],
+        "example": "/ups/track/1Z78R6790470567520",
+        "parameters": {
+          "trackingNumber": "The UPS tracking number (e.g., 1Z78R6790470567520)."
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": true,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "name": "Tracking",
+        "maintainers": [
+          "Aquabet"
+        ],
+        "location": "track.ts",
+        "module": () => import('@/routes/ups/track.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "UPS",
+    "url": "ups.com",
+    "description": "United Parcel Service (UPS) updates, news, and tracking RSS feeds.",
+    "zh": {
+      "name": "UPS(联合包裹服务公司)",
+      "description": "联合包裹服务公司（UPS）的更新、新闻和追踪 RSS 源。"
+    }
+  },
+  "uptimerobot": {
+    "routes": {
+      "/rss/:id/:routeParams?": {
+        "path": "/rss/:id/:routeParams?",
+        "categories": [
+          "forecast"
+        ],
+        "example": "/uptimerobot/rss/u358785-e4323652448755805d668f1a66506f2f",
+        "parameters": {
+          "id": "the last part of your RSS URL (e.g. `u358785-e4323652448755805d668f1a66506f2f` for `https://rss.uptimerobot.com/u358785-e4323652448755805d668f1a66506f2f`)",
+          "routeParams": "extra parameters, see the table below"
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "rss.uptimerobot.com/:id"
+            ],
+            "target": "/rss/:id"
+          }
+        ],
+        "name": "RSS",
+        "maintainers": [
+          "Rongronggg9"
+        ],
+        "description": "| Key    | Description                                                              | Accepts        | Defaults to |\n| ------ | ------------------------------------------------------------------------ | -------------- | ----------- |\n| showID | Show monitor ID (disabling it will also disable link for each RSS entry) | 0/1/true/false | true        |",
+        "location": "rss.tsx",
+        "module": () => import('@/routes/uptimerobot/rss.tsx')
+      }
+    },
+    "apiRoutes": {},
+    "name": "Uptime Robot",
+    "url": "uptimerobot.com",
+    "lang": "en"
+  },
+  "uraaka-joshi": {
+    "routes": {
+      "/:id": {
+        "path": "/:id",
+        "categories": [
+          "other"
+        ],
+        "example": "/uraaka-joshi/_rrwq",
+        "parameters": {
+          "id": "User ID"
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": true,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false,
+          "nsfw": true
+        },
+        "radar": [
+          {
+            "source": [
+              "uraaka-joshi.com/:id",
+              "uraaka-joshi.com/user/:id"
+            ]
+          }
+        ],
+        "name": "User",
+        "maintainers": [
+          "SettingDust",
+          "Halcao"
+        ],
+        "url": "uraaka-joshi.com/",
+        "location": "uraaka-joshi-user.ts",
+        "module": () => import('@/routes/uraaka-joshi/uraaka-joshi-user.ts')
+      },
+      "/": {
+        "path": "/",
+        "categories": [
+          "other"
+        ],
+        "example": "/uraaka-joshi",
+        "radar": [
+          {
+            "source": [
+              "uraaka-joshi.com/"
+            ],
+            "target": ""
+          }
+        ],
+        "name": "Homepage",
+        "maintainers": [
+          "SettingDust",
+          "Halcao"
+        ],
+        "url": "uraaka-joshi.com/",
+        "features": {
+          "requirePuppeteer": true,
+          "nsfw": true
+        },
+        "location": "uraaka-joshi.ts",
+        "module": () => import('@/routes/uraaka-joshi/uraaka-joshi.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "裏垢女子まとめ",
+    "url": "uraaka-joshi.com",
+    "lang": "ja"
   },
   "urbandictionary": {
     "routes": {
@@ -162753,7 +162216,7 @@ export default {
         "radar": [
           {
             "source": [
-              "v2rayshare.com/"
+              "v2rayshare.net/"
             ],
             "target": ""
           }
@@ -162763,14 +162226,14 @@ export default {
         "maintainers": [
           "77taibai"
         ],
-        "url": "v2rayshare.com/",
+        "url": "v2rayshare.net/",
         "location": "index.ts",
         "module": () => import('@/routes/v2rayshare/index.ts')
       }
     },
     "apiRoutes": {},
     "name": "V2rayShare",
-    "url": "v2rayshare.com",
+    "url": "v2rayshare.net",
     "lang": "zh-CN"
   },
   "valueresearchonline": {
@@ -163769,6 +163232,10 @@ export default {
                 "label": "All categories"
               },
               {
+                "value": "Agriculture",
+                "label": "Agricultural Data Insights - View data visualizations on agricultural production, farming practices, and the global food supply chain."
+              },
+              {
                 "value": "Automotive",
                 "label": "Automotive Data Insights - Explore a range of automotive data visualizations showcasing trends, innovations, and market dynamics in the automotive industry."
               },
@@ -163777,8 +163244,24 @@ export default {
                 "label": "Business Visualization Trends - Discover business visualizations covering market analysis, corporate strategies, and economic impacts across global industries."
               },
               {
+                "value": "Cities",
+                "label": "City Data Visualized - Discover data visualizations that highlight urban development, population growth, and infrastructure in cities around the world."
+              },
+              {
                 "value": "Climate",
                 "label": "Climate Data Visualized - Delve into climate change data visualizations that detail weather patterns, environmental impacts, and sustainability efforts worldwide."
+              },
+              {
+                "value": "Crime",
+                "label": "Crime Data Visualized - Analyze crime data and trends across regions, focusing on crime rates, types, and societal impacts through data visualizations."
+              },
+              {
+                "value": "Current Events",
+                "label": "Current Events Visualized - Stay informed with data visualizations that break down the latest news, political developments, and significant global events."
+              },
+              {
+                "value": "Debt",
+                "label": "Debt Data Visualizations - View data visualizations on global debt, national debt trends, and personal finance metrics affecting economies and individuals."
               },
               {
                 "value": "Demographics",
@@ -163789,12 +163272,28 @@ export default {
                 "label": "Economic Visualization Insights - View economic visualizations illustrating financial markets, economic policies, and global economic health."
               },
               {
+                "value": "Education",
+                "label": "Education Data Insights - Explore education data visualizations showcasing literacy rates, academic performance, and the impact of policies across regions."
+              },
+              {
                 "value": "Energy",
                 "label": "Energy Industry Visual Data - Discover the dynamics of global energy consumption, renewable sources, and energy market trends through vivid visualizations."
               },
               {
                 "value": "Entertainment",
                 "label": "Entertainment Industry Data - Explore data visualizations in the entertainment industry, covering everything from box office trends to streaming service analytics."
+              },
+              {
+                "value": "Food & Beverage",
+                "label": "Food & Beverage Insights - Discover visual data on food industry trends, beverage consumption, and the economics of food production and distribution globally."
+              },
+              {
+                "value": "Future",
+                "label": "Innovation in Data - Dive into innovation data visualizations highlighting technology advancements, R&D investments, and patent trends."
+              },
+              {
+                "value": "General Interest",
+                "label": "Diverse Data Visualizations - Explore a variety of data visualizations that don't neatly fit into any single category but offer unique insights."
               },
               {
                 "value": "Geopolitics",
@@ -163805,8 +163304,20 @@ export default {
                 "label": "Healthcare Insights Visualized - Analyze healthcare data visualizations spanning disease trends, healthcare services, and public health policies."
               },
               {
-                "value": "Innovation",
-                "label": "Innovation in Data - Dive into innovation data visualizations highlighting technology advancements, R&D investments, and patent trends."
+                "value": "History",
+                "label": "Historical Data Insights - Explore historical data visualizations that reveal key moments, timelines, and the evolution of societies and economies over time."
+              },
+              {
+                "value": "Housing",
+                "label": "Real Estate Market Insights - Explore real estate market trends, property values, and urban development through targeted data visualizations."
+              },
+              {
+                "value": "Infographic",
+                "label": "Diagrammatic Data Insights - Understand complex data through diagrams that simplify information across various topics and industries."
+              },
+              {
+                "value": "Investing",
+                "label": "Investment Insights - Explore data visualizations on investment trends, stock market insights, and financial strategies to grow your portfolio."
               },
               {
                 "value": "Maps",
@@ -163817,6 +163328,14 @@ export default {
                 "label": "Market Trends Visualized - Visualize market trends, financial data, and economic forecasts through comprehensive market visualizations."
               },
               {
+                "value": "Migration",
+                "label": "Migration Patterns Visualized - Visualize migration patterns, refugee flows, and population shifts across regions through detailed data visualizations."
+              },
+              {
+                "value": "Military",
+                "label": "Military Data Insights - Examine military data visualizations detailing defense budgets, global conflicts, and strategic military alliances."
+              },
+              {
                 "value": "Money",
                 "label": "Financial Data Visualized - Dive into financial visualizations depicting currency trends, investment flows, and banking statistics."
               },
@@ -163825,48 +163344,68 @@ export default {
                 "label": "Natural Resources Data - Explore visualizations of natural resources, detailing extraction, consumption, and conservation data."
               },
               {
+                "value": "Natural World",
+                "label": "Nature and Conservation Data - Delve into visualizations of ecological data, wildlife statistics, and conservation efforts around the globe."
+              },
+              {
+                "value": "People",
+                "label": "People Data Visualized - Discover visual data on famous personalities, public figures, and influential people across various industries and their global impact."
+              },
+              {
                 "value": "Politics",
                 "label": "Political Visual Insights - Analyze political trends, election results, and legislative impacts through detailed political visualizations."
+              },
+              {
+                "value": "Pop Culture",
+                "label": "Pop Culture Data Visualized - Explore data visualizations around the influence and trends of pop culture in media, music, fashion, and more."
               },
               {
                 "value": "Public Opinion",
                 "label": "Public Opinion Trends - Discover visualizations of public opinion polls, social trends, and cultural shifts across different regions."
               },
               {
-                "value": "Real Estate",
-                "label": "Real Estate Market Insights - Explore real estate market trends, property values, and urban development through targeted data visualizations."
-              },
-              {
-                "value": "Sports",
-                "label": "Sports Data Insights - Analyze sports data visualizations that showcase performance statistics, team rankings, and sports economics."
-              },
-              {
-                "value": "Technology",
-                "label": "Technology Trends Visualized - Dive into technology visualizations highlighting industry trends, tech adoption rates, and innovation impacts."
-              },
-              {
-                "value": "Wealth",
-                "label": "Wealth Distribution Insights - Explore wealth distribution, financial health, and economic disparities through detailed visualizations."
-              },
-              {
-                "value": "Travel",
-                "label": "Travel Trends Visualized - Discover travel trends, tourism statistics, and destination analytics through engaging visualizations."
-              },
-              {
-                "value": "Nature",
-                "label": "Nature and Conservation Data - Delve into visualizations of ecological data, wildlife statistics, and conservation efforts around the globe."
+                "value": "Society",
+                "label": "Society and Cultural Trends - Discover visual data that explores societal trends, cultural shifts, and social issues impacting communities globally."
               },
               {
                 "value": "Space",
                 "label": "Space Exploration Data - Explore the universe with space data visualizations covering planetary science, space missions, and astronomical discoveries."
               },
               {
-                "value": "Diagram",
-                "label": "Diagrammatic Data Insights - Understand complex data through diagrams that simplify information across various topics and industries."
+                "value": "Sports",
+                "label": "Sports Data Insights - Analyze sports data visualizations that showcase performance statistics, team rankings, and sports economics."
               },
               {
-                "value": "Other",
-                "label": "Diverse Data Visualizations - Explore a variety of data visualizations that don't neatly fit into any single category but offer unique insights."
+                "value": "Startups",
+                "label": "Startup Ecosystem Insights - Examine startup ecosystems, funding rounds, and entrepreneurial success stories through data-driven visualizations."
+              },
+              {
+                "value": "Sustainability",
+                "label": "Sustainability Data Visualized - Explore data visualizations on sustainability efforts, environmental impact, and green innovations across industries."
+              },
+              {
+                "value": "Technology",
+                "label": "Technology Trends Visualized - Dive into technology visualizations highlighting industry trends, tech adoption rates, and innovation impacts."
+              },
+              {
+                "value": "Trade",
+                "label": "Global Trade Insights - Examine global trade data, supply chains, and economic exchanges between countries through interactive visualizations."
+              },
+              {
+                "value": "Transportation",
+                "label": "Transportation Data Trends - Analyze transportation data showing trends in infrastructure, commuting, and mobility innovations across the globe."
+              },
+              {
+                "value": "Travel",
+                "label": "Travel Trends Visualized - Discover travel trends, tourism statistics, and destination analytics through engaging visualizations."
+              },
+              {
+                "value": "Wealth",
+                "label": "Wealth Distribution Insights - Explore wealth distribution, financial health, and economic disparities through detailed visualizations."
+              },
+              {
+                "value": "Work",
+                "label": "Work and Employment Trends - Uncover data visualizations about work trends, labor markets, employment shifts, and the future of work globally."
               }
             ]
           }
@@ -163906,6 +163445,10 @@ export default {
                 "label": "All categories"
               },
               {
+                "value": "Agriculture",
+                "label": "Agricultural Data Insights - View data visualizations on agricultural production, farming practices, and the global food supply chain."
+              },
+              {
                 "value": "Automotive",
                 "label": "Automotive Data Insights - Explore a range of automotive data visualizations showcasing trends, innovations, and market dynamics in the automotive industry."
               },
@@ -163914,8 +163457,24 @@ export default {
                 "label": "Business Visualization Trends - Discover business visualizations covering market analysis, corporate strategies, and economic impacts across global industries."
               },
               {
+                "value": "Cities",
+                "label": "City Data Visualized - Discover data visualizations that highlight urban development, population growth, and infrastructure in cities around the world."
+              },
+              {
                 "value": "Climate",
                 "label": "Climate Data Visualized - Delve into climate change data visualizations that detail weather patterns, environmental impacts, and sustainability efforts worldwide."
+              },
+              {
+                "value": "Crime",
+                "label": "Crime Data Visualized - Analyze crime data and trends across regions, focusing on crime rates, types, and societal impacts through data visualizations."
+              },
+              {
+                "value": "Current Events",
+                "label": "Current Events Visualized - Stay informed with data visualizations that break down the latest news, political developments, and significant global events."
+              },
+              {
+                "value": "Debt",
+                "label": "Debt Data Visualizations - View data visualizations on global debt, national debt trends, and personal finance metrics affecting economies and individuals."
               },
               {
                 "value": "Demographics",
@@ -163926,12 +163485,28 @@ export default {
                 "label": "Economic Visualization Insights - View economic visualizations illustrating financial markets, economic policies, and global economic health."
               },
               {
+                "value": "Education",
+                "label": "Education Data Insights - Explore education data visualizations showcasing literacy rates, academic performance, and the impact of policies across regions."
+              },
+              {
                 "value": "Energy",
                 "label": "Energy Industry Visual Data - Discover the dynamics of global energy consumption, renewable sources, and energy market trends through vivid visualizations."
               },
               {
                 "value": "Entertainment",
                 "label": "Entertainment Industry Data - Explore data visualizations in the entertainment industry, covering everything from box office trends to streaming service analytics."
+              },
+              {
+                "value": "Food & Beverage",
+                "label": "Food & Beverage Insights - Discover visual data on food industry trends, beverage consumption, and the economics of food production and distribution globally."
+              },
+              {
+                "value": "Future",
+                "label": "Innovation in Data - Dive into innovation data visualizations highlighting technology advancements, R&D investments, and patent trends."
+              },
+              {
+                "value": "General Interest",
+                "label": "Diverse Data Visualizations - Explore a variety of data visualizations that don't neatly fit into any single category but offer unique insights."
               },
               {
                 "value": "Geopolitics",
@@ -163942,8 +163517,20 @@ export default {
                 "label": "Healthcare Insights Visualized - Analyze healthcare data visualizations spanning disease trends, healthcare services, and public health policies."
               },
               {
-                "value": "Innovation",
-                "label": "Innovation in Data - Dive into innovation data visualizations highlighting technology advancements, R&D investments, and patent trends."
+                "value": "History",
+                "label": "Historical Data Insights - Explore historical data visualizations that reveal key moments, timelines, and the evolution of societies and economies over time."
+              },
+              {
+                "value": "Housing",
+                "label": "Real Estate Market Insights - Explore real estate market trends, property values, and urban development through targeted data visualizations."
+              },
+              {
+                "value": "Infographic",
+                "label": "Diagrammatic Data Insights - Understand complex data through diagrams that simplify information across various topics and industries."
+              },
+              {
+                "value": "Investing",
+                "label": "Investment Insights - Explore data visualizations on investment trends, stock market insights, and financial strategies to grow your portfolio."
               },
               {
                 "value": "Maps",
@@ -163954,6 +163541,14 @@ export default {
                 "label": "Market Trends Visualized - Visualize market trends, financial data, and economic forecasts through comprehensive market visualizations."
               },
               {
+                "value": "Migration",
+                "label": "Migration Patterns Visualized - Visualize migration patterns, refugee flows, and population shifts across regions through detailed data visualizations."
+              },
+              {
+                "value": "Military",
+                "label": "Military Data Insights - Examine military data visualizations detailing defense budgets, global conflicts, and strategic military alliances."
+              },
+              {
                 "value": "Money",
                 "label": "Financial Data Visualized - Dive into financial visualizations depicting currency trends, investment flows, and banking statistics."
               },
@@ -163962,48 +163557,68 @@ export default {
                 "label": "Natural Resources Data - Explore visualizations of natural resources, detailing extraction, consumption, and conservation data."
               },
               {
+                "value": "Natural World",
+                "label": "Nature and Conservation Data - Delve into visualizations of ecological data, wildlife statistics, and conservation efforts around the globe."
+              },
+              {
+                "value": "People",
+                "label": "People Data Visualized - Discover visual data on famous personalities, public figures, and influential people across various industries and their global impact."
+              },
+              {
                 "value": "Politics",
                 "label": "Political Visual Insights - Analyze political trends, election results, and legislative impacts through detailed political visualizations."
+              },
+              {
+                "value": "Pop Culture",
+                "label": "Pop Culture Data Visualized - Explore data visualizations around the influence and trends of pop culture in media, music, fashion, and more."
               },
               {
                 "value": "Public Opinion",
                 "label": "Public Opinion Trends - Discover visualizations of public opinion polls, social trends, and cultural shifts across different regions."
               },
               {
-                "value": "Real Estate",
-                "label": "Real Estate Market Insights - Explore real estate market trends, property values, and urban development through targeted data visualizations."
-              },
-              {
-                "value": "Sports",
-                "label": "Sports Data Insights - Analyze sports data visualizations that showcase performance statistics, team rankings, and sports economics."
-              },
-              {
-                "value": "Technology",
-                "label": "Technology Trends Visualized - Dive into technology visualizations highlighting industry trends, tech adoption rates, and innovation impacts."
-              },
-              {
-                "value": "Wealth",
-                "label": "Wealth Distribution Insights - Explore wealth distribution, financial health, and economic disparities through detailed visualizations."
-              },
-              {
-                "value": "Travel",
-                "label": "Travel Trends Visualized - Discover travel trends, tourism statistics, and destination analytics through engaging visualizations."
-              },
-              {
-                "value": "Nature",
-                "label": "Nature and Conservation Data - Delve into visualizations of ecological data, wildlife statistics, and conservation efforts around the globe."
+                "value": "Society",
+                "label": "Society and Cultural Trends - Discover visual data that explores societal trends, cultural shifts, and social issues impacting communities globally."
               },
               {
                 "value": "Space",
                 "label": "Space Exploration Data - Explore the universe with space data visualizations covering planetary science, space missions, and astronomical discoveries."
               },
               {
-                "value": "Diagram",
-                "label": "Diagrammatic Data Insights - Understand complex data through diagrams that simplify information across various topics and industries."
+                "value": "Sports",
+                "label": "Sports Data Insights - Analyze sports data visualizations that showcase performance statistics, team rankings, and sports economics."
               },
               {
-                "value": "Other",
-                "label": "Diverse Data Visualizations - Explore a variety of data visualizations that don't neatly fit into any single category but offer unique insights."
+                "value": "Startups",
+                "label": "Startup Ecosystem Insights - Examine startup ecosystems, funding rounds, and entrepreneurial success stories through data-driven visualizations."
+              },
+              {
+                "value": "Sustainability",
+                "label": "Sustainability Data Visualized - Explore data visualizations on sustainability efforts, environmental impact, and green innovations across industries."
+              },
+              {
+                "value": "Technology",
+                "label": "Technology Trends Visualized - Dive into technology visualizations highlighting industry trends, tech adoption rates, and innovation impacts."
+              },
+              {
+                "value": "Trade",
+                "label": "Global Trade Insights - Examine global trade data, supply chains, and economic exchanges between countries through interactive visualizations."
+              },
+              {
+                "value": "Transportation",
+                "label": "Transportation Data Trends - Analyze transportation data showing trends in infrastructure, commuting, and mobility innovations across the globe."
+              },
+              {
+                "value": "Travel",
+                "label": "Travel Trends Visualized - Discover travel trends, tourism statistics, and destination analytics through engaging visualizations."
+              },
+              {
+                "value": "Wealth",
+                "label": "Wealth Distribution Insights - Explore wealth distribution, financial health, and economic disparities through detailed visualizations."
+              },
+              {
+                "value": "Work",
+                "label": "Work and Employment Trends - Uncover data visualizations about work trends, labor markets, employment shifts, and the future of work globally."
               }
             ]
           }
@@ -164041,6 +163656,10 @@ export default {
                 "label": "All categories"
               },
               {
+                "value": "Agriculture",
+                "label": "Agricultural Data Insights - View data visualizations on agricultural production, farming practices, and the global food supply chain."
+              },
+              {
                 "value": "Automotive",
                 "label": "Automotive Data Insights - Explore a range of automotive data visualizations showcasing trends, innovations, and market dynamics in the automotive industry."
               },
@@ -164049,8 +163668,24 @@ export default {
                 "label": "Business Visualization Trends - Discover business visualizations covering market analysis, corporate strategies, and economic impacts across global industries."
               },
               {
+                "value": "Cities",
+                "label": "City Data Visualized - Discover data visualizations that highlight urban development, population growth, and infrastructure in cities around the world."
+              },
+              {
                 "value": "Climate",
                 "label": "Climate Data Visualized - Delve into climate change data visualizations that detail weather patterns, environmental impacts, and sustainability efforts worldwide."
+              },
+              {
+                "value": "Crime",
+                "label": "Crime Data Visualized - Analyze crime data and trends across regions, focusing on crime rates, types, and societal impacts through data visualizations."
+              },
+              {
+                "value": "Current Events",
+                "label": "Current Events Visualized - Stay informed with data visualizations that break down the latest news, political developments, and significant global events."
+              },
+              {
+                "value": "Debt",
+                "label": "Debt Data Visualizations - View data visualizations on global debt, national debt trends, and personal finance metrics affecting economies and individuals."
               },
               {
                 "value": "Demographics",
@@ -164061,12 +163696,28 @@ export default {
                 "label": "Economic Visualization Insights - View economic visualizations illustrating financial markets, economic policies, and global economic health."
               },
               {
+                "value": "Education",
+                "label": "Education Data Insights - Explore education data visualizations showcasing literacy rates, academic performance, and the impact of policies across regions."
+              },
+              {
                 "value": "Energy",
                 "label": "Energy Industry Visual Data - Discover the dynamics of global energy consumption, renewable sources, and energy market trends through vivid visualizations."
               },
               {
                 "value": "Entertainment",
                 "label": "Entertainment Industry Data - Explore data visualizations in the entertainment industry, covering everything from box office trends to streaming service analytics."
+              },
+              {
+                "value": "Food & Beverage",
+                "label": "Food & Beverage Insights - Discover visual data on food industry trends, beverage consumption, and the economics of food production and distribution globally."
+              },
+              {
+                "value": "Future",
+                "label": "Innovation in Data - Dive into innovation data visualizations highlighting technology advancements, R&D investments, and patent trends."
+              },
+              {
+                "value": "General Interest",
+                "label": "Diverse Data Visualizations - Explore a variety of data visualizations that don't neatly fit into any single category but offer unique insights."
               },
               {
                 "value": "Geopolitics",
@@ -164077,8 +163728,20 @@ export default {
                 "label": "Healthcare Insights Visualized - Analyze healthcare data visualizations spanning disease trends, healthcare services, and public health policies."
               },
               {
-                "value": "Innovation",
-                "label": "Innovation in Data - Dive into innovation data visualizations highlighting technology advancements, R&D investments, and patent trends."
+                "value": "History",
+                "label": "Historical Data Insights - Explore historical data visualizations that reveal key moments, timelines, and the evolution of societies and economies over time."
+              },
+              {
+                "value": "Housing",
+                "label": "Real Estate Market Insights - Explore real estate market trends, property values, and urban development through targeted data visualizations."
+              },
+              {
+                "value": "Infographic",
+                "label": "Diagrammatic Data Insights - Understand complex data through diagrams that simplify information across various topics and industries."
+              },
+              {
+                "value": "Investing",
+                "label": "Investment Insights - Explore data visualizations on investment trends, stock market insights, and financial strategies to grow your portfolio."
               },
               {
                 "value": "Maps",
@@ -164089,6 +163752,14 @@ export default {
                 "label": "Market Trends Visualized - Visualize market trends, financial data, and economic forecasts through comprehensive market visualizations."
               },
               {
+                "value": "Migration",
+                "label": "Migration Patterns Visualized - Visualize migration patterns, refugee flows, and population shifts across regions through detailed data visualizations."
+              },
+              {
+                "value": "Military",
+                "label": "Military Data Insights - Examine military data visualizations detailing defense budgets, global conflicts, and strategic military alliances."
+              },
+              {
                 "value": "Money",
                 "label": "Financial Data Visualized - Dive into financial visualizations depicting currency trends, investment flows, and banking statistics."
               },
@@ -164097,48 +163768,68 @@ export default {
                 "label": "Natural Resources Data - Explore visualizations of natural resources, detailing extraction, consumption, and conservation data."
               },
               {
+                "value": "Natural World",
+                "label": "Nature and Conservation Data - Delve into visualizations of ecological data, wildlife statistics, and conservation efforts around the globe."
+              },
+              {
+                "value": "People",
+                "label": "People Data Visualized - Discover visual data on famous personalities, public figures, and influential people across various industries and their global impact."
+              },
+              {
                 "value": "Politics",
                 "label": "Political Visual Insights - Analyze political trends, election results, and legislative impacts through detailed political visualizations."
+              },
+              {
+                "value": "Pop Culture",
+                "label": "Pop Culture Data Visualized - Explore data visualizations around the influence and trends of pop culture in media, music, fashion, and more."
               },
               {
                 "value": "Public Opinion",
                 "label": "Public Opinion Trends - Discover visualizations of public opinion polls, social trends, and cultural shifts across different regions."
               },
               {
-                "value": "Real Estate",
-                "label": "Real Estate Market Insights - Explore real estate market trends, property values, and urban development through targeted data visualizations."
-              },
-              {
-                "value": "Sports",
-                "label": "Sports Data Insights - Analyze sports data visualizations that showcase performance statistics, team rankings, and sports economics."
-              },
-              {
-                "value": "Technology",
-                "label": "Technology Trends Visualized - Dive into technology visualizations highlighting industry trends, tech adoption rates, and innovation impacts."
-              },
-              {
-                "value": "Wealth",
-                "label": "Wealth Distribution Insights - Explore wealth distribution, financial health, and economic disparities through detailed visualizations."
-              },
-              {
-                "value": "Travel",
-                "label": "Travel Trends Visualized - Discover travel trends, tourism statistics, and destination analytics through engaging visualizations."
-              },
-              {
-                "value": "Nature",
-                "label": "Nature and Conservation Data - Delve into visualizations of ecological data, wildlife statistics, and conservation efforts around the globe."
+                "value": "Society",
+                "label": "Society and Cultural Trends - Discover visual data that explores societal trends, cultural shifts, and social issues impacting communities globally."
               },
               {
                 "value": "Space",
                 "label": "Space Exploration Data - Explore the universe with space data visualizations covering planetary science, space missions, and astronomical discoveries."
               },
               {
-                "value": "Diagram",
-                "label": "Diagrammatic Data Insights - Understand complex data through diagrams that simplify information across various topics and industries."
+                "value": "Sports",
+                "label": "Sports Data Insights - Analyze sports data visualizations that showcase performance statistics, team rankings, and sports economics."
               },
               {
-                "value": "Other",
-                "label": "Diverse Data Visualizations - Explore a variety of data visualizations that don't neatly fit into any single category but offer unique insights."
+                "value": "Startups",
+                "label": "Startup Ecosystem Insights - Examine startup ecosystems, funding rounds, and entrepreneurial success stories through data-driven visualizations."
+              },
+              {
+                "value": "Sustainability",
+                "label": "Sustainability Data Visualized - Explore data visualizations on sustainability efforts, environmental impact, and green innovations across industries."
+              },
+              {
+                "value": "Technology",
+                "label": "Technology Trends Visualized - Dive into technology visualizations highlighting industry trends, tech adoption rates, and innovation impacts."
+              },
+              {
+                "value": "Trade",
+                "label": "Global Trade Insights - Examine global trade data, supply chains, and economic exchanges between countries through interactive visualizations."
+              },
+              {
+                "value": "Transportation",
+                "label": "Transportation Data Trends - Analyze transportation data showing trends in infrastructure, commuting, and mobility innovations across the globe."
+              },
+              {
+                "value": "Travel",
+                "label": "Travel Trends Visualized - Discover travel trends, tourism statistics, and destination analytics through engaging visualizations."
+              },
+              {
+                "value": "Wealth",
+                "label": "Wealth Distribution Insights - Explore wealth distribution, financial health, and economic disparities through detailed visualizations."
+              },
+              {
+                "value": "Work",
+                "label": "Work and Employment Trends - Uncover data visualizations about work trends, labor markets, employment shifts, and the future of work globally."
               }
             ]
           }
@@ -164230,6 +163921,10 @@ export default {
                 "label": "All categories"
               },
               {
+                "value": "Agriculture",
+                "label": "Agricultural Data Insights - View data visualizations on agricultural production, farming practices, and the global food supply chain."
+              },
+              {
                 "value": "Automotive",
                 "label": "Automotive Data Insights - Explore a range of automotive data visualizations showcasing trends, innovations, and market dynamics in the automotive industry."
               },
@@ -164238,8 +163933,24 @@ export default {
                 "label": "Business Visualization Trends - Discover business visualizations covering market analysis, corporate strategies, and economic impacts across global industries."
               },
               {
+                "value": "Cities",
+                "label": "City Data Visualized - Discover data visualizations that highlight urban development, population growth, and infrastructure in cities around the world."
+              },
+              {
                 "value": "Climate",
                 "label": "Climate Data Visualized - Delve into climate change data visualizations that detail weather patterns, environmental impacts, and sustainability efforts worldwide."
+              },
+              {
+                "value": "Crime",
+                "label": "Crime Data Visualized - Analyze crime data and trends across regions, focusing on crime rates, types, and societal impacts through data visualizations."
+              },
+              {
+                "value": "Current Events",
+                "label": "Current Events Visualized - Stay informed with data visualizations that break down the latest news, political developments, and significant global events."
+              },
+              {
+                "value": "Debt",
+                "label": "Debt Data Visualizations - View data visualizations on global debt, national debt trends, and personal finance metrics affecting economies and individuals."
               },
               {
                 "value": "Demographics",
@@ -164250,12 +163961,28 @@ export default {
                 "label": "Economic Visualization Insights - View economic visualizations illustrating financial markets, economic policies, and global economic health."
               },
               {
+                "value": "Education",
+                "label": "Education Data Insights - Explore education data visualizations showcasing literacy rates, academic performance, and the impact of policies across regions."
+              },
+              {
                 "value": "Energy",
                 "label": "Energy Industry Visual Data - Discover the dynamics of global energy consumption, renewable sources, and energy market trends through vivid visualizations."
               },
               {
                 "value": "Entertainment",
                 "label": "Entertainment Industry Data - Explore data visualizations in the entertainment industry, covering everything from box office trends to streaming service analytics."
+              },
+              {
+                "value": "Food & Beverage",
+                "label": "Food & Beverage Insights - Discover visual data on food industry trends, beverage consumption, and the economics of food production and distribution globally."
+              },
+              {
+                "value": "Future",
+                "label": "Innovation in Data - Dive into innovation data visualizations highlighting technology advancements, R&D investments, and patent trends."
+              },
+              {
+                "value": "General Interest",
+                "label": "Diverse Data Visualizations - Explore a variety of data visualizations that don't neatly fit into any single category but offer unique insights."
               },
               {
                 "value": "Geopolitics",
@@ -164266,8 +163993,20 @@ export default {
                 "label": "Healthcare Insights Visualized - Analyze healthcare data visualizations spanning disease trends, healthcare services, and public health policies."
               },
               {
-                "value": "Innovation",
-                "label": "Innovation in Data - Dive into innovation data visualizations highlighting technology advancements, R&D investments, and patent trends."
+                "value": "History",
+                "label": "Historical Data Insights - Explore historical data visualizations that reveal key moments, timelines, and the evolution of societies and economies over time."
+              },
+              {
+                "value": "Housing",
+                "label": "Real Estate Market Insights - Explore real estate market trends, property values, and urban development through targeted data visualizations."
+              },
+              {
+                "value": "Infographic",
+                "label": "Diagrammatic Data Insights - Understand complex data through diagrams that simplify information across various topics and industries."
+              },
+              {
+                "value": "Investing",
+                "label": "Investment Insights - Explore data visualizations on investment trends, stock market insights, and financial strategies to grow your portfolio."
               },
               {
                 "value": "Maps",
@@ -164278,6 +164017,14 @@ export default {
                 "label": "Market Trends Visualized - Visualize market trends, financial data, and economic forecasts through comprehensive market visualizations."
               },
               {
+                "value": "Migration",
+                "label": "Migration Patterns Visualized - Visualize migration patterns, refugee flows, and population shifts across regions through detailed data visualizations."
+              },
+              {
+                "value": "Military",
+                "label": "Military Data Insights - Examine military data visualizations detailing defense budgets, global conflicts, and strategic military alliances."
+              },
+              {
                 "value": "Money",
                 "label": "Financial Data Visualized - Dive into financial visualizations depicting currency trends, investment flows, and banking statistics."
               },
@@ -164286,48 +164033,68 @@ export default {
                 "label": "Natural Resources Data - Explore visualizations of natural resources, detailing extraction, consumption, and conservation data."
               },
               {
+                "value": "Natural World",
+                "label": "Nature and Conservation Data - Delve into visualizations of ecological data, wildlife statistics, and conservation efforts around the globe."
+              },
+              {
+                "value": "People",
+                "label": "People Data Visualized - Discover visual data on famous personalities, public figures, and influential people across various industries and their global impact."
+              },
+              {
                 "value": "Politics",
                 "label": "Political Visual Insights - Analyze political trends, election results, and legislative impacts through detailed political visualizations."
+              },
+              {
+                "value": "Pop Culture",
+                "label": "Pop Culture Data Visualized - Explore data visualizations around the influence and trends of pop culture in media, music, fashion, and more."
               },
               {
                 "value": "Public Opinion",
                 "label": "Public Opinion Trends - Discover visualizations of public opinion polls, social trends, and cultural shifts across different regions."
               },
               {
-                "value": "Real Estate",
-                "label": "Real Estate Market Insights - Explore real estate market trends, property values, and urban development through targeted data visualizations."
-              },
-              {
-                "value": "Sports",
-                "label": "Sports Data Insights - Analyze sports data visualizations that showcase performance statistics, team rankings, and sports economics."
-              },
-              {
-                "value": "Technology",
-                "label": "Technology Trends Visualized - Dive into technology visualizations highlighting industry trends, tech adoption rates, and innovation impacts."
-              },
-              {
-                "value": "Wealth",
-                "label": "Wealth Distribution Insights - Explore wealth distribution, financial health, and economic disparities through detailed visualizations."
-              },
-              {
-                "value": "Travel",
-                "label": "Travel Trends Visualized - Discover travel trends, tourism statistics, and destination analytics through engaging visualizations."
-              },
-              {
-                "value": "Nature",
-                "label": "Nature and Conservation Data - Delve into visualizations of ecological data, wildlife statistics, and conservation efforts around the globe."
+                "value": "Society",
+                "label": "Society and Cultural Trends - Discover visual data that explores societal trends, cultural shifts, and social issues impacting communities globally."
               },
               {
                 "value": "Space",
                 "label": "Space Exploration Data - Explore the universe with space data visualizations covering planetary science, space missions, and astronomical discoveries."
               },
               {
-                "value": "Diagram",
-                "label": "Diagrammatic Data Insights - Understand complex data through diagrams that simplify information across various topics and industries."
+                "value": "Sports",
+                "label": "Sports Data Insights - Analyze sports data visualizations that showcase performance statistics, team rankings, and sports economics."
               },
               {
-                "value": "Other",
-                "label": "Diverse Data Visualizations - Explore a variety of data visualizations that don't neatly fit into any single category but offer unique insights."
+                "value": "Startups",
+                "label": "Startup Ecosystem Insights - Examine startup ecosystems, funding rounds, and entrepreneurial success stories through data-driven visualizations."
+              },
+              {
+                "value": "Sustainability",
+                "label": "Sustainability Data Visualized - Explore data visualizations on sustainability efforts, environmental impact, and green innovations across industries."
+              },
+              {
+                "value": "Technology",
+                "label": "Technology Trends Visualized - Dive into technology visualizations highlighting industry trends, tech adoption rates, and innovation impacts."
+              },
+              {
+                "value": "Trade",
+                "label": "Global Trade Insights - Examine global trade data, supply chains, and economic exchanges between countries through interactive visualizations."
+              },
+              {
+                "value": "Transportation",
+                "label": "Transportation Data Trends - Analyze transportation data showing trends in infrastructure, commuting, and mobility innovations across the globe."
+              },
+              {
+                "value": "Travel",
+                "label": "Travel Trends Visualized - Discover travel trends, tourism statistics, and destination analytics through engaging visualizations."
+              },
+              {
+                "value": "Wealth",
+                "label": "Wealth Distribution Insights - Explore wealth distribution, financial health, and economic disparities through detailed visualizations."
+              },
+              {
+                "value": "Work",
+                "label": "Work and Employment Trends - Uncover data visualizations about work trends, labor markets, employment shifts, and the future of work globally."
               }
             ]
           }
@@ -165314,6 +165081,75 @@ export default {
     "url": "webcatalog.io/en/desktop",
     "lang": "en"
   },
+  "webnovel": {
+    "routes": {
+      "/ranking/:type?": {
+        "path": "/ranking/:type?",
+        "categories": [
+          "reading"
+        ],
+        "example": "/webnovel/ranking",
+        "parameters": {
+          "type": {
+            "description": "Novel ranking type.",
+            "default": "power",
+            "options": [
+              {
+                "value": "power",
+                "label": "power"
+              },
+              {
+                "value": "trending",
+                "label": "trending"
+              },
+              {
+                "value": "collect",
+                "label": "collect"
+              },
+              {
+                "value": "popular",
+                "label": "popular"
+              },
+              {
+                "value": "update",
+                "label": "update"
+              },
+              {
+                "value": "active",
+                "label": "active"
+              },
+              {
+                "value": "fandom",
+                "label": "fandom"
+              }
+            ]
+          }
+        },
+        "name": "Novel rankings",
+        "maintainers": [
+          "DIYgod"
+        ],
+        "radar": [
+          {
+            "source": [
+              "webnovel.com/ranking"
+            ],
+            "target": "/ranking"
+          }
+        ],
+        "features": {
+          "requirePuppeteer": true,
+          "antiCrawler": true
+        },
+        "location": "ranking.tsx",
+        "module": () => import('@/routes/webnovel/ranking.tsx')
+      }
+    },
+    "apiRoutes": {},
+    "name": "WebNovel",
+    "url": "webnovel.com",
+    "lang": "en"
+  },
   "webtoons": {
     "routes": {
       "/:lang/:category/:name/:id": {
@@ -165347,30 +165183,6 @@ export default {
   },
   "wechat": {
     "routes": {
-      "/wechat2rss/:id": {
-        "path": "/wechat2rss/:id",
-        "categories": [
-          "new-media"
-        ],
-        "example": "/wechat/wechat2rss/5b925323244e9737c39285596c53e3a2f4a30774",
-        "parameters": {
-          "id": "公众号 id，打开 `https://wechat2rss.xlab.app/posts/list/`，在 URL 中找到 id；注意不是公众号页的 id，而是订阅的 id"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "name": "公众号（Wechat2RSS 来源）",
-        "maintainers": [
-          "TonyRL"
-        ],
-        "location": "wechat2rss.ts",
-        "module": () => import('@/routes/wechat/wechat2rss.ts')
-      },
       "/announce": {
         "path": "/announce",
         "categories": [
@@ -165619,6 +165431,30 @@ export default {
         ],
         "location": "uread.ts",
         "module": () => import('@/routes/wechat/uread.ts')
+      },
+      "/wechat2rss/:id": {
+        "path": "/wechat2rss/:id",
+        "categories": [
+          "new-media"
+        ],
+        "example": "/wechat/wechat2rss/5b925323244e9737c39285596c53e3a2f4a30774",
+        "parameters": {
+          "id": "公众号 id，打开 `https://wechat2rss.xlab.app/posts/list/`，在 URL 中找到 id；注意不是公众号页的 id，而是订阅的 id"
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "name": "公众号（Wechat2RSS 来源）",
+        "maintainers": [
+          "TonyRL"
+        ],
+        "location": "wechat2rss.ts",
+        "module": () => import('@/routes/wechat/wechat2rss.ts')
       }
     },
     "apiRoutes": {},
@@ -165626,6 +165462,32 @@ export default {
     "url": "posts.careerengine.us",
     "description": "::: tip\n公众号直接抓取困难，故目前提供几种间接抓取方案，请自行选择\n:::",
     "lang": "zh-CN"
+  },
+  "weekendhk": {
+    "routes": {
+      "/": {
+        "path": "/",
+        "example": "/weekendhk",
+        "radar": [
+          {
+            "source": [
+              "weekendhk.com/"
+            ]
+          }
+        ],
+        "name": "最新文章",
+        "maintainers": [
+          "TonyRL"
+        ],
+        "url": "weekendhk.com/",
+        "location": "posts.ts",
+        "module": () => import('@/routes/weekendhk/posts.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "新假期周刊",
+    "url": "weekendhk.com",
+    "lang": "zh-HK"
   },
   "wegene": {
     "routes": {
@@ -166085,7 +165947,7 @@ export default {
     "apiRoutes": {},
     "name": "微博",
     "url": "weibo.com",
-    "description": "::: warning\n微博会针对请求的来源地区返回不同的结果。一个已知的例子为：部分视频因未知原因仅限中国大陆境内访问 (CDN 域名为 `locallimit.us.sinaimg.cn` 而非 `f.video.weibocdn.com`)。若一条微博含有这种视频且 RSSHub 实例部署在境外，抓取到的微博可能不含视频。将 RSSHub 部署在境内有助于抓取这种视频，但阅读器也必须处于境内网络环境以加载视频。\n:::\n\n::: warning\n大部分路由均需要 Cookies 才能获取。优先使用 `WEIBO_COOKIES`；未设置时尝试使用 Puppeteer 获取访客 Cookies。部分路由不支持访客访问，则必须设置 `WEIBO_COOKIES`，详见各个路由的文档。\n:::\n\n对于微博内容，在 `routeParams` 参数中以 query string 格式指定选项，可以控制输出的样式\n\n| 键                         | 含义                                                               | 接受的值       | 默认值                              |\n| -------------------------- | ------------------------------------------------------------------ | -------------- | ----------------------------------- |\n| readable                   | 是否开启细节排版可读性优化                                         | 0/1/true/false | false                               |\n| authorNameBold             | 是否加粗作者名字                                                   | 0/1/true/false | false                               |\n| showAuthorInTitle          | 是否在标题处显示作者                                               | 0/1/true/false | false（`/weibo/keyword/`中为 true） |\n| showAuthorInDesc           | 是否在正文处显示作者                                               | 0/1/true/false | false（`/weibo/keyword/`中为 true） |\n| showAuthorAvatarInDesc     | 是否在正文处显示作者头像（若阅读器会提取正文图片，不建议开启）     | 0/1/true/false | false                               |\n| showEmojiForRetweet        | 显示 “🔁” 取代 “转发” 两个字                                       | 0/1/true/false | false                               |\n| showRetweetTextInTitle     | 在标题出显示转发评论（置为 false 则在标题只显示被转发微博）        | 0/1/true/false | true                                |\n| addLinkForPics             | 为图片添加可点击的链接                                             | 0/1/true/false | false                               |\n| showTimestampInDescription | 在正文处显示被转发微博的时间戳                                     | 0/1/true/false | false                               |\n| widthOfPics                | 微博配图宽（生效取决于阅读器）                                     | 不指定 / 数字  | 不指定                              |\n| heightOfPics               | 微博配图高（生效取决于阅读器）                                     | 不指定 / 数字  | 不指定                              |\n| sizeOfAuthorAvatar         | 作者头像大小                                                       | 数字           | 48                                  |\n| displayVideo               | 是否直接显示微博视频和 Live Photo，只在博主或个人时间线 RSS 中有效 | 0/1/true/false | true                                |\n| displayArticle             | 是否直接显示微博文章，只在博主或个人时间线 RSS 中有效              | 0/1/true/false | false                               |\n| displayComments            | 是否直接显示热门评论，只在博主或个人时间线 RSS 中有效              | 0/1/true/false | false                               |\n| showEmojiInDescription     | 是否展示正文和评论中的微博表情，关闭则替换为 `[表情名]`            | 0/1/true/false | true                                |\n| showLinkIconInDescription  | 是否展示正文和评论中的链接图标                                     | 0/1/true/false | true                                |\n| preferMobileLink           | 是否使用移动版链接（默认使用 PC 版）                               | 0/1/true/false | false                               |\n| showRetweeted              | 是否显示转发的微博                                                 | 0/1/true/false | true                                |\n| showBloggerIcons           | 是否显示评论中博主的标志，只在显示热门评论时有效                   | 0/1/true/false | false                               |\n\n指定更多与默认值不同的参数选项可以改善 RSS 的可读性，如\n\n<https://rsshub.app/weibo/user/1642909335/readable=1&authorNameBold=1&showAuthorInTitle=1&showAuthorInDesc=1&showAuthorAvatarInDesc=1&showEmojiForRetweet=1&showRetweetTextInTitle=0&addLinkForPics=1&showTimestampInDescription=1&showTimestampInDescription=1&heightOfPics=150>\n\n的效果为\n\n<img loading=\"lazy\" src=\"/img/readable-weibo.png\" alt=\"微博小秘书的可读微博 RSS\" />",
+    "description": "::: warning\n微博会针对请求的来源地区返回不同的结果。一个已知的例子为：部分视频因未知原因仅限中国大陆境内访问 (CDN 域名为 `locallimit.us.sinaimg.cn` 而非 `f.video.weibocdn.com`)。若一条微博含有这种视频且 RSSHub 实例部署在境外，抓取到的微博可能不含视频。将 RSSHub 部署在境内有助于抓取这种视频，但阅读器也必须处于境内网络环境以加载视频。\n\n若阅读器中已显示视频但无法播放，请检查浏览器的网络请求：\n\n- 普通视频：若 `f.video.weibocdn.com` 返回 403，请检查阅读器是否省略了 `Referer`。微博可能要求请求来自微博页面。自建实例可参考[多媒体处理](https://docs.rsshub.app/zh/guide/parameters#多媒体处理)，通过 `multimedia_hotlink_template` 将视频请求转发给能设置微博 `Referer` 的代理。\n- Live Photo：若 `.mov` 文件能下载但无法在阅读器中播放，请检查浏览器是否支持该视频格式，或用本地播放器打开。\n\n:::\n\n::: warning\n大部分路由均需要 Cookies 才能获取。优先使用 `WEIBO_COOKIES`；未设置时尝试使用 Puppeteer 获取访客 Cookies。部分路由不支持访客访问，则必须设置 `WEIBO_COOKIES`，详见各个路由的文档。\n:::\n\n对于微博内容，在 `routeParams` 参数中以 query string 格式指定选项，可以控制输出的样式\n\n| 键                         | 含义                                                               | 接受的值       | 默认值                              |\n| -------------------------- | ------------------------------------------------------------------ | -------------- | ----------------------------------- |\n| readable                   | 是否开启细节排版可读性优化                                         | 0/1/true/false | false                               |\n| authorNameBold             | 是否加粗作者名字                                                   | 0/1/true/false | false                               |\n| showAuthorInTitle          | 是否在标题处显示作者                                               | 0/1/true/false | false（`/weibo/keyword/`中为 true） |\n| showAuthorInDesc           | 是否在正文处显示作者                                               | 0/1/true/false | false（`/weibo/keyword/`中为 true） |\n| showAuthorAvatarInDesc     | 是否在正文处显示作者头像（若阅读器会提取正文图片，不建议开启）     | 0/1/true/false | false                               |\n| showEmojiForRetweet        | 显示 “🔁” 取代 “转发” 两个字                                       | 0/1/true/false | false                               |\n| showRetweetTextInTitle     | 在标题出显示转发评论（置为 false 则在标题只显示被转发微博）        | 0/1/true/false | true                                |\n| addLinkForPics             | 为图片添加可点击的链接                                             | 0/1/true/false | false                               |\n| showTimestampInDescription | 在正文处显示被转发微博的时间戳                                     | 0/1/true/false | false                               |\n| widthOfPics                | 微博配图宽（生效取决于阅读器）                                     | 不指定 / 数字  | 不指定                              |\n| heightOfPics               | 微博配图高（生效取决于阅读器）                                     | 不指定 / 数字  | 不指定                              |\n| sizeOfAuthorAvatar         | 作者头像大小                                                       | 数字           | 48                                  |\n| displayVideo               | 是否直接显示微博视频和 Live Photo，只在博主或个人时间线 RSS 中有效 | 0/1/true/false | true                                |\n| displayArticle             | 是否直接显示微博文章，只在博主或个人时间线 RSS 中有效              | 0/1/true/false | false                               |\n| displayComments            | 是否直接显示热门评论，只在博主或个人时间线 RSS 中有效              | 0/1/true/false | false                               |\n| showEmojiInDescription     | 是否展示正文和评论中的微博表情，关闭则替换为 `[表情名]`            | 0/1/true/false | true                                |\n| showLinkIconInDescription  | 是否展示正文和评论中的链接图标                                     | 0/1/true/false | true                                |\n| preferMobileLink           | 是否使用移动版链接（默认使用 PC 版）                               | 0/1/true/false | false                               |\n| showRetweeted              | 是否显示转发的微博                                                 | 0/1/true/false | true                                |\n| showBloggerIcons           | 是否显示评论中博主的标志，只在显示热门评论时有效                   | 0/1/true/false | false                               |\n\n指定更多与默认值不同的参数选项可以改善 RSS 的可读性，如\n\n<https://rsshub.app/weibo/user/1642909335/readable=1&authorNameBold=1&showAuthorInTitle=1&showAuthorInDesc=1&showAuthorAvatarInDesc=1&showEmojiForRetweet=1&showRetweetTextInTitle=0&addLinkForPics=1&showTimestampInDescription=1&showTimestampInDescription=1&heightOfPics=150>\n\n的效果为\n\n<img loading=\"lazy\" src=\"/img/readable-weibo.png\" alt=\"微博小秘书的可读微博 RSS\" />",
     "lang": "zh-CN"
   },
   "weidian": {
@@ -168374,7 +168236,7 @@ export default {
         "maintainers": [
           "mocusez"
         ],
-        "description": "::: warning\n有些内容需使用校园网或 VPN 访问知行网获取\n:::\n\n| 通知公告 | 新闻动态 | 规章制度 | 竞赛结果公示 | 竞赛获奖通知 | 竞赛信息 | 公开公示 |\n| :------: | :------: | :------: | :----------: | :----------: | :------: | :------: |\n|   tzgg   |   xwdt   |   gzzd   |     jggs     |     jsjg     |   jsxx   |   gkgs   |",
+        "description": "::: warning\n有些内容需使用校园网或 VPN 访问知行网获取\n:::\n\n| 通知公告 | 工作动态 | 竞赛结果公示 | 竞赛获奖通知 | 竞赛信息 | 公开公示 |\n| :------: | :------: | :----------: | :----------: | :------: | :------: |\n|   tzgg   |   gzdt   |     jggs     |     jsjg     |   jsxx   |   gkgs   |",
         "location": "jwc.ts",
         "module": () => import('@/routes/xaut/jwc.ts')
       },
@@ -170094,7 +169956,7 @@ export default {
         ],
         "example": "/xmut/jwc/bkjw/jxyx",
         "parameters": {
-          "category": "分类如下表"
+          "category": "分类如下表，默认为 `jxyx`"
         },
         "name": "本科生教务处",
         "maintainers": [
@@ -170111,13 +169973,13 @@ export default {
         ],
         "example": "/xmut/jwc/yjjw/tzgg",
         "parameters": {
-          "category": "分类如下表"
+          "category": "分类如下表，默认为 `tzgg`"
         },
         "name": "研究生处",
         "maintainers": [
           "icecliffs"
         ],
-        "description": "| 通知公告 | 新闻动态 | 学术研究 | 工作简讯 |\n| :------: | :------: | :------: | :------: |\n|   tzgg   |   xwdt   |   xstj   |   yjsjw  |",
+        "description": "| 通知公告 | 新闻动态 | 学术研究 | 工作简讯 |\n| :------: | :------: | :------: | :------: |\n|   tzgg   |   xwdt   |   xstj   |   gzjx   |",
         "location": "jwc/yjs.ts",
         "module": () => import('@/routes/xmut/jwc/yjs.ts')
       }
@@ -171209,28 +171071,6 @@ export default {
   },
   "xyzrank": {
     "routes": {
-      "/": {
-        "path": "/",
-        "categories": [
-          "multimedia"
-        ],
-        "example": "/xyzrank",
-        "radar": [
-          {
-            "source": [
-              "xyzrank.com/"
-            ],
-            "target": "/"
-          }
-        ],
-        "name": "热门节目",
-        "maintainers": [
-          "nczitzk"
-        ],
-        "url": "xyzrank.com/",
-        "location": "index.tsx",
-        "module": () => import('@/routes/xyzrank/index.tsx')
-      },
       "/hot-episodes-new": {
         "path": "/hot-episodes-new",
         "categories": [
@@ -171274,6 +171114,28 @@ export default {
         "url": "xyzrank.com/",
         "location": "hot-podcasts.ts",
         "module": () => import('@/routes/xyzrank/hot-podcasts.ts')
+      },
+      "/": {
+        "path": "/",
+        "categories": [
+          "multimedia"
+        ],
+        "example": "/xyzrank",
+        "radar": [
+          {
+            "source": [
+              "xyzrank.com/"
+            ],
+            "target": "/"
+          }
+        ],
+        "name": "热门节目",
+        "maintainers": [
+          "nczitzk"
+        ],
+        "url": "xyzrank.com/",
+        "location": "index.tsx",
+        "module": () => import('@/routes/xyzrank/index.tsx')
       },
       "/new-podcasts": {
         "path": "/new-podcasts",
@@ -173103,106 +172965,6 @@ export default {
   },
   "youtube": {
     "routes": {
-      "/live/:username/:embed?": {
-        "path": "/live/:username/:embed?",
-        "categories": [
-          "live"
-        ],
-        "view": 3,
-        "example": "/youtube/live/@GawrGura",
-        "parameters": {
-          "username": "YouTube handle or channel id",
-          "embed": "Default to embed the video, set to any value to disable embedding"
-        },
-        "radar": [
-          {
-            "source": [
-              "www.youtube.com/:username/streams",
-              "www.youtube.com/channel/:username/streams"
-            ],
-            "target": "/live/:username"
-          }
-        ],
-        "name": "Live",
-        "maintainers": [
-          "sussurr127",
-          "ouuan"
-        ],
-        "description": "::: tip\nEvery stream is categorized as `live`, `upcoming` or `completed`, so a single state can be picked out with the `filter_category` and `filterout_category` [common parameters](https://docs.rsshub.app/guide/parameters#filtering). For example, `/youtube/live/@GawrGura?filterout_category=completed` only tracks streams that are live or about to start.\n:::",
-        "location": "live.ts",
-        "module": () => import('@/routes/youtube/live.ts')
-      },
-      "/shows/:username": {
-        "path": "/shows/:username",
-        "categories": [
-          "social-media"
-        ],
-        "example": "/youtube/shows/@LinusTechTips",
-        "parameters": {
-          "username": "YouTube handle or channel id"
-        },
-        "radar": [
-          {
-            "source": [
-              "www.youtube.com/:username/shows",
-              "www.youtube.com/channel/:username/shows"
-            ],
-            "target": "/shows/:username"
-          }
-        ],
-        "name": "Shows",
-        "maintainers": [
-          "TonyRL"
-        ],
-        "location": "shows.ts",
-        "module": () => import('@/routes/youtube/shows.ts')
-      },
-      "/subscriptions/:embed?": {
-        "path": "/subscriptions/:embed?",
-        "categories": [
-          "social-media"
-        ],
-        "example": "/youtube/subscriptions",
-        "parameters": {
-          "embed": "Default to embed the video, set to any value to disable embedding"
-        },
-        "features": {
-          "requireConfig": [
-            {
-              "name": "YOUTUBE_KEY",
-              "description": ""
-            },
-            {
-              "name": "YOUTUBE_CLIENT_ID",
-              "description": ""
-            },
-            {
-              "name": "YOUTUBE_CLIENT_SECRET",
-              "description": ""
-            },
-            {
-              "name": "YOUTUBE_REFRESH_TOKEN",
-              "description": ""
-            }
-          ]
-        },
-        "radar": [
-          {
-            "source": [
-              "www.youtube.com/feed/subscriptions",
-              "www.youtube.com/feed/channels"
-            ],
-            "target": "/subscriptions"
-          }
-        ],
-        "name": "Subscriptions",
-        "maintainers": [
-          "TonyRL"
-        ],
-        "url": "www.youtube.com/feed/subscriptions",
-        "location": "subscriptions.ts",
-        "module": () => import('@/routes/youtube/subscriptions.ts')
-      },
       "/channel/:id/:routeParams?": {
         "path": "/channel/:id/:routeParams?",
         "categories": [
@@ -173317,6 +173079,35 @@ export default {
         "location": "custom.ts",
         "module": () => import('@/routes/youtube/custom.ts')
       },
+      "/live/:username/:embed?": {
+        "path": "/live/:username/:embed?",
+        "categories": [
+          "live"
+        ],
+        "view": 3,
+        "example": "/youtube/live/@GawrGura",
+        "parameters": {
+          "username": "YouTube handle or channel id",
+          "embed": "Default to embed the video, set to any value to disable embedding"
+        },
+        "radar": [
+          {
+            "source": [
+              "www.youtube.com/:username/streams",
+              "www.youtube.com/channel/:username/streams"
+            ],
+            "target": "/live/:username"
+          }
+        ],
+        "name": "Live",
+        "maintainers": [
+          "sussurr127",
+          "ouuan"
+        ],
+        "description": "::: tip\nEvery stream is categorized as `live`, `upcoming` or `completed`, so a single state can be picked out with the `filter_category` and `filterout_category` [common parameters](https://docs.rsshub.app/guide/parameters#filtering). For example, `/youtube/live/@GawrGura?filterout_category=completed` only tracks streams that are live or about to start.\n:::",
+        "location": "live.ts",
+        "module": () => import('@/routes/youtube/live.ts')
+      },
       "/playlist/:id/:embed?": {
         "path": "/playlist/:id/:embed?",
         "categories": [
@@ -173348,6 +173139,77 @@ export default {
         ],
         "location": "playlist.ts",
         "module": () => import('@/routes/youtube/playlist.ts')
+      },
+      "/shows/:username": {
+        "path": "/shows/:username",
+        "categories": [
+          "social-media"
+        ],
+        "example": "/youtube/shows/@LinusTechTips",
+        "parameters": {
+          "username": "YouTube handle or channel id"
+        },
+        "radar": [
+          {
+            "source": [
+              "www.youtube.com/:username/shows",
+              "www.youtube.com/channel/:username/shows"
+            ],
+            "target": "/shows/:username"
+          }
+        ],
+        "name": "Shows",
+        "maintainers": [
+          "TonyRL"
+        ],
+        "location": "shows.ts",
+        "module": () => import('@/routes/youtube/shows.ts')
+      },
+      "/subscriptions/:embed?": {
+        "path": "/subscriptions/:embed?",
+        "categories": [
+          "social-media"
+        ],
+        "example": "/youtube/subscriptions",
+        "parameters": {
+          "embed": "Default to embed the video, set to any value to disable embedding"
+        },
+        "features": {
+          "requireConfig": [
+            {
+              "name": "YOUTUBE_KEY",
+              "description": ""
+            },
+            {
+              "name": "YOUTUBE_CLIENT_ID",
+              "description": ""
+            },
+            {
+              "name": "YOUTUBE_CLIENT_SECRET",
+              "description": ""
+            },
+            {
+              "name": "YOUTUBE_REFRESH_TOKEN",
+              "description": ""
+            }
+          ]
+        },
+        "radar": [
+          {
+            "source": [
+              "www.youtube.com/feed/subscriptions",
+              "www.youtube.com/feed/channels"
+            ],
+            "target": "/subscriptions"
+          }
+        ],
+        "name": "Subscriptions",
+        "maintainers": [
+          "TonyRL"
+        ],
+        "url": "www.youtube.com/feed/subscriptions",
+        "location": "subscriptions.ts",
+        "module": () => import('@/routes/youtube/subscriptions.ts')
       },
       "/user/:username/:routeParams?": {
         "path": "/user/:username/:routeParams?",
@@ -174567,7 +174429,7 @@ export default {
         "maintainers": [
           "nczitzk"
         ],
-        "description": "查看 **精选** 分类下的全部内容，其他参数选择默认，可直接使用路由 [`/zcool/discover/0`](https://rsshub.app/zcool/discover/0)\n\n查看 **精选** 分类下的 **运营设计** 子分类全部内容，其他参数选择默认，可直接使用路由 [`/zcool/discover/0/617`](https://rsshub.app/zcool/discover/0/617)\n\n在 **精选** 分类下的 **运营设计** 子分类全部内容基础上，筛选出有 **视频**，可直接使用路由 [`/zcool/discover/0/617/1`](https://rsshub.app/zcool/discover/0/617/1)\n\n在 **精选** 分类下的 **运营设计** 子分类全部内容基础上，筛选出有 **视频**，且城市选择 **北京**，可直接使用路由 [`/zcool/discover/0/617/1/北京`](https://rsshub.app/zcool/discover/0/617/1/北京)\n\n::: tip\n下方仅提供 **分类及其子分类** 参数的代码。**学校** 参数的代码可以在 [站酷发现页](https://www.zcool.com.cn/discover) 中选择跳转后，从浏览器地址栏中找到。\n:::\n\n分类 cate\n\n| 精选 | 平面 | 插画 | UI | 网页 | 摄影 | 三维 | 影视 | 空间 | 工业 / 产品 | 动漫 | 纯艺术 | 手工艺 | 服装 | 其他 |\n| ---- | ---- | ---- | -- | ---- | ---- | ---- | ---- | ---- | ----------- | ---- | ------ | ------ | ---- | ---- |\n| 0    | 8    | 1    | 17 | 607  | 33   | 24   | 610  | 609  | 499         | 608  | 612    | 611    | 613  | 44   |\n\n子分类 subCate\n\n精选 0\n\n| 运营设计 | 包装 | 动画 / 影视 | 人像摄影 | 商业插画 | 电商 | APP 界面 | 艺术插画 | 家装设计 | 海报 | 文章   |\n| -------- | ---- | ----------- | -------- | -------- | ---- | -------- | -------- | -------- | ---- | ------ |\n| 617      | 9    | 30          | 34       | 2        | 616  | 757      | 292      | 637      | 10   | 809824 |\n\n平面 8\n\n| 包装 | 海报 | 品牌 | IP 形象 | 字体 / 字形 | Logo | 书籍 / 画册 | 宣传物料 | 图案 | 信息图表 | PPT/Keynote | 其他平面 | 文章 |\n| ---- | ---- | ---- | ------- | ----------- | ---- | ----------- | -------- | ---- | -------- | ----------- | -------- | ---- |\n| 9    | 10   | 15   | 779     | 14          | 13   | 12          | 534      | 624  | 625      | 626         | 11       | 809  |\n\n插画 1\n\n| 商业插画 | 概念设定 | 游戏原画 | 绘本 | 儿童插画 | 艺术插画 | 创作习作 | 新锐潮流插画 | 像素画 | 文章 |\n| -------- | -------- | -------- | ---- | -------- | -------- | -------- | ------------ | ------ | ---- |\n| 2        | 5        | 685      | 631  | 684      | 292      | 7        | 3            | 4      | 819  |\n\nUI 17\n\n| APP 界面 | 游戏 UI | 软件界面 | 图标 | 主题 / 皮肤 | 交互 / UE | 动效设计 | 闪屏 / 壁纸 | 其他 UI | 文章 |\n| -------- | ------- | -------- | ---- | ----------- | --------- | -------- | ----------- | ------- | ---- |\n| 757      | 692     | 621      | 20   | 19          | 623       | 797      | 21          | 23      | 822  |\n\n网页 607\n\n| 电商 | 企业官网 | 游戏 / 娱乐 | 运营设计 | 移动端网页 | 门户网站 | 个人网站 | 其他网页 | 文章 |\n| ---- | -------- | ----------- | -------- | ---------- | -------- | -------- | -------- | ---- |\n| 616  | 614      | 693         | 617      | 777        | 615      | 618      | 620      | 823  |\n\n摄影 33\n\n| 人像摄影 | 风光摄影 | 人文 / 纪实摄影 | 美食摄影 | 产品摄影 | 环境 / 建筑摄影 | 时尚 / 艺术摄影 | 修图 / 后期 | 宠物摄影 | 婚礼摄影 | 其他摄影 | 文章 |\n| -------- | -------- | --------------- | -------- | -------- | --------------- | --------------- | ----------- | -------- | -------- | -------- | ---- |\n| 34       | 35       | 36              | 825      | 686      | 38              | 800             | 687         | 40       | 808      | 43       | 810  |\n\n三维 24\n\n| 动画 / 影视 | 机械 / 交通 | 人物 / 生物 | 产品 | 场景 | 建筑 / 空间 | 其他三维 | 文章 |\n| ----------- | ----------- | ----------- | ---- | ---- | ----------- | -------- | ---- |\n| 30          | 25          | 27          | 807  | 26   | 29          | 32       | 818  |\n\n影视 610\n\n| 短片 | Motion Graphic | 宣传片 | 影视后期 | 栏目片头 | MV  | 设定 / 分镜 | 其他影视 | 文章 |\n| ---- | -------------- | ------ | -------- | -------- | --- | ----------- | -------- | ---- |\n| 645  | 649            | 804    | 646      | 647      | 644 | 650         | 651      | 817  |\n\n空间 609\n\n| 家装设计 | 酒店餐饮设计 | 商业空间设计 | 建筑设计 | 舞台美术 | 展陈设计 | 景观设计 | 其他空间 | 文章 |\n| -------- | ------------ | ------------ | -------- | -------- | -------- | -------- | -------- | ---- |\n| 637      | 811          | 641          | 636      | 638      | 639      | 640      | 642      | 812  |\n\n工业 / 产品 499\n\n| 生活用品 | 电子产品 | 交通工具 | 工业用品 / 机械 | 人机交互 | 玩具 | 其他工业 / 产品 | 文章 |\n| -------- | -------- | -------- | --------------- | -------- | ---- | --------------- | ---- |\n| 508      | 506      | 509      | 511             | 510      | 689  | 514             | 813  |\n\n动漫 608\n\n| 短篇 / 格漫 | 中 / 长篇漫画 | 网络表情 | 单幅漫画 | 动画片 | 其他动漫 | 文章 |\n| ----------- | ------------- | -------- | -------- | ------ | -------- | ---- |\n| 628         | 629           | 632      | 627      | 633    | 635      | 820  |\n\n纯艺术 612\n\n| 绘画 | 雕塑 | 书法 | 实验艺术 | 文章 |\n| ---- | ---- | ---- | -------- | ---- |\n| 659  | 662  | 668  | 657      | 821  |\n\n手工艺 611\n\n| 工艺品设计 | 手办 / 模玩 | 首饰设计 | 其他手工艺 | 文章 |\n| ---------- | ----------- | -------- | ---------- | ---- |\n| 654        | 656         | 756      | 658        | 816  |\n\n服装 613\n\n| 休闲 / 流行服饰 | 正装 / 礼服 | 传统 / 民族服饰 | 配饰 | 鞋履设计 | 儿童服饰 | 其他服装 | 文章 |\n| --------------- | ----------- | --------------- | ---- | -------- | -------- | -------- | ---- |\n| 672             | 671         | 814             | 677  | 676      | 673      | 680      | 815  |\n\n其他 44\n\n| 文案 / 策划 | VR 设计 | 独立游戏 | 其他 | 文章 |\n| ----------- | ------- | -------- | ---- | ---- |\n| 417         | 798     | 683      | 45   | 824  |\n\n推荐等级 recommendLevel\n\n| 全部 | 编辑精选 | 首页推荐 | 全部推荐 |\n| ---- | -------- | -------- | -------- |\n| 0    | 2        | 3        | 1        |",
+        "description": "查看 **精选** 分类下的全部内容，其他参数选择默认，可直接使用路由 [`/zcool/discover/0`](https://rsshub.app/zcool/discover/0)\n\n查看 **精选** 分类下的 **运营设计** 子分类全部内容，其他参数选择默认，可直接使用路由 [`/zcool/discover/0/617`](https://rsshub.app/zcool/discover/0/617)\n\n在 **精选** 分类下的 **运营设计** 子分类全部内容基础上，筛选出有 **视频**，可直接使用路由 [`/zcool/discover/0/617/1`](https://rsshub.app/zcool/discover/0/617/1)\n\n在 **精选** 分类下的 **运营设计** 子分类全部内容基础上，筛选出有 **视频**，且城市选择 **北京**，可直接使用路由 [`/zcool/discover/0/617/1/北京`](https://rsshub.app/zcool/discover/0/617/1/北京)\n\n::: tip\n下方仅提供 **分类及其子分类** 参数的代码。**学校** 参数的代码可以在 [站酷发现页](https://www.zcool.com.cn/discover) 中选择跳转后，从浏览器地址栏中找到。\n:::\n\n分类 cate\n\n| 精选 | 平面 | 插画 | UI | 网页 | 摄影 | 三维 | 影视 | 空间 | 工业 / 产品 | 动漫 | 纯艺术 | 手工艺 | 服装 | 其他 | AI 创作 |\n| ---- | ---- | ---- | -- | ---- | ---- | ---- | ---- | ---- | ----------- | ---- | ------ | ------ | ---- | ---- | ------- |\n| 0    | 8    | 1    | 17 | 607  | 33   | 24   | 610  | 609  | 499         | 608  | 612    | 611    | 613  | 44   | 827     |\n\n子分类 subCate\n\n精选 0\n\n| 运营设计 | 包装 | 动画 / 影视 | 人像摄影 | 商业插画 | 电商 | APP 界面 | 艺术插画 | 家装设计 | 海报 | 文章   |\n| -------- | ---- | ----------- | -------- | -------- | ---- | -------- | -------- | -------- | ---- | ------ |\n| 617      | 9    | 30          | 34       | 2        | 616  | 757      | 292      | 637      | 10   | 809824 |\n\n平面 8\n\n| 包装 | 海报 | 品牌 | IP 形象 | 字体 / 字形 | Logo | 书籍 / 画册 | 宣传物料 | 图案 | 信息图表 | PPT/Keynote | 其他平面 | 文章 |\n| ---- | ---- | ---- | ------- | ----------- | ---- | ----------- | -------- | ---- | -------- | ----------- | -------- | ---- |\n| 9    | 10   | 15   | 779     | 14          | 13   | 12          | 534      | 624  | 625      | 626         | 11       | 809  |\n\n插画 1\n\n| 商业插画 | 概念设定 | 游戏原画 | 绘本 | 儿童插画 | 艺术插画 | 创作习作 | 新锐潮流插画 | 像素画 | 文章 |\n| -------- | -------- | -------- | ---- | -------- | -------- | -------- | ------------ | ------ | ---- |\n| 2        | 5        | 685      | 631  | 684      | 292      | 7        | 3            | 4      | 819  |\n\nUI 17\n\n| APP 界面 | 游戏 UI | 软件界面 | 图标 | 主题 / 皮肤 | 交互 / UE | 动效设计 | 闪屏 / 壁纸 | 其他 UI | 文章 |\n| -------- | ------- | -------- | ---- | ----------- | --------- | -------- | ----------- | ------- | ---- |\n| 757      | 692     | 621      | 20   | 19          | 623       | 797      | 21          | 23      | 822  |\n\n网页 607\n\n| 电商 | 企业官网 | 游戏 / 娱乐 | 运营设计 | 移动端网页 | 门户网站 | 个人网站 | 其他网页 | 文章 |\n| ---- | -------- | ----------- | -------- | ---------- | -------- | -------- | -------- | ---- |\n| 616  | 614      | 693         | 617      | 777        | 615      | 618      | 620      | 823  |\n\n摄影 33\n\n| 人像摄影 | 风光摄影 | 人文 / 纪实摄影 | 美食摄影 | 产品摄影 | 环境 / 建筑摄影 | 时尚 / 艺术摄影 | 修图 / 后期 | 宠物摄影 | 婚礼摄影 | 其他摄影 | 文章 |\n| -------- | -------- | --------------- | -------- | -------- | --------------- | --------------- | ----------- | -------- | -------- | -------- | ---- |\n| 34       | 35       | 36              | 825      | 686      | 38              | 800             | 687         | 40       | 808      | 43       | 810  |\n\n三维 24\n\n| 动画 / 影视 | 机械 / 交通 | 人物 / 生物 | 产品 | 场景 | 建筑 / 空间 | 其他三维 | 文章 |\n| ----------- | ----------- | ----------- | ---- | ---- | ----------- | -------- | ---- |\n| 30          | 25          | 27          | 807  | 26   | 29          | 32       | 818  |\n\n影视 610\n\n| 短片 | Motion Graphic | 宣传片 | 影视后期 | 栏目片头 | MV  | 设定 / 分镜 | 其他影视 | 文章 |\n| ---- | -------------- | ------ | -------- | -------- | --- | ----------- | -------- | ---- |\n| 645  | 649            | 804    | 646      | 647      | 644 | 650         | 651      | 817  |\n\n空间 609\n\n| 家装设计 | 酒店餐饮设计 | 商业空间设计 | 建筑设计 | 舞台美术 | 展陈设计 | 景观设计 | 其他空间 | 文章 |\n| -------- | ------------ | ------------ | -------- | -------- | -------- | -------- | -------- | ---- |\n| 637      | 811          | 641          | 636      | 638      | 639      | 640      | 642      | 812  |\n\n工业 / 产品 499\n\n| 生活用品 | 电子产品 | 交通工具 | 工业用品 / 机械 | 人机交互 | 玩具 | 其他工业 / 产品 | 文章 |\n| -------- | -------- | -------- | --------------- | -------- | ---- | --------------- | ---- |\n| 508      | 506      | 509      | 511             | 510      | 689  | 514             | 813  |\n\n动漫 608\n\n| 短篇 / 格漫 | 中 / 长篇漫画 | 网络表情 | 单幅漫画 | 动画片 | 其他动漫 | 文章 |\n| ----------- | ------------- | -------- | -------- | ------ | -------- | ---- |\n| 628         | 629           | 632      | 627      | 633    | 635      | 820  |\n\n纯艺术 612\n\n| 绘画 | 雕塑 | 书法 | 实验艺术 | 文章 |\n| ---- | ---- | ---- | -------- | ---- |\n| 659  | 662  | 668  | 657      | 821  |\n\n手工艺 611\n\n| 工艺品设计 | 手办 / 模玩 | 首饰设计 | 其他手工艺 | 文章 |\n| ---------- | ----------- | -------- | ---------- | ---- |\n| 654        | 656         | 756      | 658        | 816  |\n\n服装 613\n\n| 休闲 / 流行服饰 | 正装 / 礼服 | 传统 / 民族服饰 | 配饰 | 鞋履设计 | 儿童服饰 | 其他服装 | 文章 |\n| --------------- | ----------- | --------------- | ---- | -------- | -------- | -------- | ---- |\n| 672             | 671         | 814             | 677  | 676      | 673      | 680      | 815  |\n\n其他 44\n\n| 文案 / 策划 | VR 设计 | 独立游戏 | 其他 | 文章 |\n| ----------- | ------- | -------- | ---- | ---- |\n| 417         | 798     | 683      | 45   | 824  |\n\nAI 创作 827\n\n| AI 作品 | 文章 |\n| ------- | ---- |\n| 828     | 829  |\n\n推荐等级 recommendLevel\n\n| 全部 | 编辑精选 | 首页推荐 | 全部推荐 |\n| ---- | -------- | -------- | -------- |\n| 0    | 2        | 3        | 1        |",
         "location": "discover.ts",
         "module": () => import('@/routes/zcool/discover.ts')
       },
@@ -174614,9 +174476,9 @@ export default {
           "design"
         ],
         "view": 2,
-        "example": "/zcool/user/baiyong",
+        "example": "/zcool/user/531343",
         "parameters": {
-          "uid": "个性域名前缀或者用户ID"
+          "uid": "用户 ID，即个人主页 `https://www.zcool.com.cn/u/` 后的部分"
         },
         "features": {
           "requireConfig": false,
@@ -174635,7 +174497,7 @@ export default {
           }
         ],
         "name": "用户作品",
-        "description": "例如:\n\n站酷的个人主页 `https://baiyong.zcool.com.cn` 对应 rss 路径 `/zcool/user/baiyong`\n\n站酷的个人主页 `https://www.zcool.com.cn/u/568339` 对应 rss 路径 `/zcool/user/568339`",
+        "description": "站酷的个人主页 `https://www.zcool.com.cn/u/568339` 对应 rss 路径 `/zcool/user/568339`。站酷已停用个性域名，如 `https://baiyong.zcool.com.cn`，请改用用户 ID",
         "maintainers": [
           "junbaor"
         ],
@@ -176565,24 +176427,6 @@ export default {
   },
   "zjut": {
     "routes": {
-      "/design/:type": {
-        "path": "/design/:type",
-        "categories": [
-          "university"
-        ],
-        "example": "/zjut/design/16",
-        "parameters": {
-          "type": "栏目 id，可在栏目页 URL `#/category?id=` 中找到"
-        },
-        "name": "设计与建筑学院",
-        "maintainers": [
-          "yikZero"
-        ],
-        "url": "www.design.zjut.edu.cn",
-        "description": "#### 新闻公告\n\n| 学院新闻 | 公告通知 | 学术交流 | 文件下载 |\n| -------- | -------- | -------- | -------- |\n| 16       | 18       | 20       | 21       |\n\n#### 党建工作\n\n| 通知公告 | 堡垒先锋 | 党建动态 | 表格下载 |\n| -------- | -------- | -------- | -------- |\n| 104      | 100      | 106      | 109      |\n\n#### 科学研究\n\n| 科研申报 | 科研成果 | 文件与资源 |\n| -------- | -------- | ---------- |\n| 25       | 26       | 27         |\n\n#### 本科生培养\n\n| 文件与下载 | 本科生公告          |\n| ---------- | ------------------- |\n| 23         | 1902960923368505344 |\n\n#### 研究生培养\n\n| 研究生公告 | 文件与下载 | 研究生招生 | 导师风采 |\n| ---------- | ---------- | ---------- | -------- |\n| 28         | 29         | 31         | 45       |\n\n#### 学生工作\n\n| 学工新闻 | 竞赛创新 | 学工通知 | 榜样风采 | 文件下载 |\n| -------- | -------- | -------- | -------- | -------- |\n| 213      | 202      | 218      | 216      | 292      |\n\n#### 两学一做\n\n| 新闻动态 | 通知公告 | 学习资料 | 工作简报 | 信息报送排行 | 相关文件 |\n| -------- | -------- | -------- | -------- | ------------ | -------- |\n| 32       | 33       | 34       | 35       | 36           | 37       |\n\n#### 实验室安全\n\n| 新闻通知 | 规章制度 |\n| -------- | -------- |\n| 122      | 123      |",
-        "location": "design.ts",
-        "module": () => import('@/routes/zjut/design.ts')
-      },
       "/cs/:type": {
         "path": "/cs/:type",
         "categories": [
@@ -176634,6 +176478,24 @@ export default {
         "description": "| 学院新闻 | 公告通知 | 科研申报 | 科研成果 | 文件与资源 | 学术交流 |\n| -------- | -------- | -------- | -------- | ---------- | -------- |\n| 1        | 2        | 3        | 4        | 5          | 6        |",
         "location": "da/index.ts",
         "module": () => import('@/routes/zjut/da/index.ts')
+      },
+      "/design/:type": {
+        "path": "/design/:type",
+        "categories": [
+          "university"
+        ],
+        "example": "/zjut/design/16",
+        "parameters": {
+          "type": "栏目 id，可在栏目页 URL `#/category?id=` 中找到"
+        },
+        "name": "设计与建筑学院",
+        "maintainers": [
+          "yikZero"
+        ],
+        "url": "www.design.zjut.edu.cn",
+        "description": "#### 新闻公告\n\n| 学院新闻 | 公告通知 | 学术交流 | 文件下载 |\n| -------- | -------- | -------- | -------- |\n| 16       | 18       | 20       | 21       |\n\n#### 党建工作\n\n| 通知公告 | 堡垒先锋 | 党建动态 | 表格下载 |\n| -------- | -------- | -------- | -------- |\n| 104      | 100      | 106      | 109      |\n\n#### 科学研究\n\n| 科研申报 | 科研成果 | 文件与资源 |\n| -------- | -------- | ---------- |\n| 25       | 26       | 27         |\n\n#### 本科生培养\n\n| 文件与下载 | 本科生公告          |\n| ---------- | ------------------- |\n| 23         | 1902960923368505344 |\n\n#### 研究生培养\n\n| 研究生公告 | 文件与下载 | 研究生招生 | 导师风采 |\n| ---------- | ---------- | ---------- | -------- |\n| 28         | 29         | 31         | 45       |\n\n#### 学生工作\n\n| 学工新闻 | 竞赛创新 | 学工通知 | 榜样风采 | 文件下载 |\n| -------- | -------- | -------- | -------- | -------- |\n| 213      | 202      | 218      | 216      | 292      |\n\n#### 两学一做\n\n| 新闻动态 | 通知公告 | 学习资料 | 工作简报 | 信息报送排行 | 相关文件 |\n| -------- | -------- | -------- | -------- | ------------ | -------- |\n| 32       | 33       | 34       | 35       | 36           | 37       |\n\n#### 实验室安全\n\n| 新闻通知 | 规章制度 |\n| -------- | -------- |\n| 122      | 123      |",
+        "location": "design.ts",
+        "module": () => import('@/routes/zjut/design.ts')
       },
       "/:type?": {
         "path": "/:type?",
